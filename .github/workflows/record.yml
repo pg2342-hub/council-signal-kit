@@ -1,0 +1,45 @@
+name: record
+on:
+  workflow_dispatch:
+    inputs:
+      set:
+        description: "all or labeled"
+        default: labeled
+      runs:
+        description: "How many runs to have on disk (unchanged items are reused, not paid for)"
+        default: "1"
+      only:
+        description: "Comma-separated item ids for the fix loop (blank for all)"
+        default: ""
+permissions:
+  contents: write
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - name: classify
+        run: |
+          if [ -n "${{ inputs.only }}" ]; then
+            python scripts/classify.py --set ${{ inputs.set }} --runs ${{ inputs.runs }} --only "${{ inputs.only }}"
+          else
+            python scripts/classify.py --set ${{ inputs.set }} --runs ${{ inputs.runs }}
+          fi
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      - name: outputs and page
+        run: |
+          python scripts/assemble.py
+          python scripts/build_demo.py
+      - name: commit
+        if: always()
+        run: |
+          git config user.name "Pranav Gudise"
+          git config user.email "273664482+pg2342-hub@users.noreply.github.com"
+          git add runs out docs
+          git commit -m "Record Claude runs and rebuild outputs" || echo "no change"
+          git push

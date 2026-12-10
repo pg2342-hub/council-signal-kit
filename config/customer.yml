@@ -1,0 +1,43 @@
+# Customer brief for the first engagement. Every fact below carries the page it was checked on.
+customer:
+  label: "a permitting software vendor"
+  sells: >-
+    Automated, instant permits for residential solar and solar-paired battery storage, and for similar small
+    projects, offered to city and county building departments. It integrates with the permit tracking system the
+    department already runs (Accela, Tyler Technologies and CentralSquare are named).
+  buyers: "City and county building departments in California (chief building official, community development director, IT)"
+  territory: "California cities and counties covered by SB 379"
+  crm: hubspot
+
+why_now:
+  - fact: >-
+      SB 379 (Wiener, 2022) requires most California cities and counties to run an online, automated permitting
+      platform that verifies code compliance and issues permits in real time for residential solar up to 38.4 kW AC,
+      and for energy storage paired with it.
+    source: https://www.energy.ca.gov/programs-and-topics/programs/residential-solar-permit-reporting-program-sb-379
+    checked: 2026-12-10
+  - fact: >-
+      Exempt: cities under 5,000 people, and counties under 150,000 including each city in them (the CEC clarified
+      that cities in such counties may be exempt). Deadlines were September 30, 2023 for jurisdictions over 50,000
+      people and September 30, 2024 for cities of 50,000 or fewer.
+    source: https://www.energy.ca.gov/programs-and-topics/programs/residential-solar-permit-reporting-program-sb-379
+    checked: 2026-12-10
+  - fact: >-
+      Covered jurisdictions report to the CEC when they comply and then every year; 2025 annual reports are due now.
+      The annual reporting requirement runs until June 30, 2034.
+    source: https://www.energy.ca.gov/programs-and-topics/programs/residential-solar-permit-reporting-program-sb-379
+    checked: 2026-12-10
+  - fact: >-
+      CalAPP, the CEC's $20 million grant for setting up automated solar permitting, expires June 30, 2027; grantees
+      are asked to invoice eligible costs (software, integration, staff time, training) by April 30, 2027.
+    source: https://www.energy.ca.gov/programs-and-topics/programs/california-automated-permit-processing-program-calapp
+    checked: 2026-12-10
+  - fact: "The CEC reports SolarAPP+, the vendor's product and custom in-house tools as the most common platforms in use."
+    source: https://www.energy.ca.gov/programs-and-topics/programs/residential-solar-permit-reporting-program-sb-379
+    checked: 2026-12-10
+
+live_jurisdiction_check:
+  done: false
+  reason: >-
+    The vendor publishes a count of jurisdictions it serves and a few named quotes, not a full list, so the roll-up
+    does not mark accounts as already live. Add a list under config/live_jurisdictions.yml to switch the check on.

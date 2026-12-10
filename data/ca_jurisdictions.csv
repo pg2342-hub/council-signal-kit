@@ -1,0 +1,541 @@
+name,kind,county,population,sb379_covered
+Adelanto,city,San Bernardino County,37941,True
+Agoura Hills,city,Los Angeles County,19429,True
+Alameda,city,Alameda County,78795,True
+Albany,city,Alameda County,19439,True
+Alhambra,city,Los Angeles County,80279,True
+Aliso Viejo,city,Orange County,50457,True
+Alturas,city,Modoc County,2652,False
+Amador City,city,Amador County,205,False
+American Canyon,city,Napa County,21742,False
+Anaheim,city,Orange County,344561,True
+Anderson,city,Shasta County,11171,True
+Angels,city,Calaveras County,3728,False
+Antioch,city,Contra Costa County,118453,True
+Apple Valley,city,San Bernardino County,75029,True
+Arcadia,city,Los Angeles County,54472,True
+Arcata,city,Humboldt County,18748,False
+Arroyo Grande,city,San Luis Obispo County,18249,True
+Artesia,city,Los Angeles County,15662,True
+Arvin,city,Kern County,19661,True
+Atascadero,city,San Luis Obispo County,29743,True
+Atherton,city,San Mateo County,7022,True
+Atwater,city,Merced County,32248,True
+Auburn,city,Placer County,13780,True
+Avalon,city,Los Angeles County,3267,False
+Avenal,city,Kings County,14108,True
+Azusa,city,Los Angeles County,48383,True
+Bakersfield,city,Kern County,417468,True
+Baldwin Park,city,Los Angeles County,69247,True
+Banning,city,Riverside County,31929,True
+Barstow,city,San Bernardino County,24897,True
+Beaumont,city,Riverside County,59502,True
+Bell,city,Los Angeles County,31930,True
+Bell Gardens,city,Los Angeles County,37565,True
+Bellflower,city,Los Angeles County,75716,True
+Belmont,city,San Mateo County,27132,True
+Belvedere,city,Marin County,2080,False
+Benicia,city,Solano County,26477,True
+Berkeley,city,Alameda County,121749,True
+Beverly Hills,city,Los Angeles County,31027,True
+Big Bear Lake,city,San Bernardino County,5044,True
+Biggs,city,Butte County,1941,False
+Bishop,city,Inyo County,3746,False
+Blue Lake,city,Humboldt County,1159,False
+Blythe,city,Riverside County,17320,True
+Bradbury,city,Los Angeles County,883,False
+Brawley,city,Imperial County,28188,True
+Brea,city,Orange County,47844,True
+Brentwood,city,Contra Costa County,66286,True
+Brisbane,city,San Mateo County,4667,False
+Buellton,city,Santa Barbara County,5023,True
+Buena Park,city,Orange County,82611,True
+Burbank,city,Los Angeles County,103533,True
+Burlingame,city,San Mateo County,30885,True
+Calabasas,city,Los Angeles County,22256,True
+Calexico,city,Imperial County,38744,True
+California City,city,Kern County,13174,True
+Calimesa,city,Riverside County,11150,True
+Calipatria,city,Imperial County,6522,True
+Calistoga,city,Napa County,5022,False
+Camarillo,city,Ventura County,69881,True
+Campbell,city,Santa Clara County,42895,True
+Canyon Lake,city,Riverside County,11161,True
+Capitola,city,Santa Cruz County,9503,True
+Carlsbad,city,San Diego County,113575,True
+Carmel-by-the-Sea,city,Monterey County,3124,False
+Carpinteria,city,Santa Barbara County,12876,True
+Carson,city,Los Angeles County,91358,True
+Cathedral City,city,Riverside County,52517,True
+Ceres,city,Stanislaus County,49253,True
+Cerritos,city,Los Angeles County,46851,True
+Chico,city,Butte County,102911,True
+Chino,city,San Bernardino County,94010,True
+Chino Hills,city,San Bernardino County,77418,True
+Chowchilla,city,Madera County,19191,True
+Chula Vista,city,San Diego County,278546,True
+Citrus Heights,city,Sacramento County,86909,True
+Claremont,city,Los Angeles County,36139,True
+Clayton,city,Contra Costa County,10933,True
+Clearlake,city,Lake County,16636,False
+Cloverdale,city,Sonoma County,8784,True
+Clovis,city,Fresno County,127993,True
+Coachella,city,Riverside County,45165,True
+Coalinga,city,Fresno County,16722,True
+Colfax,city,Placer County,2058,False
+Colma,city,San Mateo County,1428,False
+Colton,city,San Bernardino County,53528,True
+Colusa,city,Colusa County,6589,False
+Commerce,city,Los Angeles County,11882,True
+Compton,city,Los Angeles County,91129,True
+Concord,city,Contra Costa County,124016,True
+Corcoran,city,Kings County,22627,True
+Corning,city,Tehama County,8131,False
+Corona,city,Riverside County,161540,True
+Coronado,city,San Diego County,18031,True
+Corte Madera,city,Marin County,10006,True
+Costa Mesa,city,Orange County,109131,True
+Cotati,city,Sonoma County,7403,True
+Covina,city,Los Angeles County,49245,True
+Crescent City,city,Del Norte County,6209,False
+Cudahy,city,Los Angeles County,21694,True
+Culver City,city,Los Angeles County,39883,True
+Cupertino,city,Santa Clara County,58710,True
+Cypress,city,Orange County,49286,True
+Daly City,city,San Mateo County,101418,True
+Dana Point,city,Orange County,32585,True
+Danville,city,Contra Costa County,43410,True
+Davis,city,Yolo County,67125,True
+Del Mar,city,San Diego County,3902,False
+Del Rey Oaks,city,Monterey County,1553,False
+Delano,city,Kern County,53198,True
+Desert Hot Springs,city,Riverside County,33917,True
+Diamond Bar,city,Los Angeles County,52292,True
+Dinuba,city,Tulare County,25833,True
+Dixon,city,Solano County,20296,True
+Dorris,city,Siskiyou County,817,False
+Dos Palos,city,Merced County,5759,True
+Downey,city,Los Angeles County,109368,True
+Duarte,city,Los Angeles County,23493,True
+Dublin,city,Alameda County,70544,True
+Dunsmuir,city,Siskiyou County,1618,False
+East Palo Alto,city,San Mateo County,29296,True
+Eastvale,city,Riverside County,70751,True
+El Cajon,city,San Diego County,103291,True
+El Centro,city,Imperial County,44230,True
+El Cerrito,city,Contra Costa County,26409,True
+El Monte,city,Los Angeles County,104639,True
+El Paso de Robles (Paso Robles),city,San Luis Obispo County,31568,True
+El Segundo,city,Los Angeles County,16544,True
+Elk Grove,city,Sacramento County,182797,True
+Emeryville,city,Alameda County,13912,True
+Encinitas,city,San Diego County,61137,True
+Escalon,city,San Joaquin County,7453,True
+Escondido,city,San Diego County,148847,True
+Etna,city,Siskiyou County,643,False
+Eureka,city,Humboldt County,25412,False
+Exeter,city,Tulare County,10186,True
+Fairfax,city,Marin County,7476,True
+Fairfield,city,Solano County,122646,True
+Farmersville,city,Tulare County,10501,True
+Ferndale,city,Humboldt County,1361,False
+Fillmore,city,Ventura County,17216,True
+Firebaugh,city,Fresno County,8424,True
+Folsom,city,Sacramento County,88091,True
+Fontana,city,San Bernardino County,218455,True
+Fort Bragg,city,Mendocino County,7117,False
+Fort Jones,city,Siskiyou County,669,False
+Fortuna,city,Humboldt County,12114,False
+Foster City,city,San Mateo County,32657,True
+Fountain Valley,city,Orange County,56036,True
+Fowler,city,Fresno County,7470,True
+Fremont,city,Alameda County,228192,True
+Fresno,city,Fresno County,550105,True
+Fullerton,city,Orange County,140054,True
+Galt,city,Sacramento County,26589,True
+Garden Grove,city,Orange County,172361,True
+Gardena,city,Los Angeles County,58921,True
+Gilroy,city,Santa Clara County,60390,True
+Glendale,city,Los Angeles County,187823,True
+Glendora,city,Los Angeles County,50101,True
+Goleta,city,Santa Barbara County,32611,True
+Gonzales,city,Monterey County,8431,True
+Grand Terrace,city,San Bernardino County,12979,True
+Grass Valley,city,Nevada County,14085,False
+Greenfield,city,Monterey County,21042,True
+Gridley,city,Butte County,7355,True
+Grover Beach,city,San Luis Obispo County,12534,True
+Guadalupe,city,Santa Barbara County,8735,True
+Gustine,city,Merced County,6138,True
+Half Moon Bay,city,San Mateo County,11324,True
+Hanford,city,Kings County,60594,True
+Hawaiian Gardens,city,Los Angeles County,13457,True
+Hawthorne,city,Los Angeles County,83633,True
+Hayward,city,Alameda County,158440,True
+Healdsburg,city,Sonoma County,11231,True
+Hemet,city,Riverside County,92912,True
+Hercules,city,Contra Costa County,26499,True
+Hermosa Beach,city,Los Angeles County,18687,True
+Hesperia,city,San Bernardino County,101836,True
+Hidden Hills,city,Los Angeles County,1689,False
+Highland,city,San Bernardino County,56499,True
+Hillsborough,city,San Mateo County,11171,True
+Hollister,city,San Benito County,45033,False
+Holtville,city,Imperial County,5612,True
+Hughson,city,Stanislaus County,7903,True
+Huntington Beach,city,Orange County,193151,True
+Huntington Park,city,Los Angeles County,52166,True
+Huron,city,Fresno County,6737,True
+Imperial,city,Imperial County,22102,True
+Imperial Beach,city,San Diego County,25568,True
+Indian Wells,city,Riverside County,4989,False
+Indio,city,Riverside County,94275,True
+Industry,city,Los Angeles County,256,False
+Inglewood,city,Los Angeles County,102774,True
+Ione,city,Amador County,9411,False
+Irvine,city,Orange County,318683,True
+Irwindale,city,Los Angeles County,1459,False
+Isleton,city,Sacramento County,781,False
+Jackson,city,Amador County,5079,False
+Jurupa Valley,city,Riverside County,108154,True
+Kerman,city,Fresno County,17497,True
+King City,city,Monterey County,13920,True
+Kingsburg,city,Fresno County,13128,True
+La Cañada Flintridge,city,Los Angeles County,19621,True
+La Habra,city,Orange County,61391,True
+La Habra Heights,city,Los Angeles County,5382,True
+La Mesa,city,San Diego County,60767,True
+La Mirada,city,Los Angeles County,46367,True
+La Palma,city,Orange County,15092,True
+La Puente,city,Los Angeles County,36670,True
+La Quinta,city,Riverside County,39907,True
+La Verne,city,Los Angeles County,30192,True
+Lafayette,city,Contra Costa County,25371,True
+Laguna Beach,city,Orange County,22564,True
+Laguna Hills,city,Orange County,30378,True
+Laguna Niguel,city,Orange County,64185,True
+Laguna Woods,city,Orange County,17058,True
+Lake Elsinore,city,Riverside County,73595,True
+Lake Forest,city,Orange County,87159,True
+Lakeport,city,Lake County,5104,False
+Lakewood,city,Los Angeles County,78494,True
+Lancaster,city,Los Angeles County,167426,True
+Larkspur,city,Marin County,12807,True
+Lathrop,city,San Joaquin County,40860,True
+Lawndale,city,Los Angeles County,30160,True
+Lemon Grove,city,San Diego County,27867,True
+Lemoore,city,Kings County,27057,True
+Lincoln,city,Placer County,56268,True
+Lindsay,city,Tulare County,12706,True
+Live Oak,city,Sutter County,9503,False
+Livermore,city,Alameda County,84867,True
+Livingston,city,Merced County,14767,True
+Lodi,city,San Joaquin County,68642,True
+Loma Linda,city,San Bernardino County,25197,True
+Lomita,city,Los Angeles County,19841,True
+Lompoc,city,Santa Barbara County,43594,True
+Long Beach,city,Los Angeles County,450901,True
+Loomis,city,Placer County,6939,True
+Los Alamitos,city,Orange County,11846,True
+Los Altos,city,Santa Clara County,30864,True
+Los Altos Hills,city,Santa Clara County,8435,True
+Los Angeles,city,Los Angeles County,3878704,True
+Los Banos,city,Merced County,48684,True
+Los Gatos,city,Santa Clara County,32952,True
+Loyalton,city,Sierra County,712,False
+Lynwood,city,Los Angeles County,63596,True
+Madera,city,Madera County,69094,True
+Malibu,city,Los Angeles County,10298,True
+Mammoth Lakes,city,Mono County,7124,False
+Manhattan Beach,city,Los Angeles County,33453,True
+Manteca,city,San Joaquin County,94292,True
+Maricopa,city,Kern County,1012,False
+Marina,city,Monterey County,23047,True
+Martinez,city,Contra Costa County,37006,True
+Marysville,city,Yuba County,12714,False
+Maywood,city,Los Angeles County,23838,True
+McFarland,city,Kern County,14365,True
+Mendota,city,Fresno County,12623,True
+Menifee,city,Riverside County,117041,True
+Menlo Park,city,San Mateo County,33040,True
+Merced,city,Merced County,96073,True
+Mill Valley,city,Marin County,13904,True
+Millbrae,city,San Mateo County,23321,True
+Milpitas,city,Santa Clara County,79746,True
+Mission Viejo,city,Orange County,91601,True
+Modesto,city,Stanislaus County,220592,True
+Monrovia,city,Los Angeles County,37787,True
+Montague,city,Siskiyou County,1170,False
+Montclair,city,San Bernardino County,37650,True
+Monte Sereno,city,Santa Clara County,3563,False
+Montebello,city,Los Angeles County,60617,True
+Monterey,city,Monterey County,29015,True
+Monterey Park,city,Los Angeles County,57996,True
+Moorpark,city,Ventura County,35621,True
+Moraga,city,Contra Costa County,16698,True
+Moreno Valley,city,Riverside County,213919,True
+Morgan Hill,city,Santa Clara County,45952,True
+Morro Bay,city,San Luis Obispo County,10591,True
+Mount Shasta,city,Siskiyou County,3124,False
+Mountain View,city,Santa Clara County,87316,True
+Murrieta,city,Riverside County,112539,True
+Napa,city,Napa County,76921,False
+National City,city,San Diego County,58460,True
+Needles,city,San Bernardino County,4839,False
+Nevada City,city,Nevada County,3195,False
+Newark,city,Alameda County,46254,True
+Newman,city,Stanislaus County,12292,True
+Newport Beach,city,Orange County,82970,True
+Norco,city,Riverside County,25400,True
+Norwalk,city,Los Angeles County,98230,True
+Novato,city,Marin County,52311,True
+Oakdale,city,Stanislaus County,23209,True
+Oakland,city,Alameda County,443554,True
+Oakley,city,Contra Costa County,47158,True
+Oceanside,city,San Diego County,170941,True
+Ojai,city,Ventura County,7563,True
+Ontario,city,San Bernardino County,185285,True
+Orange,city,Orange County,137941,True
+Orange Cove,city,Fresno County,9708,True
+Orinda,city,Contra Costa County,19573,True
+Orland,city,Glenn County,8605,False
+Oroville,city,Butte County,19712,True
+Oxnard,city,Ventura County,200616,True
+Pacific Grove,city,Monterey County,14851,True
+Pacifica,city,San Mateo County,37056,True
+Palm Desert,city,Riverside County,53147,True
+Palm Springs,city,Riverside County,45453,True
+Palmdale,city,Los Angeles County,162536,True
+Palo Alto,city,Santa Clara County,67658,True
+Palos Verdes Estates,city,Los Angeles County,12668,True
+Paradise,city,Butte County,9114,True
+Paramount,city,Los Angeles County,51169,True
+Parlier,city,Fresno County,14429,True
+Pasadena,city,Los Angeles County,137195,True
+Patterson,city,Stanislaus County,25495,True
+Perris,city,Riverside County,83032,True
+Petaluma,city,Sonoma County,59393,True
+Pico Rivera,city,Los Angeles County,59363,True
+Piedmont,city,Alameda County,10816,True
+Pinole,city,Contra Costa County,18663,True
+Pismo Beach,city,San Luis Obispo County,7984,True
+Pittsburg,city,Contra Costa County,77131,True
+Placentia,city,Orange County,53395,True
+Placerville,city,El Dorado County,10695,True
+Pleasant Hill,city,Contra Costa County,34169,True
+Pleasanton,city,Alameda County,75664,True
+Plymouth,city,Amador County,1137,False
+Point Arena,city,Mendocino County,449,False
+Pomona,city,Los Angeles County,147966,True
+Port Hueneme,city,Ventura County,21325,True
+Porterville,city,Tulare County,63517,True
+Portola,city,Plumas County,2086,False
+Portola Valley,city,San Mateo County,4282,False
+Poway,city,San Diego County,49435,True
+Rancho Cordova,city,Sacramento County,84113,True
+Rancho Cucamonga,city,San Bernardino County,176675,True
+Rancho Mirage,city,Riverside County,18001,True
+Rancho Palos Verdes,city,Los Angeles County,40064,True
+Rancho Santa Margarita,city,Orange County,46353,True
+Red Bluff,city,Tehama County,14286,False
+Redding,city,Shasta County,93502,True
+Redlands,city,San Bernardino County,74279,True
+Redondo Beach,city,Los Angeles County,68075,True
+Redwood City,city,San Mateo County,82982,True
+Reedley,city,Fresno County,26138,True
+Rialto,city,San Bernardino County,104918,True
+Richmond,city,Contra Costa County,115353,True
+Ridgecrest,city,Kern County,28373,True
+Rio Dell,city,Humboldt County,3259,False
+Rio Vista,city,Solano County,10248,True
+Ripon,city,San Joaquin County,16252,True
+Riverbank,city,Stanislaus County,25625,True
+Riverside,city,Riverside County,323757,True
+Rocklin,city,Placer County,75129,True
+Rohnert Park,city,Sonoma County,44894,True
+Rolling Hills,city,Los Angeles County,1645,False
+Rolling Hills Estates,city,Los Angeles County,8007,True
+Rosemead,city,Los Angeles County,49582,True
+Roseville,city,Placer County,163304,True
+Ross,city,Marin County,2297,False
+Sacramento,city,Sacramento County,535798,True
+Salinas,city,Monterey County,160783,True
+San Anselmo,city,Marin County,12645,True
+San Bernardino,city,San Bernardino County,224775,True
+San Bruno,city,San Mateo County,42035,True
+San Buenaventura (Ventura),city,Ventura County,109831,True
+San Carlos,city,San Mateo County,29403,True
+San Clemente,city,Orange County,62627,True
+San Diego,city,San Diego County,1404452,True
+San Dimas,city,Los Angeles County,33226,True
+San Fernando,city,Los Angeles County,23488,True
+San Francisco,city,San Francisco County,827526,True
+San Gabriel,city,Los Angeles County,37926,True
+San Jacinto,city,Riverside County,55515,True
+San Joaquin,city,Fresno County,3679,False
+San Jose,city,Santa Clara County,997368,True
+San Juan Bautista,city,San Benito County,2118,False
+San Juan Capistrano,city,Orange County,35469,True
+San Leandro,city,Alameda County,86571,True
+San Luis Obispo,city,San Luis Obispo County,49729,True
+San Marcos,city,San Diego County,96620,True
+San Marino,city,Los Angeles County,12105,True
+San Mateo,city,San Mateo County,103006,True
+San Pablo,city,Contra Costa County,31562,True
+San Rafael,city,Marin County,59961,True
+San Ramon,city,Contra Costa County,85924,True
+Sand City,city,Monterey County,328,False
+Sanger,city,Fresno County,26649,True
+Santa Ana,city,Orange County,316184,True
+Santa Barbara,city,Santa Barbara County,87291,True
+Santa Clara,city,Santa Clara County,133132,True
+Santa Clarita,city,Los Angeles County,229159,True
+Santa Cruz,city,Santa Cruz County,62581,True
+Santa Fe Springs,city,Los Angeles County,18683,True
+Santa Maria,city,Santa Barbara County,111346,True
+Santa Monica,city,Los Angeles County,90729,True
+Santa Paula,city,Ventura County,31786,True
+Santa Rosa,city,Sonoma County,177524,True
+Santee,city,San Diego County,59104,True
+Saratoga,city,Santa Clara County,30486,True
+Sausalito,city,Marin County,7075,True
+Scotts Valley,city,Santa Cruz County,11828,True
+Seal Beach,city,Orange County,24421,True
+Seaside,city,Monterey County,31524,True
+Sebastopol,city,Sonoma County,7388,True
+Selma,city,Fresno County,24505,True
+Shafter,city,Kern County,22754,True
+Shasta Lake,city,Shasta County,10244,True
+Sierra Madre,city,Los Angeles County,10775,True
+Signal Hill,city,Los Angeles County,11279,True
+Simi Valley,city,Ventura County,125778,True
+Solana Beach,city,San Diego County,12868,True
+Soledad,city,Monterey County,26345,True
+Solvang,city,Santa Barbara County,5988,True
+Sonoma,city,Sonoma County,10606,True
+Sonora,city,Tuolumne County,4855,False
+South El Monte,city,Los Angeles County,19121,True
+South Gate,city,Los Angeles County,90805,True
+South Lake Tahoe,city,El Dorado County,21225,True
+South Pasadena,city,Los Angeles County,25656,True
+South San Francisco,city,San Mateo County,64660,True
+St. Helena,city,Napa County,5257,False
+Stanton,city,Orange County,41188,True
+Stockton,city,San Joaquin County,324975,True
+Suisun City,city,Solano County,29614,True
+Sunnyvale,city,Santa Clara County,156792,True
+Susanville,city,Lassen County,12359,False
+Sutter Creek,city,Amador County,2709,False
+Taft,city,Kern County,6988,True
+Tehachapi,city,Kern County,11114,True
+Tehama,city,Tehama County,436,False
+Temecula,city,Riverside County,112431,True
+Temple City,city,Los Angeles County,34989,True
+Thousand Oaks,city,Ventura County,124229,True
+Tiburon,city,Marin County,8933,True
+Torrance,city,Los Angeles County,139576,True
+Tracy,city,San Joaquin County,100136,True
+Trinidad,city,Humboldt County,321,False
+Truckee,city,Nevada County,17240,False
+Tulare,city,Tulare County,72601,True
+Tulelake,city,Siskiyou County,857,False
+Turlock,city,Stanislaus County,72888,True
+Tustin,city,Orange County,78863,True
+Twentynine Palms,city,San Bernardino County,26563,True
+Ukiah,city,Mendocino County,16067,False
+Union City,city,Alameda County,66196,True
+Upland,city,San Bernardino County,79684,True
+Vacaville,city,Solano County,103994,True
+Vallejo,city,Solano County,123475,True
+Vernon,city,Los Angeles County,211,False
+Victorville,city,San Bernardino County,140721,True
+Villa Park,city,Orange County,5698,True
+Visalia,city,Tulare County,146271,True
+Vista,city,San Diego County,99322,True
+Walnut,city,Los Angeles County,27250,True
+Walnut Creek,city,Contra Costa County,70817,True
+Wasco,city,Kern County,27409,True
+Waterford,city,Stanislaus County,9271,True
+Watsonville,city,Santa Cruz County,51320,True
+Weed,city,Siskiyou County,2633,False
+West Covina,city,Los Angeles County,106920,True
+West Hollywood,city,Los Angeles County,34371,True
+West Sacramento,city,Yolo County,55991,True
+Westlake Village,city,Los Angeles County,7593,True
+Westminster,city,Orange County,89537,True
+Westmorland,city,Imperial County,2045,False
+Wheatland,city,Yuba County,4110,False
+Whittier,city,Los Angeles County,85589,True
+Wildomar,city,Riverside County,37736,True
+Williams,city,Colusa County,5598,False
+Willits,city,Mendocino County,4844,False
+Willows,city,Glenn County,6079,False
+Windsor,city,Sonoma County,25846,True
+Winters,city,Yolo County,7825,True
+Woodlake,city,Tulare County,7774,True
+Woodland,city,Yolo County,62983,True
+Woodside,city,San Mateo County,5123,True
+Yorba Linda,city,Orange County,66489,True
+Yountville,city,Napa County,3280,False
+Yreka,city,Siskiyou County,7686,False
+Yuba City,city,Sutter County,69148,False
+Yucaipa,city,San Bernardino County,54465,True
+Yucca Valley,city,San Bernardino County,21858,True
+Alameda County,county,Alameda County,1649060,True
+Alpine County,county,Alpine County,1099,False
+Amador County,county,Amador County,42026,False
+Butte County,county,Butte County,208334,True
+Calaveras County,county,Calaveras County,46505,False
+Colusa County,county,Colusa County,22074,False
+Contra Costa County,county,Contra Costa County,1172607,True
+Del Norte County,county,Del Norte County,27009,False
+El Dorado County,county,El Dorado County,192823,True
+Fresno County,county,Fresno County,1024125,True
+Glenn County,county,Glenn County,28304,False
+Humboldt County,county,Humboldt County,132380,False
+Imperial County,county,Imperial County,181724,True
+Inyo County,county,Inyo County,18485,False
+Kern County,county,Kern County,922529,True
+Kings County,county,Kings County,154913,True
+Lake County,county,Lake County,67764,False
+Lassen County,county,Lassen County,28340,False
+Los Angeles County,county,Los Angeles County,9757179,True
+Madera County,county,Madera County,165432,True
+Marin County,county,Marin County,256400,True
+Mariposa County,county,Mariposa County,17048,False
+Mendocino County,county,Mendocino County,89175,False
+Merced County,county,Merced County,296774,True
+Modoc County,county,Modoc County,8491,False
+Mono County,county,Mono County,12991,False
+Monterey County,county,Monterey County,436251,True
+Napa County,county,Napa County,132727,False
+Nevada County,county,Nevada County,102195,False
+Orange County,county,Orange County,3170435,True
+Placer County,county,Placer County,433822,True
+Plumas County,county,Plumas County,18834,False
+Riverside County,county,Riverside County,2529933,True
+Sacramento County,county,Sacramento County,1611231,True
+San Benito County,county,San Benito County,69159,False
+San Bernardino County,county,San Bernardino County,2214281,True
+San Diego County,county,San Diego County,3298799,True
+San Francisco County,county,San Francisco County,827526,True
+San Joaquin County,county,San Joaquin County,816108,True
+San Luis Obispo County,county,San Luis Obispo County,281843,True
+San Mateo County,county,San Mateo County,742893,True
+Santa Barbara County,county,Santa Barbara County,444500,True
+Santa Clara County,county,Santa Clara County,1926325,True
+Santa Cruz County,county,Santa Cruz County,262406,True
+Shasta County,county,Shasta County,181121,True
+Sierra County,county,Sierra County,3113,False
+Siskiyou County,county,Siskiyou County,42498,False
+Solano County,county,Solano County,455101,True
+Sonoma County,county,Sonoma County,485375,True
+Stanislaus County,county,Stanislaus County,556972,True
+Sutter County,county,Sutter County,98545,False
+Tehama County,county,Tehama County,64451,False
+Trinity County,county,Trinity County,15642,False
+Tulare County,county,Tulare County,483546,True
+Tuolumne County,county,Tuolumne County,53893,False
+Ventura County,county,Ventura County,835427,True
+Yolo County,county,Yolo County,225251,True
+Yuba County,county,Yuba County,87469,False

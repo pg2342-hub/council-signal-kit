@@ -1,0 +1,126 @@
+# Signal spec: what a council or board agenda item must show for the customer to act on it.
+# Each signal has a plain definition, include / exclude rules for the reader (Claude), a weight for the account
+# score, and prefilter patterns (case-insensitive regex) that code runs first. An item reaches Claude only if a
+# prefilter pattern matches and no prefilter_exclude pattern does.
+#
+# To add a signal: copy a block, give it a new id, write the definition and rules, set a weight, add patterns, then
+# rerun `python scripts/run.py` (see README, "Runbook for the customer's admin").
+
+recency_half_life_days: 90
+confidence_multiplier: {high: 1.0, medium: 0.6, low: 0.0}
+
+signals:
+  - id: sb379_automated_solar
+    name: Automated solar permitting (SB 379)
+    weight: 5
+    definition: >-
+      The item is about the jurisdiction setting up, buying, changing, reporting on or paying for an online,
+      automated permitting platform for residential solar or solar-paired storage (SB 379 compliance, SolarAPP+,
+      instant or real-time solar permits, a CalAPP grant for it).
+    include:
+      - Contracts, agreements, grant acceptances or budget actions for an automated or instant solar permit platform
+      - Staff reports or ordinances that name SB 379, SolarAPP+ or automated solar permitting
+      - Status or compliance reports on automated solar permitting
+    exclude:
+      - Solar panels on city buildings, carports or parks (the city as a solar owner, not a permitting authority)
+      - One property's solar permit or appeal
+    prefilter:
+      - '\bSB\s*379\b'
+      - 'Senate Bill\s*(No\.?\s*)?379'
+      - 'solar\s*app'
+      - '(automated|online|instant|real[- ]time)[^.;]{0,40}(solar|permit)'
+      - '\bCalAPP\b'
+      - 'California Automated Permit Processing'
+
+  - id: permit_system_contract
+    name: Permit tracking system contract
+    weight: 4
+    definition: >-
+      The item creates, renews, amends, extends or solicits a contract for the software the jurisdiction uses to
+      take, track or issue building or land use permits (permit tracking, land management, plan review, e-permitting,
+      community development software), or for implementing or integrating it.
+    include:
+      - New agreements, renewals, amendments, extensions, sole-source approvals, RFPs or RFP awards for permit software
+      - Named systems such as Accela, Tyler EnerGov, CentralSquare, TRAKiT, Clariti, OpenGov, Cloudpermit, Infor, Bluebeam plan review, Granicus permitting
+      - Implementation or integration services for such a system
+    exclude:
+      - Software that is not for permits (finance, HR, police, utility billing, agenda management)
+      - A contract that only mentions permits in passing (for example a construction contract that needs permits)
+    prefilter:
+      - '\bAccela\b'
+      - '\bEnerGov\b'
+      - '\bTyler Technologies\b'
+      - '\bCentral\s*Square\b'
+      - '\b(e)?TRAKiT\b'
+      - '\bClariti\b'
+      - '\bCloudpermit\b'
+      - '\bOpenGov\b'
+      - '\bBluebeam\b'
+      - 'permit(ting)?\s+(tracking|management|software|system|portal|platform)'
+      - 'land\s+management\s+(system|software)'
+      - '(e-?permit|electronic\s+plan\s+review|online\s+permit|digital\s+permit)'
+      - 'community development\s+(software|system)'
+
+  - id: building_capacity
+    name: Building department capacity or backlog
+    weight: 2
+    definition: >-
+      The item shows the building or permit function is short of capacity: staffing changes, vacancies or new
+      positions in building, plan check or permit services; outside plan check or inspection contracts; permit
+      backlog, processing time or customer service problems.
+    include:
+      - Contracts for on-call plan review, building inspection or permit counter staffing
+      - New or reclassified building, plan check or permit technician positions
+      - Reports or study sessions on permit processing times or backlog
+    exclude:
+      - Citywide hiring updates that do not single out building or permits
+      - Engineering or public works inspection for city capital projects
+    prefilter:
+      - '(plan\s*check|plan\s+review|building\s+inspection|building\s+official|permit\s+(technician|counter|center|services|processing|backlog))'
+      - 'building\s+(and|&)\s+safety'
+      - 'building\s+(division|department|services)'
+      - 'permit(ting)?\s+(streamlin|timeline|turnaround|delays?)'
+
+  - id: energy_permit_rule
+    name: Solar, storage or electrification permit rule or fee
+    weight: 3
+    definition: >-
+      The item adopts or changes a local rule or fee that governs permits for rooftop solar, battery storage, EV
+      chargers, heat pumps or building electrification, or adopts the California building codes locally with
+      amendments that touch those permits.
+    include:
+      - Ordinances or resolutions on solar, storage, EV charger or electrification permitting or fees
+      - Local adoption of the California Building Standards Code (Title 24) or reach codes
+      - Expedited or streamlined permitting rules for these project types
+    exclude:
+      - Utility-scale solar farms or land use approvals for a single project
+      - City-owned solar or EV charger installations
+    prefilter:
+      - '(solar|photovoltaic|battery|energy storage|heat pump|electric vehicle|EV charg)[^.;]{0,60}(permit|ordinance|fee|expedit|streamlin)'
+      - '(permit|ordinance|fee|expedit|streamlin)[^.;]{0,60}(solar|photovoltaic|battery|energy storage|heat pump|EV charg)'
+      - 'Title\s*24'
+      - 'California\s+(Building|Green Building|Energy|Electrical|Residential)\s+(Standards\s+)?Code'
+      - 'reach\s+code'
+      - 'all[- ]electric'
+
+  - id: permit_modernization_funding
+    name: Funding for permit modernization
+    weight: 3
+    definition: >-
+      The item applies for, accepts or spends grant or budget money on modernizing permitting (digital permits,
+      automation, permit streamlining), for example CalAPP, LEAP, REAP or Prohousing funds used for permitting.
+    include:
+      - Grant applications, acceptances or budget appropriations whose stated use includes permit software, automation or streamlining
+    exclude:
+      - Housing or planning grants that do not fund permitting work
+      - General budget items with no permitting line
+    prefilter:
+      - '\b(LEAP|REAP|PLHA|Prohousing)\b'
+      - 'grant[^.;]{0,80}permit'
+      - 'permit[^.;]{0,80}grant'
+
+prefilter_exclude:
+  - '\bappeal\s+of\b[^.;]{0,80}\b(permit|variance|use permit)\b'
+  - '\bconditional use permit\b'
+  - '\bspecial event permit\b'
+  - '\b(encroachment|parking|alcohol|cannabis|taxicab|fireworks|film(ing)?)\s+permit'

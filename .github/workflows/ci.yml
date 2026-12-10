@@ -1,0 +1,23 @@
+name: ci
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - name: tests
+        run: pytest -q
+      - name: format and lint
+        run: |
+          ruff format --check .
+          ruff check .
+      - name: rebuild outputs and page from recorded runs (no API calls), must match the commit
+        run: |
+          python scripts/assemble.py
+          python scripts/build_demo.py
+          git diff --exit-code out/ docs/
