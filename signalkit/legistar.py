@@ -91,6 +91,18 @@ def state_check(events):
     return "none"
 
 
+CA_LAW = re.compile(r"\b(California|CEQA|Caltrans|CalPERS|CalRecycle|Brown Act|Cal ?OES)\b")
+
+
+def matters_name_california(client):
+    """Fallback evidence: recent matter titles cite California law or state agencies (CEQA, CalPERS, Caltrans...)."""
+    try:
+        ms = get(client, "matters", {"$top": 300, "$orderby": "MatterId desc"})
+    except Skip:
+        return 0
+    return sum(1 for m in ms if CA_LAW.search(f"{m.get('MatterTitle') or ''} {m.get('MatterName') or ''}"))
+
+
 def looks_californian(events):
     return state_check(events) == "ca"
 

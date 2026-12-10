@@ -34,7 +34,8 @@ def slug_variants(name, kind):
 
 def discover(juris, date):
     """Try each slug variant. Accept, in order: a slug whose meeting locations name California; else one whose
-    locations name no state, when the slug ends in "ca" or no other US state has a city of that name."""
+    locations name no state, when the slug ends in "ca", no other US state has a city of that name, or at least 3 of
+    its last 300 matter titles cite California law or state agencies."""
     seen, clients = set(), []
     for j in juris:
         found = []
@@ -55,6 +56,11 @@ def discover(juris, date):
                 continue
             st = L.state_check(ev) if ev else "empty"
             sure = slug.endswith("ca") or j.get("name_only_in_ca") == "True"
+            if st == "none" and not sure:
+                n = L.matters_name_california(slug)
+                if n >= 3:
+                    found.append(dict(rec, status="ok", match=f"{n} of the last 300 matter titles cite California"))
+                    continue
             if st == "ca":
                 found.insert(0, dict(rec, status="ok", match="meeting location names California"))
             elif st == "none" and sure:
