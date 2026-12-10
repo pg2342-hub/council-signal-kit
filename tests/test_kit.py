@@ -32,7 +32,7 @@ def row(text, i="x:1", **kw):
 @pytest.mark.parametrize(
     "text,want",
     [
-        ("Adopt a resolution to comply with SB 379 by implementing SolarAPP+", "sb379_automated_solar"),
+        ("Adopt a resolution to comply with SB 379 by implementing SolarAPP+", "online_permit_mandate"),
         ("Approve amendment No. 3 to the agreement with Accela, Inc. for permit software", "permit_system_contract"),
         ("Award on-call plan check services to three firms", "building_capacity"),
         ("Introduce an ordinance adopting the 2025 California Building Standards Code", "energy_permit_rule"),

@@ -32,6 +32,15 @@ why_now:
       are asked to invoice eligible costs (software, integration, staff time, training) by April 30, 2027.
     source: https://www.energy.ca.gov/programs-and-topics/programs/california-automated-permit-processing-program-calapp
     checked: 2026-12-10
+  - fact: >-
+      AB 2234 (2022, Government Code 65913.3.5) requires cities and counties to let applicants apply for, complete
+      and retrieve post-entitlement permits online and to show each permit's status. Agencies in counties of
+      1,100,000+ people or with 75,000+ people were due January 1, 2024, and could extend up to two years with a
+      finding of fee impact and a procurement under way; smaller agencies are due January 1, 2028, extendable up to
+      five years. The section applies only to "large jurisdictions" as defined in Health and Safety Code 53559.1.
+    source: https://california.public.law/codes/ca_gov't_code_section_65913.3.5
+    original: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=65913.3.5
+    checked: 2026-12-10
   - fact: "The CEC reports SolarAPP+, the vendor's product and custom in-house tools as the most common platforms in use."
     source: https://www.energy.ca.gov/programs-and-topics/programs/residential-solar-permit-reporting-program-sb-379
     checked: 2026-12-10

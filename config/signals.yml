@@ -10,22 +10,26 @@ recency_half_life_days: 90
 confidence_multiplier: {high: 1.0, medium: 0.6, low: 0.0}
 
 signals:
-  - id: sb379_automated_solar
-    name: Automated solar permitting (SB 379)
+  - id: online_permit_mandate
+    name: State online permitting mandate (SB 379, AB 2234)
     weight: 5
     definition: >-
-      The item is about the jurisdiction setting up, buying, changing, reporting on or paying for an online,
-      automated permitting platform for residential solar or solar-paired storage (SB 379 compliance, SolarAPP+,
-      instant or real-time solar permits, a CalAPP grant for it).
+      The item is about the jurisdiction meeting a state mandate to take or issue permits online: setting up,
+      buying, delaying, reporting on or paying for an automated solar permit platform (SB 379, SolarAPP+, CalAPP)
+      or an online system for post-entitlement permits (AB 2234, Government Code 65913.3.5), including findings that
+      extend the deadline.
     include:
-      - Contracts, agreements, grant acceptances or budget actions for an automated or instant solar permit platform
-      - Staff reports or ordinances that name SB 379, SolarAPP+ or automated solar permitting
-      - Status or compliance reports on automated solar permitting
+      - Contracts, agreements, grant acceptances or budget actions for an automated solar or online permit platform
+      - Staff reports, findings or ordinances that name SB 379, AB 2234, SolarAPP+ or online or automated permitting
+      - Deadline extensions and compliance or status reports for these mandates
     exclude:
       - Solar panels on city buildings, carports or parks (the city as a solar owner, not a permitting authority)
       - One property's solar permit or appeal
     prefilter:
       - '\bSB\s*379\b'
+      - '\bAB\s*2234\b'
+      - 'Assembly Bill\s*(No\.?\s*)?2234'
+      - '65913\.3'
       - 'Senate Bill\s*(No\.?\s*)?379'
       - 'solar\s*app'
       - '(automated|online|instant|real[- ]time)[^.;]{0,40}(solar|permit)'
@@ -56,6 +60,8 @@ signals:
       - '\bCloudpermit\b'
       - '\bOpenGov\b'
       - '\bBluebeam\b'
+      - '\bTyler\b'
+      - '\bsoftware\b'
       - 'permit(ting)?\s+(tracking|management|software|system|portal|platform)'
       - 'land\s+management\s+(system|software)'
       - '(e-?permit|electronic\s+plan\s+review|online\s+permit|digital\s+permit)'
@@ -79,6 +85,7 @@ signals:
       - '(plan\s*check|plan\s+review|building\s+inspection|building\s+official|permit\s+(technician|counter|center|services|processing|backlog))'
       - 'building\s+(and|&)\s+safety'
       - 'building\s+(division|department|services)'
+      - 'inspection\s+services'
       - 'permit(ting)?\s+(streamlin|timeline|turnaround|delays?)'
 
   - id: energy_permit_rule
@@ -101,6 +108,9 @@ signals:
       - 'Title\s*24'
       - 'California\s+(Building|Green Building|Energy|Electrical|Residential)\s+(Standards\s+)?Code'
       - 'reach\s+code'
+      - '\bsolar\b'
+      - 'electrification'
+      - 'building\s+(code|standards)'
       - 'all[- ]electric'
 
   - id: permit_modernization_funding
