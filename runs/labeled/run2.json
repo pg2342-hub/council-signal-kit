@@ -1,5 +1,5 @@
 {
- "cost_usd": 0.1383,
+ "cost_usd": 0.1682,
  "effort": "low",
  "item_hash": {
   "alameda:77457": "55f832388782",
@@ -33,13 +33,13 @@
   "manhattanbeach:66049": "f74169673b55",
   "manhattanbeach:66295": "590b0d663845",
   "manhattanbeach:66587": "c279f0003117",
-  "monterey:278203": "081ddf16cf4a",
-  "monterey:278764": "37ff92229e8a",
-  "monterey:279258": "bc4f89ab227f",
-  "monterey:280351": "4bc6c7e725bd",
-  "monterey:280496": "638d3ff6b176",
-  "monterey:281161": "a015c0b2c3f3",
-  "monterey:283864": "991a135c2b33",
+  "monterey:278203": "a823c72bcb83",
+  "monterey:278764": "0033e5fb85fd",
+  "monterey:279258": "a68de26f3f60",
+  "monterey:280351": "9ad4d7ae3f9d",
+  "monterey:280496": "0b7e98bfd300",
+  "monterey:281161": "3dad2dadf392",
+  "monterey:283864": "8c71c207851b",
   "mountainview:100408": "dcf1a5772ad2",
   "mountainview:98763": "aff5a7653edf",
   "mountainview:99284": "88975c1411bd",
@@ -65,15 +65,15 @@
   "sacramento:121917": "601d8ebb1244",
   "sacramento:123894": "1923d69b73fc",
   "sacramento:128498": "8379d8e4a755",
-  "sanbernardino:123080": "c726b3b37e5b",
-  "sanbernardino:124262": "0060033b449b",
-  "sanbernardino:124571": "03f41d357819",
+  "sanbernardino:123080": "b83989e7b11e",
+  "sanbernardino:124262": "0edf2df1dbde",
+  "sanbernardino:124571": "3c076150afa0",
   "sanjose:133754": "4504039105ff",
   "sanpablo:89166": "1d076cd8c26a",
   "sanpablo:90112": "5ede6a09904f",
-  "santabarbara:118360": "7dbd568e40f3",
-  "santabarbara:118681": "73e13a5d92a2",
-  "santabarbara:119356": "9aeb3161211c",
+  "santabarbara:118360": "1f1ff06de5b2",
+  "santabarbara:118681": "cb16a73d263e",
+  "santabarbara:119356": "553dfe1b9b90",
   "santaclara:254271": "18b417356668",
   "santaclara:263268": "86b4ed69f1bc",
   "sonoma-county:84373": "7692d08d9b5c",
@@ -83,7 +83,7 @@
   "westminsterca:53650": "848d3bb775a8"
  },
  "model": "claude-opus-5-5",
- "paid_items": 79,
+ "paid_items": 92,
  "prompt_version": "v1",
  "results": {
   "alameda:77457": {
@@ -493,8 +493,8 @@
  },
  "usage": {
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 171904,
-  "input_tokens": 45105,
-  "output_tokens": 3094
+  "cache_read_input_tokens": 200192,
+  "input_tokens": 57613,
+  "output_tokens": 3302
  }
 }

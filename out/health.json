@@ -36,8 +36,8 @@
  },
  "spend_by_run": {
   "all/run1.json": 1.8433,
-  "labeled/run1.json": 0.1379,
-  "labeled/run2.json": 0.1383,
-  "labeled/run3.json": 0.1379
+  "labeled/run1.json": 0.1678,
+  "labeled/run2.json": 0.1682,
+  "labeled/run3.json": 0.1678
  }
 }

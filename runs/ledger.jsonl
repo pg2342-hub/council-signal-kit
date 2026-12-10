@@ -3,3 +3,6 @@
 {"cost_usd": 0.1383, "items": 79, "run": "labeled/run2.json", "usage": {"cache_creation_input_tokens": 0, "cache_read_input_tokens": 171904, "input_tokens": 45105, "output_tokens": 3094}}
 {"cost_usd": 0.1379, "items": 79, "run": "labeled/run3.json", "usage": {"cache_creation_input_tokens": 0, "cache_read_input_tokens": 171904, "input_tokens": 45105, "output_tokens": 3052}}
 {"cost_usd": 0.4201, "items": 203, "run": "all/run1.json", "usage": {"cache_creation_input_tokens": 2176, "cache_read_input_tokens": 439552, "input_tokens": 163562, "output_tokens": 4361}}
+{"cost_usd": 0.0299, "items": 13, "run": "labeled/run1.json", "usage": {"cache_creation_input_tokens": 0, "cache_read_input_tokens": 28288, "input_tokens": 12508, "output_tokens": 208}}
+{"cost_usd": 0.0299, "items": 13, "run": "labeled/run2.json", "usage": {"cache_creation_input_tokens": 0, "cache_read_input_tokens": 28288, "input_tokens": 12508, "output_tokens": 208}}
+{"cost_usd": 0.0299, "items": 13, "run": "labeled/run3.json", "usage": {"cache_creation_input_tokens": 0, "cache_read_input_tokens": 28288, "input_tokens": 12508, "output_tokens": 208}}
