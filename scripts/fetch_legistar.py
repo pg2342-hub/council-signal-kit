@@ -57,7 +57,8 @@ def discover(juris, date):
             try:
                 ev = L.get(slug, "events", {"$top": 40, "$orderby": "EventDate desc"})
             except L.Skip as e:
-                if not str(e).startswith(("HTTP 400", "HTTP 404", "HTTP 500")):
+                # Legistar answers an unknown client with an "Access Denied" 403; log every other error
+                if str(e) != "HTTP 403 (akamai)" or slug in sum(EXTRA.values(), []):
                     clients.append(dict(rec, status=f"skipped: {e}"))
                 continue
             st = L.state_check(ev) if ev else "empty"
