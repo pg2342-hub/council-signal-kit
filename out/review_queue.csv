@@ -3,30 +3,32 @@ rank,account,county,score,top_signal,signals,evidence,status
 2,City of Mountain View,Santa Clara County,4.12,building_capacity,building_capacity energy_permit_rule permit_system_contract,4,would approve: hand label confirms mountainview:100408
 3,City of Claremont,Los Angeles County,3.85,permit_modernization_funding,permit_modernization_funding permit_system_contract,2,pending review
 4,City of Riverside,Riverside County,3.17,permit_system_contract,building_capacity permit_system_contract,2,pending review
-5,City of Hesperia,San Bernardino County,2.42,permit_system_contract,permit_system_contract,1,pending review
-6,City of Pomona,Los Angeles County,2.15,permit_system_contract,permit_modernization_funding permit_system_contract,2,pending review
-7,City of Napa,Napa County,2.06,permit_system_contract,permit_system_contract,1,pending review
-8,City of Chino,San Bernardino County,2.05,permit_system_contract,building_capacity permit_system_contract,4,pending review
-9,City of Santa Barbara,Santa Barbara County,1.94,permit_system_contract,building_capacity permit_system_contract,3,pending review
-10,City of Merced,Merced County,1.92,building_capacity,building_capacity permit_system_contract,2,pending review
-11,City of Sunnyvale,Santa Clara County,1.71,energy_permit_rule,energy_permit_rule,2,would approve: hand label confirms sunnyvaleca:182165
-12,City of Burlingame,San Mateo County,1.61,energy_permit_rule,energy_permit_rule,2,pending review
-13,City of Signal Hill,Los Angeles County,1.54,energy_permit_rule,energy_permit_rule,2,would approve: hand label confirms cityofsignalhill:77286
-14,Tehama County,Tehama County,1.36,permit_system_contract,energy_permit_rule permit_system_contract,2,pending review
-15,City of Visalia,Tulare County,1.34,building_capacity,building_capacity,1,pending review
-16,City of Commerce,Los Angeles County,1.32,energy_permit_rule,energy_permit_rule,1,pending review
-17,City of Newport Beach,Orange County,0.95,building_capacity,building_capacity,1,pending review
-18,City of Rialto,San Bernardino County,0.93,building_capacity,building_capacity,5,would approve: hand label confirms rialto:77103
-19,City of Manhattan Beach,Los Angeles County,0.83,building_capacity,building_capacity,1,pending review
-20,City of Red Bluff,Tehama County,0.81,building_capacity,building_capacity,1,pending review
-21,City of Cupertino,Santa Clara County,0.77,building_capacity,building_capacity energy_permit_rule,3,would approve: hand label confirms cupertino:100924
-22,City of San Pablo,Contra Costa County,0.76,building_capacity,building_capacity,2,pending review
-23,City of Hayward,Alameda County,0.73,building_capacity,building_capacity,1,pending review
-24,City of Goleta,Santa Barbara County,0.68,energy_permit_rule,energy_permit_rule,1,pending review
-25,City of Fontana,San Bernardino County,0.59,building_capacity,building_capacity,1,pending review
-26,City of Temecula,Riverside County,0.59,building_capacity,building_capacity,2,pending review
-27,City of Orange,Orange County,0.47,building_capacity,building_capacity,1,pending review
-28,City of San Bernardino,San Bernardino County,0.32,permit_system_contract,permit_system_contract,1,pending review
-29,City of Alameda,Alameda County,0.19,building_capacity,building_capacity,1,pending review
-30,City of Westminster,Orange County,0.16,building_capacity,building_capacity,1,would approve: hand label confirms westminsterca:53650
-31,Lake County,Lake County,0.15,building_capacity,building_capacity,1,pending review
+5,City of Napa,Napa County,2.93,energy_permit_rule,energy_permit_rule,2,pending review
+6,City of Hesperia,San Bernardino County,2.42,permit_system_contract,permit_system_contract,1,pending review
+7,City of Pomona,Los Angeles County,2.15,permit_system_contract,permit_modernization_funding permit_system_contract,2,pending review
+8,Napa County,Napa County,2.06,permit_system_contract,permit_system_contract,1,pending review
+9,City of Chino,San Bernardino County,2.05,permit_system_contract,building_capacity permit_system_contract,4,pending review
+10,Santa Barbara County,Santa Barbara County,1.94,permit_system_contract,building_capacity permit_system_contract,3,pending review
+11,City of Merced,Merced County,1.92,building_capacity,building_capacity permit_system_contract,2,pending review
+12,City of Sunnyvale,Santa Clara County,1.71,energy_permit_rule,energy_permit_rule,2,would approve: hand label confirms sunnyvaleca:182165
+13,City of Burlingame,San Mateo County,1.61,energy_permit_rule,energy_permit_rule,2,pending review
+14,City of Signal Hill,Los Angeles County,1.54,energy_permit_rule,energy_permit_rule,2,would approve: hand label confirms cityofsignalhill:77286
+15,Tehama County,Tehama County,1.36,permit_system_contract,energy_permit_rule permit_system_contract,2,pending review
+16,City of Visalia,Tulare County,1.34,building_capacity,building_capacity,1,pending review
+17,City of Commerce,Los Angeles County,1.32,energy_permit_rule,energy_permit_rule,1,pending review
+18,City of Newport Beach,Orange County,0.95,building_capacity,building_capacity,1,pending review
+19,City of Rialto,San Bernardino County,0.93,building_capacity,building_capacity,5,would approve: hand label confirms rialto:77103
+20,City of Manhattan Beach,Los Angeles County,0.83,building_capacity,building_capacity,1,pending review
+21,City of Red Bluff,Tehama County,0.81,building_capacity,building_capacity,1,pending review
+22,City of Cupertino,Santa Clara County,0.77,building_capacity,building_capacity energy_permit_rule,3,would approve: hand label confirms cupertino:100924
+23,City of San Pablo,Contra Costa County,0.76,building_capacity,building_capacity,2,pending review
+24,City of Hayward,Alameda County,0.73,building_capacity,building_capacity,1,pending review
+25,City of Goleta,Santa Barbara County,0.68,energy_permit_rule,energy_permit_rule,1,pending review
+26,City of Fontana,San Bernardino County,0.59,building_capacity,building_capacity,1,pending review
+27,City of Temecula,Riverside County,0.59,building_capacity,building_capacity,2,pending review
+28,City of Orange,Orange County,0.47,building_capacity,building_capacity,1,pending review
+29,San Bernardino County,San Bernardino County,0.32,permit_system_contract,permit_system_contract,1,pending review
+30,Monterey County,Monterey County,0.22,building_capacity,building_capacity,1,pending review
+31,City of Alameda,Alameda County,0.19,building_capacity,building_capacity,1,pending review
+32,City of Westminster,Orange County,0.16,building_capacity,building_capacity,1,would approve: hand label confirms westminsterca:53650
+33,Lake County,Lake County,0.15,building_capacity,building_capacity,1,pending review

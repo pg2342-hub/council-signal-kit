@@ -44,8 +44,19 @@
     "input_tokens": 45105,
     "output_tokens": 3052
    }
+  },
+  {
+   "cost_usd": 0.4201,
+   "items": 203,
+   "run": "all/run1.json",
+   "usage": {
+    "cache_creation_input_tokens": 2176,
+    "cache_read_input_tokens": 439552,
+    "input_tokens": 163562,
+    "output_tokens": 4361
+   }
   }
  ],
  "model": "claude-opus-5-5",
- "total_usd": 1.8373
+ "total_usd": 2.2574
 }

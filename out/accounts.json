@@ -347,6 +347,49 @@
   "top_signal": "permit_system_contract"
  },
  {
+  "county": "Napa County",
+  "evidence": [
+   {
+    "body": "CITY COUNCIL OF THE CITY OF NAPA",
+    "confidence": "high",
+    "date": "2026-10-20",
+    "id": "napacity:50739",
+    "next_meeting": "2026-12-15",
+    "points": 2.0255,
+    "quote": "adopting by reference the 2025 California Building Code",
+    "signal": "energy_permit_rule",
+    "url": "https://napacity.legistar.com/LegislationDetail.aspx?ID=10003&GUID=27AD9CC0-F083-4EAF-B2AF-540889C1D01B",
+    "why_now": "On October 20, 2026, Napa City Council adopted the 2025 California Building Standards Code, including the Energy and Green Building codes, with local amendments, so the building department is updating how it handles permits under the new codes."
+   },
+   {
+    "body": "CITY COUNCIL OF THE CITY OF NAPA",
+    "confidence": "high",
+    "date": "2026-10-06",
+    "id": "napacity:50669",
+    "next_meeting": "2026-12-15",
+    "points": 1.8185,
+    "quote": "adopting by reference the 2025 California Building Code",
+    "signal": "energy_permit_rule",
+    "url": "https://napacity.legistar.com/LegislationDetail.aspx?ID=10002&GUID=A93EB9FF-FE82-4A51-9203-CBDC8F862929",
+    "why_now": "On October 6, 2026, Napa City Council introduced an ordinance adopting the 2025 California Building Standards Code, including the Energy and Electrical Codes, with local amendments, which will change how the city handles solar and electrification permits."
+   }
+  ],
+  "jurisdiction": "Napa",
+  "kind": "city",
+  "name": "City of Napa",
+  "next_meeting": "2026-12-15",
+  "next_meeting_body": "CITY COUNCIL OF THE CITY OF NAPA",
+  "population": 76921,
+  "sb379_covered": false,
+  "score": 2.93,
+  "signals": [
+   "energy_permit_rule"
+  ],
+  "slug": "napacity",
+  "status": "pending review",
+  "top_signal": "energy_permit_rule"
+ },
+ {
   "county": "San Bernardino County",
   "evidence": [
    {
@@ -431,18 +474,18 @@
     "id": "napa:608712",
     "next_meeting": "2026-12-14",
     "points": 2.0626,
-    "quote": "additional reporting and enhancement requirements for Environmental Health Accela permitting migration",
+    "quote": "Environmental Health Accela permitting migration",
     "signal": "permit_system_contract",
     "url": "https://napa.legistar.com/LegislationDetail.aspx?ID=15044&GUID=9B7E2490-EF18-4E01-89D0-32E54D79632B",
-    "why_now": "On 2026-09-15 the Board of Supervisors considered Amendment No. 1 with Byrne Software Technologies, adding $90,675 and extending the term through June 30, 2027, to configure Conditions of Approval monitoring records and finish the Environmental Health Accela permitting migration."
+    "why_now": "On 2026-09-15 Napa County's Board of Supervisors is considering an amendment to its Byrne Software Technologies agreement, extending it through June 30, 2027 and adding $90,675 for Accela permitting migration and configuration work."
    }
   ],
-  "jurisdiction": "Napa",
-  "kind": "city",
-  "name": "City of Napa",
+  "jurisdiction": "Napa County",
+  "kind": "county",
+  "name": "Napa County",
   "next_meeting": "2026-12-14",
   "next_meeting_body": "Board of Supervisors",
-  "population": 76921,
+  "population": 132727,
   "sb379_covered": false,
   "score": 2.06,
   "signals": [
@@ -533,7 +576,7 @@
     "quote": "five-year Agreement with Accela, Inc. for the procurement of Accela licenses and services",
     "signal": "permit_system_contract",
     "url": "https://santabarbara.legistar.com/LegislationDetail.aspx?ID=29087&GUID=65078305-5CA8-4695-B535-D1970EF5585F",
-    "why_now": "On July 7, 2026 the Board of Supervisors approved a five-year, $5.7 million Accela licensing and services agreement running July 1, 2026 through June 30, 2031, confirming Accela as the permit platform to integrate with."
+    "why_now": "On July 7, 2026, the Santa Barbara County Board of Supervisors approved a five-year, up to $5.71M agreement with Accela for licenses and services running July 1, 2026 through June 30, 2031, confirming Accela as the county's platform for integrations."
    },
    {
     "body": "BOARD OF SUPERVISORS",
@@ -545,7 +588,7 @@
     "quote": "progress of the Accela platform implementation and planned future updates",
     "signal": "permit_system_contract",
     "url": "https://santabarbara.legistar.com/LegislationDetail.aspx?ID=29156&GUID=5B4A631E-48D0-4219-9819-DE6D7D62F2B4",
-    "why_now": "On July 14, 2026 the Board of Supervisors received a progress report on its Accela implementation and directed staff to work on future priorities and improvements to the software, opening a window for Accela-integrated add-ons."
+    "why_now": "On July 14, 2026, Santa Barbara County supervisors received a progress report on their Accela implementation and directed staff to pursue future priorities and improvements to the software, which opens a window to propose an Accela-integrated instant solar permitting add-on."
    },
    {
     "body": "BOARD OF SUPERVISORS",
@@ -557,15 +600,15 @@
     "quote": "provide plan check and business inspection services in the amount of $38,140.00",
     "signal": "building_capacity",
     "url": "https://santabarbara.legistar.com/LegislationDetail.aspx?ID=29100&GUID=366095AF-4FB0-4051-A3D4-D0D2B23CC1D1",
-    "why_now": "On July 7, 2026 the Board of Supervisors approved a $38,140 contract with Wallace Group for outside plan check and inspection services through June 30, 2027, signaling the county is supplementing its in-house plan review capacity."
+    "why_now": "On July 7, 2026, Santa Barbara County supervisors approved a $38,140 contract with Wallace Group for outside plan check and inspection services through June 30, 2027, which suggests the county is relying on outside help for plan review."
    }
   ],
-  "jurisdiction": "Santa Barbara",
-  "kind": "city",
-  "name": "City of Santa Barbara",
+  "jurisdiction": "Santa Barbara County",
+  "kind": "county",
+  "name": "Santa Barbara County",
   "next_meeting": "2026-12-22",
   "next_meeting_body": "BOARD OF SUPERVISORS",
-  "population": 87291,
+  "population": 444500,
   "sb379_covered": true,
   "score": 1.94,
   "signals": [
@@ -1306,15 +1349,15 @@
     "quote": "Mutual Non-Disclosure Agreement with Bluebeam, Inc.",
     "signal": "permit_system_contract",
     "url": "https://sanbernardino.legistar.com/LegislationDetail.aspx?ID=80914&GUID=D8B03C2D-503A-4AE3-8B85-21E81D90D5F5",
-    "why_now": "On 2026-06-23 the San Bernardino Board approved a mutual non-disclosure agreement with Bluebeam, Inc., which may come before a plan review software purchase, though the attachments suggest it is with the public health department and the item never mentions permits."
+    "why_now": "On June 23, 2026, San Bernardino County supervisors approved a mutual non-disclosure agreement between the Department of Public Health and Bluebeam, Inc., which may signal early talks about plan review software."
    }
   ],
-  "jurisdiction": "San Bernardino",
-  "kind": "city",
-  "name": "City of San Bernardino",
+  "jurisdiction": "San Bernardino County",
+  "kind": "county",
+  "name": "San Bernardino County",
   "next_meeting": "",
   "next_meeting_body": "",
-  "population": 224775,
+  "population": 2214281,
   "sb379_covered": true,
   "score": 0.32,
   "signals": [
@@ -1323,6 +1366,37 @@
   "slug": "sanbernardino",
   "status": "pending review",
   "top_signal": "permit_system_contract"
+ },
+ {
+  "county": "Monterey County",
+  "evidence": [
+   {
+    "body": "County of Monterey Zoning Administrator",
+    "confidence": "low",
+    "date": "2026-07-30",
+    "id": "monterey:279882",
+    "next_meeting": "",
+    "points": 0.2154,
+    "quote": "Constituent had a comment regarding Accela system and documentation not being able to upload",
+    "signal": "building_capacity",
+    "url": "https://monterey.legistar.com/MeetingDetail.aspx?LEGID=8952&GID=215&G=8138BA54-6F95-4EAC-8386-489031174587",
+    "why_now": "At the July 30, 2026 Monterey County Zoning Administrator meeting, a member of the public complained that documents could not be uploaded to the county's Accela permit system."
+   }
+  ],
+  "jurisdiction": "Monterey County",
+  "kind": "county",
+  "name": "Monterey County",
+  "next_meeting": "2026-12-14",
+  "next_meeting_body": "Board of Supervisors Human Resources Committee",
+  "population": 436251,
+  "sb379_covered": true,
+  "score": 0.22,
+  "signals": [
+   "building_capacity"
+  ],
+  "slug": "monterey",
+  "status": "pending review",
+  "top_signal": "building_capacity"
  },
  {
   "county": "Alameda County",

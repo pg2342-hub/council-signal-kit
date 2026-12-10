@@ -1,10 +1,10 @@
 {
  "as_of": "2026-12-10",
  "check_notes": {},
- "claude_hits": 92,
- "claude_read": 816,
- "clients_fetched": 56,
- "clients_found": 56,
+ "claude_hits": 95,
+ "claude_read": 822,
+ "clients_fetched": 57,
+ "clients_found": 57,
  "clients_skipped": [
   {
    "jurisdiction": "Adelanto",
@@ -7447,11 +7447,6 @@
    "why": "skipped: HTTP 403 (akamai)"
   },
   {
-   "jurisdiction": "Napa",
-   "slug": "napacity",
-   "why": "skipped: duplicate slug for a jurisdiction already found"
-  },
-  {
    "jurisdiction": "Napa County",
    "slug": "napacounty",
    "why": "skipped: HTTP 403 (akamai)"
@@ -10813,14 +10808,14 @@
   }
  ],
  "covered_clients": 52,
- "items": 74726,
- "meetings": 3698,
+ "items": 75286,
+ "meetings": 3719,
  "prefilter_by_signal": {
   "building_capacity": 211,
-  "energy_permit_rule": 133,
+  "energy_permit_rule": 135,
   "online_permit_mandate": 4,
   "permit_modernization_funding": 77,
-  "permit_system_contract": 401
+  "permit_system_contract": 405
  },
- "prefilter_hits": 816
+ "prefilter_hits": 822
 }
