@@ -74,7 +74,7 @@ def test_quote_must_be_in_text():
     assert not R.quote_ok("Tyler", t)  # under 4 words
 
 
-def test_check_drops_bad_quotes_unknown_signals_and_low_confidence():
+def test_check_drops_bad_quotes_and_unknown_signals_and_honors_zero_weight():
     r = row("Approve agreement with Accela Inc for the land management system replacement")
     ans = {
         "hits": [
@@ -86,8 +86,10 @@ def test_check_drops_bad_quotes_unknown_signals_and_low_confidence():
         "why_now": "x",
     }
     hits, notes = R.check(ans, r, SPEC, SPEC["confidence_multiplier"])
-    assert [h["signal"] for h in hits] == ["permit_system_contract"]
-    assert len(notes) == 3
+    assert [h["signal"] for h in hits] == ["permit_system_contract", "energy_permit_rule"]
+    assert len(notes) == 2
+    hits, notes = R.check(ans, r, SPEC, {"high": 1.0, "medium": 0.6, "low": 0.0})
+    assert [h["signal"] for h in hits] == ["permit_system_contract"] and len(notes) == 3
 
 
 def test_schema_enums_match_spec():
@@ -123,6 +125,25 @@ def test_score_counts_a_matter_once_and_decays_with_age():
     assert len(a["evidence"]) == 1 and a["evidence"][0]["id"] == "a:2"
     assert a["score"] == 4.0 and a["next_meeting"] == "2026-12-15"
     assert math.isclose(acc[1]["score"], 2.0, abs_tol=0.01)  # 90 days old = half
+
+
+def test_repeat_items_on_one_signal_add_less():
+    rows = {f"a:{n}": row("t", f"a:{n}", slug="a", matter_id=n, date="2026-11-01") for n in range(3)}
+    hit = [{"signal": "building_capacity", "quote": "q", "confidence": "high"}]
+    checks = {i: {"hits": hit, "notes": [], "why_now": ""} for i in rows}
+    clients = [
+        {
+            "slug": "a",
+            "jurisdiction": "A",
+            "kind": "city",
+            "county": "C",
+            "population": 1,
+            "sb379_covered": True,
+            "status": "ok",
+        }
+    ]
+    acc = P.accounts(checks, rows, SPEC, clients, {}, "2026-11-01")
+    assert acc[0]["score"] == 3.5  # 2 + 1 + 0.5
 
 
 def test_prf_item_and_pair_levels():

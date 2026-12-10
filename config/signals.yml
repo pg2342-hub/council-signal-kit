@@ -7,6 +7,8 @@
 # rerun `python scripts/run.py` (see README, "Runbook for the customer's admin").
 
 recency_half_life_days: 90
+# Account score: per evidence item, weight x confidence multiplier x 0.5^(age / half life). Within one signal the
+# k-th strongest item counts 0.5^k, so ten plan check contracts do not outweigh one mandate item.
 confidence_multiplier: {high: 1.0, medium: 0.6, low: 0.3}
 
 signals:

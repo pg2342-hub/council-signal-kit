@@ -135,6 +135,8 @@ def accounts(checks, rows, spec, clients, upcoming, as_of):
         for e in ev:
             by_sig[e["signal"]].append(e["points"])
         top = max(sorted(by_sig), key=lambda s: math.fsum(by_sig[s]))
+        # more items on the same signal add less: the k-th strongest counts 0.5^k
+        score = math.fsum(p * 0.5**k for pts in by_sig.values() for k, p in enumerate(sorted(pts, reverse=True)))
         c = meta[slug]
         nm = next_meeting(upcoming, slug, ev[0]["body"])
         out.append(
@@ -146,7 +148,7 @@ def accounts(checks, rows, spec, clients, upcoming, as_of):
                 "county": c["county"],
                 "population": c["population"],
                 "sb379_covered": c["sb379_covered"],
-                "score": round(math.fsum(e["points"] for e in ev), 2),
+                "score": round(score, 2),
                 "signals": sorted(by_sig),
                 "top_signal": top,
                 "next_meeting": nm["date"] if nm else "",

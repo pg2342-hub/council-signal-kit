@@ -178,7 +178,7 @@
   "next_meeting_body": "City Council",
   "population": 112539,
   "sb379_covered": true,
-  "score": 16.75,
+  "score": 10.93,
   "signals": [
    "building_capacity",
    "energy_permit_rule",
@@ -248,7 +248,7 @@
   "next_meeting_body": "Senior Advisory Committee",
   "population": 87316,
   "sb379_covered": true,
-  "score": 4.39,
+  "score": 4.12,
   "signals": [
    "building_capacity",
    "energy_permit_rule",
@@ -350,74 +350,6 @@
   "county": "San Bernardino County",
   "evidence": [
    {
-    "body": "City Council",
-    "confidence": "high",
-    "date": "2026-06-16",
-    "id": "chino:52217",
-    "next_meeting": "2026-12-15",
-    "points": 1.0234,
-    "quote": "Approve Contract Amendment #4 with E-Plan Inc., for Electronic Plan Review Software Licenses through June 30, 2027",
-    "signal": "permit_system_contract",
-    "url": "https://chino.legistar.com/LegislationDetail.aspx?ID=3011&GUID=8733FAE9-D912-4C66-83CF-B69464E775C3",
-    "why_now": "On June 16, 2026, Chino City Council is set to approve a $161,000 amendment extending its E-Plan electronic plan review software licenses through June 30, 2027, bringing the contract total to $482,000."
-   },
-   {
-    "body": "City Council",
-    "confidence": "high",
-    "date": "2026-06-16",
-    "id": "chino:52244",
-    "next_meeting": "2026-12-15",
-    "points": 1.0234,
-    "quote": "Contract Amendment with IK Consulting, LLC for Accela Training and Consulting Services",
-    "signal": "permit_system_contract",
-    "url": "https://chino.legistar.com/LegislationDetail.aspx?ID=3140&GUID=2C9494F4-7ADF-4A63-9DF8-8DFDF87A00D5",
-    "why_now": "On June 16, 2026, Chino's City Council is approving Amendment #4 with IK Consulting for Accela training and consulting, extending it through June 30, 2027 and raising the not-to-exceed amount to $250,000. This shows the city is actively investing in its Accela permit system."
-   },
-   {
-    "body": "City Council",
-    "confidence": "medium",
-    "date": "2026-07-07",
-    "id": "chino:53411",
-    "next_meeting": "2026-12-15",
-    "points": 0.3609,
-    "quote": "General Plan Check Services provided by Bureau Veritas North America, Inc.",
-    "signal": "building_capacity",
-    "url": "https://chino.legistar.com/LegislationDetail.aspx?ID=3176&GUID=3AFF5562-49CE-4D68-8876-E9BD72CD587F",
-    "why_now": "On July 7, 2026 Chino's City Council is adding $150,000 from General Fund reserves for outside plan check services by Bureau Veritas, which suggests the development review workload is more than staff can handle."
-   },
-   {
-    "body": "City Council",
-    "confidence": "medium",
-    "date": "2026-06-16",
-    "id": "chino:52214",
-    "next_meeting": "2026-12-15",
-    "points": 0.307,
-    "quote": "General Plan Check Services and Other Related Engineering Services",
-    "signal": "building_capacity",
-    "url": "https://chino.legistar.com/LegislationDetail.aspx?ID=2873&GUID=8A0C3228-CF54-4803-B1F7-3F8AD4D4D3AF",
-    "why_now": "On June 16, 2026, Chino City Council is awarding outside plan check service agreements to Cannon, WestLAND and Bureau Veritas, signaling reliance on consultants for permit review capacity."
-   }
-  ],
-  "jurisdiction": "Chino",
-  "kind": "city",
-  "name": "City of Chino",
-  "next_meeting": "2026-12-15",
-  "next_meeting_body": "City Council",
-  "population": 94010,
-  "sb379_covered": true,
-  "score": 2.71,
-  "signals": [
-   "building_capacity",
-   "permit_system_contract"
-  ],
-  "slug": "chino",
-  "status": "pending review",
-  "top_signal": "permit_system_contract"
- },
- {
-  "county": "San Bernardino County",
-  "evidence": [
-   {
     "body": "City Council ",
     "confidence": "high",
     "date": "2026-10-06",
@@ -444,105 +376,6 @@
   "slug": "hesperia",
   "status": "pending review",
   "top_signal": "permit_system_contract"
- },
- {
-  "county": "Santa Barbara County",
-  "evidence": [
-   {
-    "body": "BOARD OF SUPERVISORS",
-    "confidence": "high",
-    "date": "2026-07-07",
-    "id": "santabarbara:118539",
-    "next_meeting": "2026-12-22",
-    "points": 1.203,
-    "quote": "five-year Agreement with Accela, Inc. for the procurement of Accela licenses and services",
-    "signal": "permit_system_contract",
-    "url": "https://santabarbara.legistar.com/LegislationDetail.aspx?ID=29087&GUID=65078305-5CA8-4695-B535-D1970EF5585F",
-    "why_now": "On July 7, 2026 the Board of Supervisors approved a five-year, $5.7 million Accela licensing and services agreement running July 1, 2026 through June 30, 2031, confirming Accela as the permit platform to integrate with."
-   },
-   {
-    "body": "BOARD OF SUPERVISORS",
-    "confidence": "medium",
-    "date": "2026-07-14",
-    "id": "santabarbara:118680",
-    "next_meeting": "2026-12-22",
-    "points": 0.7618,
-    "quote": "progress of the Accela platform implementation and planned future updates",
-    "signal": "permit_system_contract",
-    "url": "https://santabarbara.legistar.com/LegislationDetail.aspx?ID=29156&GUID=5B4A631E-48D0-4219-9819-DE6D7D62F2B4",
-    "why_now": "On July 14, 2026 the Board of Supervisors received a progress report on its Accela implementation and directed staff to work on future priorities and improvements to the software, opening a window for Accela-integrated add-ons."
-   },
-   {
-    "body": "BOARD OF SUPERVISORS",
-    "confidence": "medium",
-    "date": "2026-07-07",
-    "id": "santabarbara:118546",
-    "next_meeting": "2026-12-22",
-    "points": 0.3609,
-    "quote": "provide plan check and business inspection services in the amount of $38,140.00",
-    "signal": "building_capacity",
-    "url": "https://santabarbara.legistar.com/LegislationDetail.aspx?ID=29100&GUID=366095AF-4FB0-4051-A3D4-D0D2B23CC1D1",
-    "why_now": "On July 7, 2026 the Board of Supervisors approved a $38,140 contract with Wallace Group for outside plan check and inspection services through June 30, 2027, signaling the county is supplementing its in-house plan review capacity."
-   }
-  ],
-  "jurisdiction": "Santa Barbara",
-  "kind": "city",
-  "name": "City of Santa Barbara",
-  "next_meeting": "2026-12-22",
-  "next_meeting_body": "BOARD OF SUPERVISORS",
-  "population": 87291,
-  "sb379_covered": true,
-  "score": 2.33,
-  "signals": [
-   "building_capacity",
-   "permit_system_contract"
-  ],
-  "slug": "santabarbara",
-  "status": "pending review",
-  "top_signal": "permit_system_contract"
- },
- {
-  "county": "Santa Clara County",
-  "evidence": [
-   {
-    "body": "City Council",
-    "confidence": "high",
-    "date": "2026-08-11",
-    "id": "sunnyvaleca:182165",
-    "next_meeting": "",
-    "points": 1.1814,
-    "quote": "Make Supplemental Findings for the Locally Adopted Energy Standards",
-    "signal": "energy_permit_rule",
-    "url": "https://sunnyvaleca.legistar.com/LegislationDetail.aspx?ID=17070&GUID=FEB8160F-5943-4E4E-98D3-B798B356241D",
-    "why_now": "On August 11, 2026, Sunnyvale City Council is adopting Ordinance No. 3260-26 to add findings for its local energy standards (reach code) and amend its local amendments to the 2025 California Building Standards Code in Title 16."
-   },
-   {
-    "body": "City Council",
-    "confidence": "high",
-    "date": "2026-07-28",
-    "id": "sunnyvaleca:181770",
-    "next_meeting": "",
-    "points": 1.0607,
-    "quote": "Revise the Recently Adopted 2025 Triennial California Building Code Amendments with Clarifications Related to the Energy Code and Green Building Code",
-    "signal": "energy_permit_rule",
-    "url": "https://sunnyvaleca.legistar.com/LegislationDetail.aspx?ID=16188&GUID=7AEDD936-DA73-450D-92D8-0223E380EE7D",
-    "why_now": "On July 28, 2026, Sunnyvale City Council introduced an ordinance revising its local 2025 California Building Code amendments with clarifications to the Energy Code and Green Building Code, presented by Chief Building Officer Suzanne Park."
-   }
-  ],
-  "jurisdiction": "Sunnyvale",
-  "kind": "city",
-  "name": "City of Sunnyvale",
-  "next_meeting": "2026-12-16",
-  "next_meeting_body": "Arts Commission",
-  "population": 156792,
-  "sb379_covered": true,
-  "score": 2.24,
-  "signals": [
-   "energy_permit_rule"
-  ],
-  "slug": "sunnyvaleca",
-  "status": "would approve: hand label confirms sunnyvaleca:182165",
-  "top_signal": "energy_permit_rule"
  },
  {
   "county": "Los Angeles County",
@@ -620,47 +453,128 @@
   "top_signal": "permit_system_contract"
  },
  {
-  "county": "Los Angeles County",
+  "county": "San Bernardino County",
   "evidence": [
    {
     "body": "City Council",
     "confidence": "high",
-    "date": "2026-07-28",
-    "id": "cityofsignalhill:77286",
-    "next_meeting": "",
-    "points": 1.0607,
-    "quote": "AMEND TITLE 15 (BUILDING AND CONSTRUCTION) TO COMPLY WITH STATE LAW REGARDING ELECTRIC VEHICLE CHARGING STATIONS",
-    "signal": "energy_permit_rule",
-    "url": "https://cityofsignalhill.legistar.com/LegislationDetail.aspx?ID=4563&GUID=B517CC2F-8DEE-4A9D-ACDA-6B89D8EB8254",
-    "why_now": "Signal Hill's City Council is adopting, on second reading on July 28, 2026, an ordinance amending Title 15 to streamline EV charging station permits under AB 1236, with an EV permit checklist attached."
+    "date": "2026-06-16",
+    "id": "chino:52217",
+    "next_meeting": "2026-12-15",
+    "points": 1.0234,
+    "quote": "Approve Contract Amendment #4 with E-Plan Inc., for Electronic Plan Review Software Licenses through June 30, 2027",
+    "signal": "permit_system_contract",
+    "url": "https://chino.legistar.com/LegislationDetail.aspx?ID=3011&GUID=8733FAE9-D912-4C66-83CF-B69464E775C3",
+    "why_now": "On June 16, 2026, Chino City Council is set to approve a $161,000 amendment extending its E-Plan electronic plan review software licenses through June 30, 2027, bringing the contract total to $482,000."
    },
    {
     "body": "City Council",
     "confidence": "high",
-    "date": "2026-07-14",
-    "id": "cityofsignalhill:77152",
-    "next_meeting": "",
-    "points": 0.9522,
-    "quote": "AMEND TITLE 15 (BUILDING AND CONSTRUCTION) TO COMPLY WITH STATE LAW REGARDING ELECTRIC VEHICLE CHARGING STATIONS",
-    "signal": "energy_permit_rule",
-    "url": "https://cityofsignalhill.legistar.com/LegislationDetail.aspx?ID=4555&GUID=78D32CE9-0FD7-4661-9C6F-5A044E5F3354",
-    "why_now": "On July 14, 2026, Signal Hill's City Council is considering an ordinance amending Title 15 to comply with AB 1236 for streamlined EV charging station permitting, including an EV checklist."
+    "date": "2026-06-16",
+    "id": "chino:52244",
+    "next_meeting": "2026-12-15",
+    "points": 1.0234,
+    "quote": "Contract Amendment with IK Consulting, LLC for Accela Training and Consulting Services",
+    "signal": "permit_system_contract",
+    "url": "https://chino.legistar.com/LegislationDetail.aspx?ID=3140&GUID=2C9494F4-7ADF-4A63-9DF8-8DFDF87A00D5",
+    "why_now": "On June 16, 2026, Chino's City Council is approving Amendment #4 with IK Consulting for Accela training and consulting, extending it through June 30, 2027 and raising the not-to-exceed amount to $250,000. This shows the city is actively investing in its Accela permit system."
+   },
+   {
+    "body": "City Council",
+    "confidence": "medium",
+    "date": "2026-07-07",
+    "id": "chino:53411",
+    "next_meeting": "2026-12-15",
+    "points": 0.3609,
+    "quote": "General Plan Check Services provided by Bureau Veritas North America, Inc.",
+    "signal": "building_capacity",
+    "url": "https://chino.legistar.com/LegislationDetail.aspx?ID=3176&GUID=3AFF5562-49CE-4D68-8876-E9BD72CD587F",
+    "why_now": "On July 7, 2026 Chino's City Council is adding $150,000 from General Fund reserves for outside plan check services by Bureau Veritas, which suggests the development review workload is more than staff can handle."
+   },
+   {
+    "body": "City Council",
+    "confidence": "medium",
+    "date": "2026-06-16",
+    "id": "chino:52214",
+    "next_meeting": "2026-12-15",
+    "points": 0.307,
+    "quote": "General Plan Check Services and Other Related Engineering Services",
+    "signal": "building_capacity",
+    "url": "https://chino.legistar.com/LegislationDetail.aspx?ID=2873&GUID=8A0C3228-CF54-4803-B1F7-3F8AD4D4D3AF",
+    "why_now": "On June 16, 2026, Chino City Council is awarding outside plan check service agreements to Cannon, WestLAND and Bureau Veritas, signaling reliance on consultants for permit review capacity."
    }
   ],
-  "jurisdiction": "Signal Hill",
+  "jurisdiction": "Chino",
   "kind": "city",
-  "name": "City of Signal Hill",
-  "next_meeting": "",
-  "next_meeting_body": "",
-  "population": 11279,
+  "name": "City of Chino",
+  "next_meeting": "2026-12-15",
+  "next_meeting_body": "City Council",
+  "population": 94010,
   "sb379_covered": true,
-  "score": 2.01,
+  "score": 2.05,
   "signals": [
-   "energy_permit_rule"
+   "building_capacity",
+   "permit_system_contract"
   ],
-  "slug": "cityofsignalhill",
-  "status": "would approve: hand label confirms cityofsignalhill:77286",
-  "top_signal": "energy_permit_rule"
+  "slug": "chino",
+  "status": "pending review",
+  "top_signal": "permit_system_contract"
+ },
+ {
+  "county": "Santa Barbara County",
+  "evidence": [
+   {
+    "body": "BOARD OF SUPERVISORS",
+    "confidence": "high",
+    "date": "2026-07-07",
+    "id": "santabarbara:118539",
+    "next_meeting": "2026-12-22",
+    "points": 1.203,
+    "quote": "five-year Agreement with Accela, Inc. for the procurement of Accela licenses and services",
+    "signal": "permit_system_contract",
+    "url": "https://santabarbara.legistar.com/LegislationDetail.aspx?ID=29087&GUID=65078305-5CA8-4695-B535-D1970EF5585F",
+    "why_now": "On July 7, 2026 the Board of Supervisors approved a five-year, $5.7 million Accela licensing and services agreement running July 1, 2026 through June 30, 2031, confirming Accela as the permit platform to integrate with."
+   },
+   {
+    "body": "BOARD OF SUPERVISORS",
+    "confidence": "medium",
+    "date": "2026-07-14",
+    "id": "santabarbara:118680",
+    "next_meeting": "2026-12-22",
+    "points": 0.7618,
+    "quote": "progress of the Accela platform implementation and planned future updates",
+    "signal": "permit_system_contract",
+    "url": "https://santabarbara.legistar.com/LegislationDetail.aspx?ID=29156&GUID=5B4A631E-48D0-4219-9819-DE6D7D62F2B4",
+    "why_now": "On July 14, 2026 the Board of Supervisors received a progress report on its Accela implementation and directed staff to work on future priorities and improvements to the software, opening a window for Accela-integrated add-ons."
+   },
+   {
+    "body": "BOARD OF SUPERVISORS",
+    "confidence": "medium",
+    "date": "2026-07-07",
+    "id": "santabarbara:118546",
+    "next_meeting": "2026-12-22",
+    "points": 0.3609,
+    "quote": "provide plan check and business inspection services in the amount of $38,140.00",
+    "signal": "building_capacity",
+    "url": "https://santabarbara.legistar.com/LegislationDetail.aspx?ID=29100&GUID=366095AF-4FB0-4051-A3D4-D0D2B23CC1D1",
+    "why_now": "On July 7, 2026 the Board of Supervisors approved a $38,140 contract with Wallace Group for outside plan check and inspection services through June 30, 2027, signaling the county is supplementing its in-house plan review capacity."
+   }
+  ],
+  "jurisdiction": "Santa Barbara",
+  "kind": "city",
+  "name": "City of Santa Barbara",
+  "next_meeting": "2026-12-22",
+  "next_meeting_body": "BOARD OF SUPERVISORS",
+  "population": 87291,
+  "sb379_covered": true,
+  "score": 1.94,
+  "signals": [
+   "building_capacity",
+   "permit_system_contract"
+  ],
+  "slug": "santabarbara",
+  "status": "pending review",
+  "top_signal": "permit_system_contract"
  },
  {
   "county": "Merced County",
@@ -707,6 +621,49 @@
   "top_signal": "building_capacity"
  },
  {
+  "county": "Santa Clara County",
+  "evidence": [
+   {
+    "body": "City Council",
+    "confidence": "high",
+    "date": "2026-08-11",
+    "id": "sunnyvaleca:182165",
+    "next_meeting": "",
+    "points": 1.1814,
+    "quote": "Make Supplemental Findings for the Locally Adopted Energy Standards",
+    "signal": "energy_permit_rule",
+    "url": "https://sunnyvaleca.legistar.com/LegislationDetail.aspx?ID=17070&GUID=FEB8160F-5943-4E4E-98D3-B798B356241D",
+    "why_now": "On August 11, 2026, Sunnyvale City Council is adopting Ordinance No. 3260-26 to add findings for its local energy standards (reach code) and amend its local amendments to the 2025 California Building Standards Code in Title 16."
+   },
+   {
+    "body": "City Council",
+    "confidence": "high",
+    "date": "2026-07-28",
+    "id": "sunnyvaleca:181770",
+    "next_meeting": "",
+    "points": 1.0607,
+    "quote": "Revise the Recently Adopted 2025 Triennial California Building Code Amendments with Clarifications Related to the Energy Code and Green Building Code",
+    "signal": "energy_permit_rule",
+    "url": "https://sunnyvaleca.legistar.com/LegislationDetail.aspx?ID=16188&GUID=7AEDD936-DA73-450D-92D8-0223E380EE7D",
+    "why_now": "On July 28, 2026, Sunnyvale City Council introduced an ordinance revising its local 2025 California Building Code amendments with clarifications to the Energy Code and Green Building Code, presented by Chief Building Officer Suzanne Park."
+   }
+  ],
+  "jurisdiction": "Sunnyvale",
+  "kind": "city",
+  "name": "City of Sunnyvale",
+  "next_meeting": "2026-12-16",
+  "next_meeting_body": "Arts Commission",
+  "population": 156792,
+  "sb379_covered": true,
+  "score": 1.71,
+  "signals": [
+   "energy_permit_rule"
+  ],
+  "slug": "sunnyvaleca",
+  "status": "would approve: hand label confirms sunnyvaleca:182165",
+  "top_signal": "energy_permit_rule"
+ },
+ {
   "county": "San Mateo County",
   "evidence": [
    {
@@ -741,7 +698,7 @@
   "next_meeting_body": "Library Board of Trustees",
   "population": 30885,
   "sb379_covered": true,
-  "score": 1.88,
+  "score": 1.61,
   "signals": [
    "energy_permit_rule"
   ],
@@ -750,83 +707,47 @@
   "top_signal": "energy_permit_rule"
  },
  {
-  "county": "San Bernardino County",
+  "county": "Los Angeles County",
   "evidence": [
    {
     "body": "City Council",
     "confidence": "high",
-    "date": "2026-06-23",
-    "id": "rialto:77097",
-    "next_meeting": "2026-12-22",
-    "points": 0.54,
-    "quote": "they currently have one full-time Plans Examiner in Building and Safety but he also spends some of his time doing some inspections as well",
-    "signal": "building_capacity",
-    "url": "https://rialto.legistar.com/MeetingDetail.aspx?LEGID=3365&GID=219&G=2EB674DC-8DEB-46F4-B912-FF4DE16B0204",
-    "why_now": "At the June 23, 2026 Rialto City Council meeting, council members said residents complain that plan checks take too long. They noted Building and Safety has only one full-time plans examiner and relies on contract plan checkers, and they questioned whether in-house staffing would be better."
+    "date": "2026-07-28",
+    "id": "cityofsignalhill:77286",
+    "next_meeting": "",
+    "points": 1.0607,
+    "quote": "AMEND TITLE 15 (BUILDING AND CONSTRUCTION) TO COMPLY WITH STATE LAW REGARDING ELECTRIC VEHICLE CHARGING STATIONS",
+    "signal": "energy_permit_rule",
+    "url": "https://cityofsignalhill.legistar.com/LegislationDetail.aspx?ID=4563&GUID=B517CC2F-8DEE-4A9D-ACDA-6B89D8EB8254",
+    "why_now": "Signal Hill's City Council is adopting, on second reading on July 28, 2026, an ordinance amending Title 15 to streamline EV charging station permits under AB 1236, with an EV permit checklist attached."
    },
    {
     "body": "City Council",
     "confidence": "high",
-    "date": "2026-06-23",
-    "id": "rialto:77103",
-    "next_meeting": "2026-12-22",
-    "points": 0.54,
-    "quote": "Public Works and Community Development are asking for substantial amounts for contract services which include inspections and plan check review",
-    "signal": "building_capacity",
-    "url": "https://rialto.legistar.com/MeetingDetail.aspx?LEGID=3365&GID=219&G=2EB674DC-8DEB-46F4-B912-FF4DE16B0204",
-    "why_now": "At the June 23, 2026 budget hearing, Rialto's council proposed funding only 50% of contract plan check and inspection services, pressing staff to hire in-house replacements and report back on recruitment in December."
-   },
-   {
-    "body": "City Council",
-    "confidence": "medium",
-    "date": "2026-06-23",
-    "id": "rialto:77094",
-    "next_meeting": "2026-12-22",
-    "points": 0.324,
-    "quote": "they have seen an issue with their plan check companies and inspection services",
-    "signal": "building_capacity",
-    "url": "https://rialto.legistar.com/MeetingDetail.aspx?LEGID=3365&GID=219&G=2EB674DC-8DEB-46F4-B912-FF4DE16B0204",
-    "why_now": "During Rialto's June 23, 2026 budget discussion, the City Manager said contracted plan check and inspection services are not performing at the level of full-time staff, and the Mayor backed hiring permanent employees."
-   },
-   {
-    "body": "City Council",
-    "confidence": "low",
-    "date": "2026-07-28",
-    "id": "rialto:77168",
-    "next_meeting": "2026-12-22",
-    "points": 0.2121,
-    "quote": "On-Call Fire Plan Check, Fire Inspection and Additional Fire Support Services",
-    "signal": "building_capacity",
-    "url": "https://rialto.legistar.com/LegislationDetail.aspx?ID=15912&GUID=D8D21DCA-DAFB-46ED-8A05-70552E084AA2",
-    "why_now": "On July 28, 2026, Rialto's City Council is set to approve on-call contracts with four consultants for fire plan check and fire inspection, a sign the city is outsourcing part of its plan review workload."
-   },
-   {
-    "body": "Economic Development Committee",
-    "confidence": "low",
-    "date": "2026-06-25",
-    "id": "rialto:77069",
+    "date": "2026-07-14",
+    "id": "cityofsignalhill:77152",
     "next_meeting": "",
-    "points": 0.1645,
-    "quote": "Building & Safety Plan Review Status Report",
-    "signal": "building_capacity",
-    "url": "https://rialto.legistar.com/LegislationDetail.aspx?ID=15890&GUID=0B7E451C-BE67-40E3-BBC0-AF0ADACDF68E",
-    "why_now": "Rialto's Economic Development Committee reviewed a Building & Safety plan review status report on June 25, 2026, which may show plan check workload or processing times."
+    "points": 0.9522,
+    "quote": "AMEND TITLE 15 (BUILDING AND CONSTRUCTION) TO COMPLY WITH STATE LAW REGARDING ELECTRIC VEHICLE CHARGING STATIONS",
+    "signal": "energy_permit_rule",
+    "url": "https://cityofsignalhill.legistar.com/LegislationDetail.aspx?ID=4555&GUID=78D32CE9-0FD7-4661-9C6F-5A044E5F3354",
+    "why_now": "On July 14, 2026, Signal Hill's City Council is considering an ordinance amending Title 15 to comply with AB 1236 for streamlined EV charging station permitting, including an EV checklist."
    }
   ],
-  "jurisdiction": "Rialto",
+  "jurisdiction": "Signal Hill",
   "kind": "city",
-  "name": "City of Rialto",
-  "next_meeting": "2026-12-22",
-  "next_meeting_body": "City Council",
-  "population": 104918,
+  "name": "City of Signal Hill",
+  "next_meeting": "",
+  "next_meeting_body": "",
+  "population": 11279,
   "sb379_covered": true,
-  "score": 1.78,
+  "score": 1.54,
   "signals": [
-   "building_capacity"
+   "energy_permit_rule"
   ],
-  "slug": "rialto",
-  "status": "would approve: hand label confirms rialto:77103",
-  "top_signal": "building_capacity"
+  "slug": "cityofsignalhill",
+  "status": "would approve: hand label confirms cityofsignalhill:77286",
+  "top_signal": "energy_permit_rule"
  },
  {
   "county": "Tehama County",
@@ -935,49 +856,6 @@
   "top_signal": "energy_permit_rule"
  },
  {
-  "county": "Contra Costa County",
-  "evidence": [
-   {
-    "body": "City Council",
-    "confidence": "high",
-    "date": "2026-06-15",
-    "id": "sanpablo:89012",
-    "next_meeting": "",
-    "points": 0.5078,
-    "quote": "ON-CALL INSPECTION, PLAN CHECK, PERMIT TECHNICIAN AND RELATED SERVICES",
-    "signal": "building_capacity",
-    "url": "https://sanpablo.legistar.com/LegislationDetail.aspx?ID=7431&GUID=AF1FB423-8F01-4394-BAB4-B5FE17EDC647",
-    "why_now": "San Pablo's City Council on June 15, 2026 adopted a two-year, up to $384,500 agreement with 4LEAF, Inc. for on-call inspection, plan check and permit technician services covering FY2026-27 through FY2027-28, which shows the building function is relying on outside staff."
-   },
-   {
-    "body": "City Council",
-    "confidence": "high",
-    "date": "2026-06-15",
-    "id": "sanpablo:89013",
-    "next_meeting": "",
-    "points": 0.5078,
-    "quote": "FOR ON-CALL PLAN CHECK, PLAT REVIEW, INSPECTION, PERMIT PROCESSING AND RELATED SERVICES",
-    "signal": "building_capacity",
-    "url": "https://sanpablo.legistar.com/LegislationDetail.aspx?ID=7432&GUID=4A309589-A1C5-41DF-B3A2-8AD085D0971F",
-    "why_now": "On June 15, 2026, San Pablo's City Council approved a two-year, up to $150,000 agreement with Bureau Veritas for on-call plan check, inspection and permit processing (FY2026-27 through 2027-28), which shows the building department is relying on outside help to handle permit workload."
-   }
-  ],
-  "jurisdiction": "San Pablo",
-  "kind": "city",
-  "name": "City of San Pablo",
-  "next_meeting": "",
-  "next_meeting_body": "",
-  "population": 31562,
-  "sb379_covered": true,
-  "score": 1.02,
-  "signals": [
-   "building_capacity"
-  ],
-  "slug": "sanpablo",
-  "status": "pending review",
-  "top_signal": "building_capacity"
- },
- {
   "county": "Orange County",
   "evidence": [
    {
@@ -1009,59 +887,82 @@
   "top_signal": "building_capacity"
  },
  {
-  "county": "Santa Clara County",
+  "county": "San Bernardino County",
   "evidence": [
    {
-    "body": "Planning Commission",
-    "confidence": "medium",
-    "date": "2026-07-14",
-    "id": "cupertino:100924",
-    "next_meeting": "",
-    "points": 0.3809,
-    "quote": "Study session on Permit Streamlining and Simplification for Small Home Upgrades",
+    "body": "City Council",
+    "confidence": "high",
+    "date": "2026-06-23",
+    "id": "rialto:77097",
+    "next_meeting": "2026-12-22",
+    "points": 0.54,
+    "quote": "they currently have one full-time Plans Examiner in Building and Safety but he also spends some of his time doing some inspections as well",
     "signal": "building_capacity",
-    "url": "https://cupertino.legistar.com/LegislationDetail.aspx?ID=16273&GUID=2AC2F90E-0BBD-4111-80E0-79215941C9F8",
-    "why_now": "Cupertino's Planning Commission is holding a study session on July 14, 2026 on streamlining and simplifying permits for small home upgrades, including findings from a local permitting outreach survey, so priorities and next steps are being set now."
+    "url": "https://rialto.legistar.com/MeetingDetail.aspx?LEGID=3365&GID=219&G=2EB674DC-8DEB-46F4-B912-FF4DE16B0204",
+    "why_now": "At the June 23, 2026 Rialto City Council meeting, council members said residents complain that plan checks take too long. They noted Building and Safety has only one full-time plans examiner and relies on contract plan checkers, and they questioned whether in-house staffing would be better."
    },
    {
-    "body": "Planning Commission",
+    "body": "City Council",
+    "confidence": "high",
+    "date": "2026-06-23",
+    "id": "rialto:77103",
+    "next_meeting": "2026-12-22",
+    "points": 0.54,
+    "quote": "Public Works and Community Development are asking for substantial amounts for contract services which include inspections and plan check review",
+    "signal": "building_capacity",
+    "url": "https://rialto.legistar.com/MeetingDetail.aspx?LEGID=3365&GID=219&G=2EB674DC-8DEB-46F4-B912-FF4DE16B0204",
+    "why_now": "At the June 23, 2026 budget hearing, Rialto's council proposed funding only 50% of contract plan check and inspection services, pressing staff to hire in-house replacements and report back on recruitment in December."
+   },
+   {
+    "body": "City Council",
+    "confidence": "medium",
+    "date": "2026-06-23",
+    "id": "rialto:77094",
+    "next_meeting": "2026-12-22",
+    "points": 0.324,
+    "quote": "they have seen an issue with their plan check companies and inspection services",
+    "signal": "building_capacity",
+    "url": "https://rialto.legistar.com/MeetingDetail.aspx?LEGID=3365&GID=219&G=2EB674DC-8DEB-46F4-B912-FF4DE16B0204",
+    "why_now": "During Rialto's June 23, 2026 budget discussion, the City Manager said contracted plan check and inspection services are not performing at the level of full-time staff, and the Mayor backed hiring permanent employees."
+   },
+   {
+    "body": "City Council",
     "confidence": "low",
-    "date": "2026-07-14",
-    "id": "cupertino:100924",
-    "next_meeting": "",
-    "points": 0.2857,
-    "quote": "discuss ongoing permit streamlining efforts, and provide input on priorities and potential next steps",
-    "signal": "energy_permit_rule",
-    "url": "https://cupertino.legistar.com/LegislationDetail.aspx?ID=16273&GUID=2AC2F90E-0BBD-4111-80E0-79215941C9F8",
-    "why_now": "Cupertino's Planning Commission is holding a study session on July 14, 2026 on streamlining and simplifying permits for small home upgrades, including findings from a local permitting outreach survey, so priorities and next steps are being set now."
+    "date": "2026-07-28",
+    "id": "rialto:77168",
+    "next_meeting": "2026-12-22",
+    "points": 0.2121,
+    "quote": "On-Call Fire Plan Check, Fire Inspection and Additional Fire Support Services",
+    "signal": "building_capacity",
+    "url": "https://rialto.legistar.com/LegislationDetail.aspx?ID=15912&GUID=D8D21DCA-DAFB-46ED-8A05-70552E084AA2",
+    "why_now": "On July 28, 2026, Rialto's City Council is set to approve on-call contracts with four consultants for fire plan check and fire inspection, a sign the city is outsourcing part of its plan review workload."
    },
    {
     "body": "Economic Development Committee",
     "confidence": "low",
-    "date": "2026-07-30",
-    "id": "cupertino:101164",
+    "date": "2026-06-25",
+    "id": "rialto:77069",
     "next_meeting": "",
-    "points": 0.2154,
-    "quote": "streamline the permitting process for small businesses",
+    "points": 0.1645,
+    "quote": "Building & Safety Plan Review Status Report",
     "signal": "building_capacity",
-    "url": "https://cupertino.legistar.com/LegislationDetail.aspx?ID=16383&GUID=808FE8BB-DCFD-48C2-951B-43EF6F1AE602",
-    "why_now": "Cupertino's Economic Development Committee on 2026-07-30 is reviewing an approach to evaluate streamlining the permitting process for small businesses."
+    "url": "https://rialto.legistar.com/LegislationDetail.aspx?ID=15890&GUID=0B7E451C-BE67-40E3-BBC0-AF0ADACDF68E",
+    "why_now": "Rialto's Economic Development Committee reviewed a Building & Safety plan review status report on June 25, 2026, which may show plan check workload or processing times."
    }
   ],
-  "jurisdiction": "Cupertino",
+  "jurisdiction": "Rialto",
   "kind": "city",
-  "name": "City of Cupertino",
-  "next_meeting": "2026-12-11",
-  "next_meeting_body": "Audit and Finance Committee",
-  "population": 58710,
+  "name": "City of Rialto",
+  "next_meeting": "2026-12-22",
+  "next_meeting_body": "City Council",
+  "population": 104918,
   "sb379_covered": true,
-  "score": 0.88,
+  "score": 0.93,
   "signals": [
-   "building_capacity",
-   "energy_permit_rule"
+   "building_capacity"
   ],
-  "slug": "cupertino",
-  "status": "would approve: hand label confirms cupertino:100924",
+  "slug": "rialto",
+  "status": "would approve: hand label confirms rialto:77103",
   "top_signal": "building_capacity"
  },
  {
@@ -1127,6 +1028,105 @@
   "top_signal": "building_capacity"
  },
  {
+  "county": "Santa Clara County",
+  "evidence": [
+   {
+    "body": "Planning Commission",
+    "confidence": "medium",
+    "date": "2026-07-14",
+    "id": "cupertino:100924",
+    "next_meeting": "",
+    "points": 0.3809,
+    "quote": "Study session on Permit Streamlining and Simplification for Small Home Upgrades",
+    "signal": "building_capacity",
+    "url": "https://cupertino.legistar.com/LegislationDetail.aspx?ID=16273&GUID=2AC2F90E-0BBD-4111-80E0-79215941C9F8",
+    "why_now": "Cupertino's Planning Commission is holding a study session on July 14, 2026 on streamlining and simplifying permits for small home upgrades, including findings from a local permitting outreach survey, so priorities and next steps are being set now."
+   },
+   {
+    "body": "Planning Commission",
+    "confidence": "low",
+    "date": "2026-07-14",
+    "id": "cupertino:100924",
+    "next_meeting": "",
+    "points": 0.2857,
+    "quote": "discuss ongoing permit streamlining efforts, and provide input on priorities and potential next steps",
+    "signal": "energy_permit_rule",
+    "url": "https://cupertino.legistar.com/LegislationDetail.aspx?ID=16273&GUID=2AC2F90E-0BBD-4111-80E0-79215941C9F8",
+    "why_now": "Cupertino's Planning Commission is holding a study session on July 14, 2026 on streamlining and simplifying permits for small home upgrades, including findings from a local permitting outreach survey, so priorities and next steps are being set now."
+   },
+   {
+    "body": "Economic Development Committee",
+    "confidence": "low",
+    "date": "2026-07-30",
+    "id": "cupertino:101164",
+    "next_meeting": "",
+    "points": 0.2154,
+    "quote": "streamline the permitting process for small businesses",
+    "signal": "building_capacity",
+    "url": "https://cupertino.legistar.com/LegislationDetail.aspx?ID=16383&GUID=808FE8BB-DCFD-48C2-951B-43EF6F1AE602",
+    "why_now": "Cupertino's Economic Development Committee on 2026-07-30 is reviewing an approach to evaluate streamlining the permitting process for small businesses."
+   }
+  ],
+  "jurisdiction": "Cupertino",
+  "kind": "city",
+  "name": "City of Cupertino",
+  "next_meeting": "2026-12-11",
+  "next_meeting_body": "Audit and Finance Committee",
+  "population": 58710,
+  "sb379_covered": true,
+  "score": 0.77,
+  "signals": [
+   "building_capacity",
+   "energy_permit_rule"
+  ],
+  "slug": "cupertino",
+  "status": "would approve: hand label confirms cupertino:100924",
+  "top_signal": "building_capacity"
+ },
+ {
+  "county": "Contra Costa County",
+  "evidence": [
+   {
+    "body": "City Council",
+    "confidence": "high",
+    "date": "2026-06-15",
+    "id": "sanpablo:89012",
+    "next_meeting": "",
+    "points": 0.5078,
+    "quote": "ON-CALL INSPECTION, PLAN CHECK, PERMIT TECHNICIAN AND RELATED SERVICES",
+    "signal": "building_capacity",
+    "url": "https://sanpablo.legistar.com/LegislationDetail.aspx?ID=7431&GUID=AF1FB423-8F01-4394-BAB4-B5FE17EDC647",
+    "why_now": "San Pablo's City Council on June 15, 2026 adopted a two-year, up to $384,500 agreement with 4LEAF, Inc. for on-call inspection, plan check and permit technician services covering FY2026-27 through FY2027-28, which shows the building function is relying on outside staff."
+   },
+   {
+    "body": "City Council",
+    "confidence": "high",
+    "date": "2026-06-15",
+    "id": "sanpablo:89013",
+    "next_meeting": "",
+    "points": 0.5078,
+    "quote": "FOR ON-CALL PLAN CHECK, PLAT REVIEW, INSPECTION, PERMIT PROCESSING AND RELATED SERVICES",
+    "signal": "building_capacity",
+    "url": "https://sanpablo.legistar.com/LegislationDetail.aspx?ID=7432&GUID=4A309589-A1C5-41DF-B3A2-8AD085D0971F",
+    "why_now": "On June 15, 2026, San Pablo's City Council approved a two-year, up to $150,000 agreement with Bureau Veritas for on-call plan check, inspection and permit processing (FY2026-27 through 2027-28), which shows the building department is relying on outside help to handle permit workload."
+   }
+  ],
+  "jurisdiction": "San Pablo",
+  "kind": "city",
+  "name": "City of San Pablo",
+  "next_meeting": "",
+  "next_meeting_body": "",
+  "population": 31562,
+  "sb379_covered": true,
+  "score": 0.76,
+  "signals": [
+   "building_capacity"
+  ],
+  "slug": "sanpablo",
+  "status": "pending review",
+  "top_signal": "building_capacity"
+ },
+ {
   "county": "Alameda County",
   "evidence": [
    {
@@ -1154,49 +1154,6 @@
    "building_capacity"
   ],
   "slug": "hayward",
-  "status": "pending review",
-  "top_signal": "building_capacity"
- },
- {
-  "county": "Riverside County",
-  "evidence": [
-   {
-    "body": "City Council",
-    "confidence": "medium",
-    "date": "2026-08-11",
-    "id": "temeculaca:45184",
-    "next_meeting": "2026-12-22",
-    "points": 0.4726,
-    "quote": "Fire Department Plan Review Services for Fiscal Year 2026-27",
-    "signal": "building_capacity",
-    "url": "https://temeculaca.legistar.com/LegislationDetail.aspx?ID=6692&GUID=7FD285BE-F252-4C37-9DEE-F7D36E72A55A",
-    "why_now": "On August 11, 2026, Temecula's City Council is approving a new agreement for outside fire department plan review services for FY 2026-27, which suggests the city relies on contract help for plan check."
-   },
-   {
-    "body": "City Council",
-    "confidence": "low",
-    "date": "2026-08-11",
-    "id": "temeculaca:45183",
-    "next_meeting": "2026-12-22",
-    "points": 0.2363,
-    "quote": "Proactive Fire Design & Consulting, Inc. for Fire Department Plan Review Services",
-    "signal": "building_capacity",
-    "url": "https://temeculaca.legistar.com/LegislationDetail.aspx?ID=6691&GUID=3A15C0B5-1F28-4617-A2F6-30765D2880DE",
-    "why_now": "On August 11, 2026, Temecula's City Council is approving a fifth amendment to its outside fire plan review services contract with Proactive Fire Design & Consulting, which suggests ongoing reliance on contract plan review capacity."
-   }
-  ],
-  "jurisdiction": "Temecula",
-  "kind": "city",
-  "name": "City of Temecula",
-  "next_meeting": "2026-12-22",
-  "next_meeting_body": "City Council",
-  "population": 112431,
-  "sb379_covered": true,
-  "score": 0.71,
-  "signals": [
-   "building_capacity"
-  ],
-  "slug": "temeculaca",
   "status": "pending review",
   "top_signal": "building_capacity"
  },
@@ -1259,6 +1216,49 @@
    "building_capacity"
   ],
   "slug": "fontana",
+  "status": "pending review",
+  "top_signal": "building_capacity"
+ },
+ {
+  "county": "Riverside County",
+  "evidence": [
+   {
+    "body": "City Council",
+    "confidence": "medium",
+    "date": "2026-08-11",
+    "id": "temeculaca:45184",
+    "next_meeting": "2026-12-22",
+    "points": 0.4726,
+    "quote": "Fire Department Plan Review Services for Fiscal Year 2026-27",
+    "signal": "building_capacity",
+    "url": "https://temeculaca.legistar.com/LegislationDetail.aspx?ID=6692&GUID=7FD285BE-F252-4C37-9DEE-F7D36E72A55A",
+    "why_now": "On August 11, 2026, Temecula's City Council is approving a new agreement for outside fire department plan review services for FY 2026-27, which suggests the city relies on contract help for plan check."
+   },
+   {
+    "body": "City Council",
+    "confidence": "low",
+    "date": "2026-08-11",
+    "id": "temeculaca:45183",
+    "next_meeting": "2026-12-22",
+    "points": 0.2363,
+    "quote": "Proactive Fire Design & Consulting, Inc. for Fire Department Plan Review Services",
+    "signal": "building_capacity",
+    "url": "https://temeculaca.legistar.com/LegislationDetail.aspx?ID=6691&GUID=3A15C0B5-1F28-4617-A2F6-30765D2880DE",
+    "why_now": "On August 11, 2026, Temecula's City Council is approving a fifth amendment to its outside fire plan review services contract with Proactive Fire Design & Consulting, which suggests ongoing reliance on contract plan review capacity."
+   }
+  ],
+  "jurisdiction": "Temecula",
+  "kind": "city",
+  "name": "City of Temecula",
+  "next_meeting": "2026-12-22",
+  "next_meeting_body": "City Council",
+  "population": 112431,
+  "sb379_covered": true,
+  "score": 0.59,
+  "signals": [
+   "building_capacity"
+  ],
+  "slug": "temeculaca",
   "status": "pending review",
   "top_signal": "building_capacity"
  },

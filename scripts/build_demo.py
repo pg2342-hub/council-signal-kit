@@ -111,6 +111,8 @@ def main():
     ko = ev.get("keyword_only", {}).get("item", {})
     runs = ev.get("keyword_claude_runs", [])
     agree = ev.get("agreement", {})
+    r1 = runs[0]["item"] if runs else {}
+    same_note = ", same on all 3 runs" if agree.get("same_on_all_runs") == agree.get("of") and len(runs) == 3 else ""
 
     seg = (
         '<button type="button" role="radio" aria-checked="true" data-s="all">All&nbsp; <span>'
@@ -171,7 +173,7 @@ def main():
 .head{{padding:8px 0 0}}
 .head h1{{margin:40px 0 14px}}
 .head .lead{{max-width:40em}}
-.card{{margin:36px 0 0;border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;overflow:hidden}}
+.card{{margin:36px 0 0;padding:0;border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;overflow:hidden}}
 .chead{{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px;padding:18px 24px;border-bottom:1px solid var(--rule)}}
 .chead h2{{all:unset;font:300 22px/1.2 var(--serif)}}
 .chead p{{margin:0;color:var(--ink-2);font-size:15px}}
@@ -188,7 +190,7 @@ def main():
 .board{{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px;padding:0 24px 20px;max-height:520px;overflow:auto}}
 .tile{{all:unset;box-sizing:border-box;display:grid;gap:6px;padding:14px 16px;border:1px solid var(--rule);border-radius:12px;background:var(--paper);cursor:pointer;min-width:0}}
 .tile:hover,.tile:focus-visible{{border-color:var(--ink)}}
-.tile[aria-pressed=true]{{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}}
+.tile[aria-pressed=true]{{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink);background:var(--paper);color:var(--ink)}}
 .tile b{{font:400 16px/1.25 var(--sans)}}
 .tile .sc{{display:flex;align-items:baseline;gap:6px;font-size:13px;color:var(--ink-2)}}
 .tile .sc strong{{font:300 26px/1 var(--serif);color:var(--ink);font-variant-numeric:tabular-nums}}
@@ -199,8 +201,9 @@ def main():
 .detail{{border-top:1px solid var(--rule);padding:18px 24px 22px;background:var(--paper)}}
 .detail h3{{margin:0 0 4px;font:300 24px/1.2 var(--serif)}}
 .detail .meta{{color:var(--ink-2);font-size:14px;margin:0 0 12px}}
-.evi{{display:grid;gap:10px;margin:0;padding:0;list-style:none}}
-.evi li{{border:1px solid var(--rule-soft);border-radius:10px;padding:12px 14px}}
+.evi{{display:grid;gap:10px;margin:0;padding:0;list-style:none;max-height:430px;overflow:auto}}
+.evi li{{border:1px solid var(--rule-soft);border-radius:10px;padding:12px 14px;min-width:0;overflow-wrap:anywhere}}
+.evi .tag{{white-space:normal;line-height:1.3}}
 .evi .top{{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline;font-size:13px;color:var(--ink-2)}}
 .evi q{{display:block;margin:8px 0 4px;font:400 15px/1.45 var(--serif)}}
 .evi p{{margin:0;font-size:14px}}
@@ -258,7 +261,7 @@ def main():
   <div class="sum">
     <div><b>{len(accts)}</b><span>accounts with at least one signal</span></div>
     <div><b>{data.get("claude_hits", 0)}</b><span>agenda items with a signal, of {data["items"]:,} read</span></div>
-    <div><b>{pct(kc.get("precision"))}</b><span>precision on {ev.get("labeled", 0)} hand-labeled items, mean of {len(runs)} runs</span></div>
+    <div><b>{pct(kc.get("precision"))}</b><span>precision on {ev.get("labeled", 0)} hand-labeled items: {r1.get("tp", 0)} of {r1.get("tp", 0) + r1.get("fp", 0)} flags right{same_note}</span></div>
     <div><b>{approved}</b><span>approved into the CRM file; the rest wait for review</span></div>
   </div>
   <div class="filt"><div class="seg" role="radiogroup" aria-label="Filter accounts by signal">{seg}</div></div>
@@ -331,7 +334,7 @@ function show(slug){{
  board.querySelectorAll('.tile').forEach(t=>t.setAttribute('aria-pressed',String(t.dataset.slug===slug)));
  if(!a){{detail.innerHTML='';return}}
  const ev=a.ev.filter(x=>filt==='all'||x.signal===filt);
- detail.innerHTML=`<h3>${{e(a.name)}}</h3><p class="meta">${{e(a.county)}}, population ${{a.pop.toLocaleString('en-US')}}${{a.covered?', covered by SB 379':''}} · score ${{a.score.toFixed(2)}} · ${{e(a.status)}}${{a.next?` · next ${{e(a.nextBody)}} meeting ${{e(a.next)}}`:''}}</p><ul class="evi">`+
+ detail.innerHTML=`<h3>${{e(a.name)}}</h3><p class="meta">${{e(a.county)}}, population ${{a.pop.toLocaleString('en-US')}}${{a.covered?', covered by SB 379':''}} · score ${{a.score.toFixed(2)}} · ${{a.status==='pending review'?'pending review':'approved on a hand-labeled item'}}${{a.next?` · next ${{e(a.nextBody)}} meeting ${{e(a.next)}}`:''}}</p><ul class="evi">`+
  ev.map(x=>`<li><div class="top"><span class="tag">${{e(SIGS[x.signal])}}</span><span>${{e(x.date)}}, ${{e(x.body)}}</span><span>${{e(x.confidence)}} confidence</span><a href="${{e(x.url)}}" target="_blank" rel="noopener">Open on Legistar</a></div><q>${{e(x.quote)}}</q><p>${{e(x.why_now)}}</p></li>`).join('')+'</ul>';
 }}
 function draw(){{

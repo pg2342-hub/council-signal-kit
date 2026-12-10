@@ -2279,15 +2279,15 @@
  },
  {
   "slug": "sanbernardino",
-  "jurisdiction": "San Bernardino",
-  "kind": "city",
+  "jurisdiction": "San Bernardino County",
+  "kind": "county",
   "county": "San Bernardino County",
-  "population": 224775,
+  "population": 2214281,
   "sb379_covered": true,
   "source": "https://sanbernardino.legistar.com/Calendar.aspx",
   "checked": "2026-12-10",
   "status": "ok",
-  "match": "no state in meeting locations; no other US state has a city of this name"
+  "match": "no state in meeting locations; no other US state has a city of this name; meetings include a Board of Supervisors, so the county"
  },
  {
   "slug": "modesto",
@@ -6303,15 +6303,15 @@
  },
  {
   "slug": "santabarbara",
-  "jurisdiction": "Santa Barbara",
-  "kind": "city",
+  "jurisdiction": "Santa Barbara County",
+  "kind": "county",
   "county": "Santa Barbara County",
-  "population": 87291,
+  "population": 444500,
   "sb379_covered": true,
   "source": "https://santabarbara.legistar.com/Calendar.aspx",
   "checked": "2026-12-10",
   "status": "ok",
-  "match": "no state in meeting locations; no other US state has a city of this name"
+  "match": "no state in meeting locations; no other US state has a city of this name; meetings include a Board of Supervisors, so the county"
  },
  {
   "slug": "lakeforest",
@@ -7208,15 +7208,15 @@
  },
  {
   "slug": "napa",
-  "jurisdiction": "Napa",
-  "kind": "city",
+  "jurisdiction": "Napa County",
+  "kind": "county",
   "county": "Napa County",
-  "population": 76921,
+  "population": 132727,
   "sb379_covered": false,
   "source": "https://napa.legistar.com/Calendar.aspx",
   "checked": "2026-12-10",
   "status": "ok",
-  "match": "meeting location names California"
+  "match": "meeting location names California; meetings include a Board of Supervisors, so the county"
  },
  {
   "slug": "napacity",
@@ -7227,8 +7227,8 @@
   "sb379_covered": false,
   "source": "https://napacity.legistar.com/Calendar.aspx",
   "checked": "2026-12-10",
-  "status": "skipped: duplicate slug for a jurisdiction already found",
-  "match": "no state in meeting locations; no other US state has a city of this name"
+  "status": "ok",
+  "match": "next slug found for this city"
  },
  {
   "slug": "bellflower",
@@ -13559,15 +13559,15 @@
  },
  {
   "slug": "monterey",
-  "jurisdiction": "Monterey",
-  "kind": "city",
+  "jurisdiction": "Monterey County",
+  "kind": "county",
   "county": "Monterey County",
-  "population": 29015,
+  "population": 436251,
   "sb379_covered": true,
   "source": "https://monterey.legistar.com/Calendar.aspx",
   "checked": "2026-12-10",
   "status": "ok",
-  "match": "meeting location names California"
+  "match": "meeting location names California; meetings include a Board of Supervisors, so the county"
  },
  {
   "slug": "ridgecrest",

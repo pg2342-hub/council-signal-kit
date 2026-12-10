@@ -6,6 +6,7 @@ Reads data/raw, data/clients.json, data/labels.jsonl, config/*.yml, runs/. Write
 """
 
 import csv
+import datetime as dt
 import json
 import math
 import sys
@@ -192,6 +193,11 @@ def main():
     # ---------- health ----------
     ev_rows = [e for a in accts for e in a["evidence"]]
     weeks = Counter(P.week_of(e["date"]) for e in ev_rows)
+    if weeks:  # every week in the window, zero weeks included, so the chart is to scale in time
+        d, end = dt.date.fromisoformat(min(weeks)), dt.date.fromisoformat(P.week_of(as_of))
+        while d <= end:
+            weeks.setdefault(d.isoformat(), 0)
+            d += dt.timedelta(days=7)
     led = P.ledger(ROOT / "runs")
     by_run = defaultdict(float)
     for x in led:
