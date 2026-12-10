@@ -24431,5 +24431,16 @@
   "source": "https://amadorcitycity.legistar.com/Calendar.aspx",
   "checked": "2026-12-10",
   "status": "skipped: HTTP 403 (akamai)"
+ },
+ {
+  "slug": "sfgov",
+  "jurisdiction": "San Francisco",
+  "kind": "city",
+  "county": "San Francisco County",
+  "population": 827526,
+  "sb379_covered": true,
+  "source": "https://sfgov.legistar.com/Calendar.aspx",
+  "checked": "2026-12-10",
+  "status": "skipped: HTTP 400: 'Agenda Draft Status' or 'Agenda Status Not Vievable By The Public' is not setup in settings. Value should be greater th"
  }
 ]
