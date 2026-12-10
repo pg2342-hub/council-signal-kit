@@ -1,9 +1,9 @@
 """Pick the stratified sample to hand-label, before any model output exists.
 
 Strata (seeded, reproducible):
-  - prefilter hits: up to 14 per signal, at most 2 per jurisdiction per signal
-  - near misses: items that mention solar, permit, building or software but fail the prefilter (25)
-  - plain misses: other items (10)
+  - prefilter hits: up to 19 per signal, at most 2 per jurisdiction per signal
+  - near misses: items that mention solar, permit, building or software but fail the prefilter (30)
+  - plain misses: other items (12)
 Writes data/label_sample.jsonl (id, jurisdiction, date, url, text, stratum). Labels go in data/labels.jsonl.
 """
 
@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from signalkit import pipeline as P
 
-PER_SIGNAL, NEAR, PLAIN, SEED = 14, 25, 10, 20261210
+PER_SIGNAL, NEAR, PLAIN, SEED = 19, 30, 12, 20261210
 NEAR_RE = re.compile(r"\b(solar|permit\w*|building|software)\b", re.IGNORECASE)
 
 
