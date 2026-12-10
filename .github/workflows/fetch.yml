@@ -1,0 +1,35 @@
+name: fetch
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Fetch date YYYY-MM-DD (blank = today, UTC)"
+        default: ""
+      clients:
+        description: "Comma-separated slugs to refetch (blank = discover and fetch all)"
+        default: ""
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - name: discover and fetch (public Legistar Web API, no token)
+        run: |
+          args=""
+          [ -n "${{ inputs.date }}" ] && args="$args --date ${{ inputs.date }}"
+          [ -n "${{ inputs.clients }}" ] && args="$args --clients ${{ inputs.clients }}"
+          python scripts/fetch_legistar.py $args
+      - name: commit
+        if: always()
+        run: |
+          git config user.name "Pranav Gudise"
+          git config user.email "273664482+pg2342-hub@users.noreply.github.com"
+          git add data
+          git commit -m "Fetch Legistar meetings and agenda items" || echo "no change"
+          git push

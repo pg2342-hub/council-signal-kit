@@ -17,6 +17,7 @@ jobs:
           ruff format --check .
           ruff check .
       - name: rebuild outputs and page from recorded runs (no API calls), must match the commit
+        if: hashFiles('data/fetch_log.json', 'scripts/build_demo.py') != ''
         run: |
           python scripts/assemble.py
           python scripts/build_demo.py
