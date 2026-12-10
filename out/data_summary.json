@@ -5,6 +5,14 @@
  "claude_read": 822,
  "clients_fetched": 57,
  "clients_found": 57,
+ "clients_no_meetings_in_window": [
+  "beverlyhills",
+  "cathedralcity",
+  "chulavista",
+  "emeryville",
+  "longbeach",
+  "westsacramento"
+ ],
  "clients_skipped": [
   {
    "jurisdiction": "Adelanto",
@@ -10807,6 +10815,7 @@
    "why": "skipped: HTTP 403 (akamai)"
   }
  ],
+ "clients_with_meetings": 51,
  "covered_clients": 52,
  "items": 75286,
  "meetings": 3719,

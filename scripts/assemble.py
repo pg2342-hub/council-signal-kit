@@ -94,6 +94,10 @@ def main():
             + [{"slug": s, "jurisdiction": s, "why": v["status"]} for s, v in log.items() if v.get("status") != "ok"],
             key=lambda x: x["slug"],
         ),
+        "clients_with_meetings": sum(1 for v in log.values() if v.get("meetings")),
+        "clients_no_meetings_in_window": sorted(
+            s for s, v in log.items() if v.get("status") == "ok" and not v.get("meetings")
+        ),
         "meetings": sum(v.get("meetings", 0) for v in log.values()),
         "items": len(rows),
         "prefilter_hits": len(pf),

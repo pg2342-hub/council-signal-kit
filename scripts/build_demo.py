@@ -257,7 +257,7 @@ def main():
 </div>
 
 <section class="card" aria-labelledby="res-h">
-  <div class="chead"><h2 id="res-h">Accounts with a buying signal</h2><p>As of <b>{esc(data["as_of"])}</b>, {data["clients_fetched"]} California jurisdictions on Legistar</p></div>
+  <div class="chead"><h2 id="res-h">Accounts with a buying signal</h2><p>As of <b>{esc(data["as_of"])}</b>, {data["clients_with_meetings"]} California cities and counties on Legistar</p></div>
   <div class="sum">
     <div><b>{len(accts)}</b><span>accounts with at least one signal</span></div>
     <div><b>{data.get("claude_hits", 0)}</b><span>agenda items with a signal, of {data["items"]:,} read</span></div>
@@ -314,7 +314,7 @@ def main():
 
 <aside class="side" aria-label="About this build">
   <nav aria-label="On this page"><a href="#res-h">Accounts</a><a href="#how">How it works</a><a href="#eval">Is it right?</a><a href="#health">Health page</a><a href="#handoff">Hand-off</a><a href="#whynow">Why now</a></nav>
-  <div><h3>Data</h3><p>Public meeting records from the Legistar Web API for every California city and county I could find on it ({data["clients_fetched"]}), fetched {esc(data["as_of"])}; population from the Census Bureau's 2024 estimates; law facts from the California Energy Commission. The customer is described, not named. Labels are mine. Nothing is synthetic.</p></div>
+  <div><h3>Data</h3><p>Public meeting records from the Legistar Web API for every California city and county I could find on it ({data["clients_fetched"]}; {data["clients_with_meetings"]} had meetings in the window), meetings from the 6 months before {esc(data["as_of"])}; population from the Census Bureau's 2024 estimates; law facts from the California Energy Commission. The customer is described, not named. Labels are mine. Nothing is synthetic.</p></div>
   <div><h3>Run it yourself</h3><p>Python 3.12. Rebuilds every number from the recorded runs, no API key needed.</p><pre>pip install -r requirements.txt
 python scripts/assemble.py
 python scripts/build_demo.py</pre></div>
