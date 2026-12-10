@@ -230,6 +230,13 @@
   "items": 2443,
   "item_errors": 0
  },
+ "napacity": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 21,
+  "items": 560,
+  "item_errors": 0
+ },
  "newportbeach": {
   "fetched": "2026-12-10",
   "status": "ok",
