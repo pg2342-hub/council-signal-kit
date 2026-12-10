@@ -1,0 +1,394 @@
+{
+ "alameda": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 77,
+  "items": 1087,
+  "item_errors": 0
+ },
+ "beverlyhills": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 0,
+  "items": 0,
+  "item_errors": 0
+ },
+ "burlingameca": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 69,
+  "items": 1277,
+  "item_errors": 0
+ },
+ "cathedralcity": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 0,
+  "items": 0,
+  "item_errors": 0
+ },
+ "chino": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 44,
+  "items": 1433,
+  "item_errors": 0
+ },
+ "chulavista": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 0,
+  "items": 0,
+  "item_errors": 0
+ },
+ "cityofcommerce": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 76,
+  "items": 579,
+  "item_errors": 0
+ },
+ "cityofmerced": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 60,
+  "items": 1343,
+  "item_errors": 0
+ },
+ "cityoforange": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 57,
+  "items": 1675,
+  "item_errors": 0
+ },
+ "cityofredbluff": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 22,
+  "items": 846,
+  "item_errors": 0
+ },
+ "cityofsignalhill": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 40,
+  "items": 881,
+  "item_errors": 0
+ },
+ "claremontca": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 36,
+  "items": 1212,
+  "item_errors": 0
+ },
+ "costamesa": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 50,
+  "items": 1385,
+  "item_errors": 0
+ },
+ "countyoflake": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 44,
+  "items": 988,
+  "item_errors": 0
+ },
+ "cupertino": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 91,
+  "items": 1542,
+  "item_errors": 0
+ },
+ "dublin": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 30,
+  "items": 289,
+  "item_errors": 0
+ },
+ "emeryville": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 0,
+  "items": 0,
+  "item_errors": 0
+ },
+ "fontana": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 46,
+  "items": 1002,
+  "item_errors": 0
+ },
+ "fresno": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 124,
+  "items": 2921,
+  "item_errors": 0
+ },
+ "fresnocounty": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 20,
+  "items": 1537,
+  "item_errors": 0
+ },
+ "fullerton": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 77,
+  "items": 383,
+  "item_errors": 0
+ },
+ "goleta": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 41,
+  "items": 1204,
+  "item_errors": 0
+ },
+ "hayward": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 75,
+  "items": 1486,
+  "item_errors": 0
+ },
+ "hercules": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 38,
+  "items": 679,
+  "item_errors": 0
+ },
+ "hesperia": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 45,
+  "items": 734,
+  "item_errors": 0
+ },
+ "huntingtonbeach": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 118,
+  "items": 1745,
+  "item_errors": 0
+ },
+ "lodica": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 16,
+  "items": 807,
+  "item_errors": 0
+ },
+ "longbeach": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 0,
+  "items": 0,
+  "item_errors": 0
+ },
+ "manhattanbeach": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 52,
+  "items": 1341,
+  "item_errors": 0
+ },
+ "monterey": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 303,
+  "items": 4589,
+  "item_errors": 0
+ },
+ "mountainview": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 118,
+  "items": 1292,
+  "item_errors": 0
+ },
+ "murrieta": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 45,
+  "items": 2492,
+  "item_errors": 0
+ },
+ "napa": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 75,
+  "items": 2443,
+  "item_errors": 0
+ },
+ "newportbeach": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 144,
+  "items": 1728,
+  "item_errors": 0
+ },
+ "oakland": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 78,
+  "items": 1981,
+  "item_errors": 0
+ },
+ "pomona": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 93,
+  "items": 1518,
+  "item_errors": 0
+ },
+ "rialto": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 56,
+  "items": 1009,
+  "item_errors": 0
+ },
+ "riversideca": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 223,
+  "items": 5519,
+  "item_errors": 0
+ },
+ "riversidecountyca": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 7,
+  "items": 501,
+  "item_errors": 0
+ },
+ "rollinghillsestatesca": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 35,
+  "items": 627,
+  "item_errors": 0
+ },
+ "sacramento": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 194,
+  "items": 2783,
+  "item_errors": 0
+ },
+ "salinas": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 73,
+  "items": 1315,
+  "item_errors": 0
+ },
+ "sanbernardino": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 11,
+  "items": 1501,
+  "item_errors": 0
+ },
+ "sanjose": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 284,
+  "items": 2305,
+  "item_errors": 0
+ },
+ "sanmateocounty": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 21,
+  "items": 1671,
+  "item_errors": 0
+ },
+ "sanpablo": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 33,
+  "items": 982,
+  "item_errors": 0
+ },
+ "santabarbara": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 29,
+  "items": 1504,
+  "item_errors": 0
+ },
+ "santaclara": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 111,
+  "items": 1803,
+  "item_errors": 0
+ },
+ "sonoma-county": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 38,
+  "items": 1292,
+  "item_errors": 0
+ },
+ "stockton": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 112,
+  "items": 1431,
+  "item_errors": 0
+ },
+ "sunnyvaleca": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 91,
+  "items": 1959,
+  "item_errors": 0
+ },
+ "tehamacounty": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 109,
+  "items": 1958,
+  "item_errors": 0
+ },
+ "temeculaca": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 26,
+  "items": 784,
+  "item_errors": 0
+ },
+ "visalia": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 23,
+  "items": 532,
+  "item_errors": 0
+ },
+ "westminsterca": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 18,
+  "items": 831,
+  "item_errors": 0
+ },
+ "westsacramento": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 0,
+  "items": 0,
+  "item_errors": 0
+ }
+}
