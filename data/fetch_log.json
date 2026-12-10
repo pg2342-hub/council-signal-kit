@@ -1,0 +1,44 @@
+{
+ "beverlyhills": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 0,
+  "items": 0,
+  "item_errors": 0
+ },
+ "cityofcommerce": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 76,
+  "items": 579,
+  "item_errors": 0
+ },
+ "cityofsignalhill": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 40,
+  "items": 881,
+  "item_errors": 0
+ },
+ "claremontca": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 36,
+  "items": 1212,
+  "item_errors": 0
+ },
+ "goleta": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 41,
+  "items": 1204,
+  "item_errors": 0
+ },
+ "monterey": {
+  "fetched": "2026-12-10",
+  "status": "ok",
+  "meetings": 303,
+  "items": 4589,
+  "item_errors": 0
+ }
+}
