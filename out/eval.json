@@ -1,4 +1,1796 @@
 {
+ "agreement": {
+  "of": 121,
+  "runs": 3,
+  "same_on_all_runs": 121
+ },
+ "cases": [
+  {
+   "id": "alameda:77457",
+   "jurisdiction": "Alameda",
+   "keyword": [
+    "building_capacity"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://alameda.legistar.com/MeetingDetail.aspx?LEGID=6435&GID=305&G=A0EEFE15-EEAF-45E1-AF17-DD3757E89FDA"
+  },
+  {
+   "id": "alameda:77644",
+   "jurisdiction": "Alameda",
+   "keyword": [
+    "permit_modernization_funding"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://alameda.legistar.com/LegislationDetail.aspx?ID=16190&GUID=E09E6CC0-5CE3-4796-81C2-6C35F57EE59A"
+  },
+  {
+   "id": "burlingameca:128230",
+   "jurisdiction": "Burlingame",
+   "keyword": [],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://burlingameca.legistar.com/LegislationDetail.aspx?ID=11395&GUID=EA0DAE3C-29FF-4496-BF6F-5BB622AE6B0E"
+  },
+  {
+   "id": "chino:53474",
+   "jurisdiction": "Chino",
+   "keyword": [],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://chino.legistar.com/LegislationDetail.aspx?ID=3194&GUID=F8B706DC-64E1-43CC-B375-D407BD3F22E7"
+  },
+  {
+   "id": "cityofcommerce:35522",
+   "jurisdiction": "Commerce",
+   "keyword": [
+    "energy_permit_rule"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://cityofcommerce.legistar.com/LegislationDetail.aspx?ID=7326&GUID=465B90D2-31AC-49F7-B941-1E04AE5672BC"
+  },
+  {
+   "id": "cityofcommerce:35712",
+   "jurisdiction": "Commerce",
+   "keyword": [
+    "energy_permit_rule"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://cityofcommerce.legistar.com/LegislationDetail.aspx?ID=7378&GUID=3283D6CA-5293-4228-A0E9-ECF9AAAB0C77"
+  },
+  {
+   "id": "cityofmerced:52268",
+   "jurisdiction": "Merced",
+   "keyword": [
+    "building_capacity",
+    "permit_modernization_funding"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://cityofmerced.legistar.com/LegislationDetail.aspx?ID=12070&GUID=E9DE191E-4BC8-4B5C-A3FF-52062FDAC75F"
+  },
+  {
+   "id": "cityofredbluff:17849",
+   "jurisdiction": "Red Bluff",
+   "keyword": [],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://cityofredbluff.legistar.com/MeetingDetail.aspx?LEGID=1039&GID=1004&G=7ED53280-7354-4BC9-AB16-A9B8185312DD"
+  },
+  {
+   "id": "cityofredbluff:20121",
+   "jurisdiction": "Red Bluff",
+   "keyword": [
+    "building_capacity"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://cityofredbluff.legistar.com/LegislationDetail.aspx?ID=1596&GUID=951AFFC7-34F2-4C1A-B53E-7B2F8B6D4674"
+  },
+  {
+   "id": "cityofredbluff:20148",
+   "jurisdiction": "Red Bluff",
+   "keyword": [],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://cityofredbluff.legistar.com/MeetingDetail.aspx?LEGID=1044&GID=1004&G=7ED53280-7354-4BC9-AB16-A9B8185312DD"
+  },
+  {
+   "id": "cityofsignalhill:77286",
+   "jurisdiction": "Signal Hill",
+   "keyword": [
+    "energy_permit_rule"
+   ],
+   "runs": [
+    [
+     "energy_permit_rule"
+    ],
+    [
+     "energy_permit_rule"
+    ],
+    [
+     "energy_permit_rule"
+    ]
+   ],
+   "truth": [
+    "energy_permit_rule"
+   ],
+   "url": "https://cityofsignalhill.legistar.com/LegislationDetail.aspx?ID=4563&GUID=B517CC2F-8DEE-4A9D-ACDA-6B89D8EB8254"
+  },
+  {
+   "id": "cityofsignalhill:77631",
+   "jurisdiction": "Signal Hill",
+   "keyword": [],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://cityofsignalhill.legistar.com/MeetingDetail.aspx?LEGID=1536&GID=879&G=361B0C2E-1D39-41A7-AC5B-979DB5FF61A1"
+  },
+  {
+   "id": "claremontca:50877",
+   "jurisdiction": "Claremont",
+   "keyword": [
+    "online_permit_mandate",
+    "permit_system_contract"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://claremontca.legistar.com/LegislationDetail.aspx?ID=6199&GUID=5B3D21C5-5445-4E6E-B225-C2BDD527AD45"
+  },
+  {
+   "id": "costamesa:32696",
+   "jurisdiction": "Costa Mesa",
+   "keyword": [],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://costamesa.legistar.com/MeetingDetail.aspx?LEGID=1450&GID=839&G=5247A5EF-DEC8-4683-BF5A-81EAA9A32B09"
+  },
+  {
+   "id": "costamesa:32833",
+   "jurisdiction": "Costa Mesa",
+   "keyword": [],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://costamesa.legistar.com/MeetingDetail.aspx?LEGID=1457&GID=839&G=5247A5EF-DEC8-4683-BF5A-81EAA9A32B09"
+  },
+  {
+   "id": "countyoflake:46820",
+   "jurisdiction": "Lake County",
+   "keyword": [
+    "building_capacity"
+   ],
+   "runs": [
+    [
+     "building_capacity"
+    ],
+    [
+     "building_capacity"
+    ],
+    [
+     "building_capacity"
+    ]
+   ],
+   "truth": [],
+   "url": "https://countyoflake.legistar.com/LegislationDetail.aspx?ID=18376&GUID=6C4FE412-CEE4-4334-B2C6-3FE19EB5A59F"
+  },
+  {
+   "id": "countyoflake:47069",
+   "jurisdiction": "Lake County",
+   "keyword": [
+    "permit_system_contract"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://countyoflake.legistar.com/LegislationDetail.aspx?ID=18442&GUID=1FF42B27-5EF7-4271-8808-2F681EA82744"
+  },
+  {
+   "id": "countyoflake:47341",
+   "jurisdiction": "Lake County",
+   "keyword": [
+    "permit_modernization_funding"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://countyoflake.legistar.com/LegislationDetail.aspx?ID=18607&GUID=0296AF8F-E7FE-4BA6-8369-41A9A9158B92"
+  },
+  {
+   "id": "countyoflake:47491",
+   "jurisdiction": "Lake County",
+   "keyword": [
+    "permit_modernization_funding"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://countyoflake.legistar.com/LegislationDetail.aspx?ID=18675&GUID=B47A11CE-62DE-47FF-AFF3-13F9CAF86C15"
+  },
+  {
+   "id": "cupertino:100908",
+   "jurisdiction": "Cupertino",
+   "keyword": [
+    "permit_system_contract"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://cupertino.legistar.com/MeetingDetail.aspx?LEGID=5225&GID=341&G=74359C04-A5F0-4CB2-A97A-0032996BB90E"
+  },
+  {
+   "id": "cupertino:100924",
+   "jurisdiction": "Cupertino",
+   "keyword": [
+    "building_capacity"
+   ],
+   "runs": [
+    [
+     "building_capacity",
+     "energy_permit_rule"
+    ],
+    [
+     "building_capacity",
+     "energy_permit_rule"
+    ],
+    [
+     "building_capacity",
+     "energy_permit_rule"
+    ]
+   ],
+   "truth": [
+    "building_capacity"
+   ],
+   "url": "https://cupertino.legistar.com/LegislationDetail.aspx?ID=16273&GUID=2AC2F90E-0BBD-4111-80E0-79215941C9F8"
+  },
+  {
+   "id": "cupertino:102988",
+   "jurisdiction": "Cupertino",
+   "keyword": [],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://cupertino.legistar.com/LegislationDetail.aspx?ID=16525&GUID=71C73A56-A8DA-428E-B3B4-BCD031F6C019"
+  },
+  {
+   "id": "cupertino:104138",
+   "jurisdiction": "Cupertino",
+   "keyword": [
+    "permit_system_contract"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://cupertino.legistar.com/MeetingDetail.aspx?LEGID=5385&GID=341&G=74359C04-A5F0-4CB2-A97A-0032996BB90E"
+  },
+  {
+   "id": "fresno:112450",
+   "jurisdiction": "Fresno",
+   "keyword": [
+    "energy_permit_rule"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://fresno.legistar.com/MeetingDetail.aspx?LEGID=4317&GID=392&G=5CDFE46C-C830-41E2-821F-18AAEC736CE6"
+  },
+  {
+   "id": "fresno:112915",
+   "jurisdiction": "Fresno",
+   "keyword": [],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://fresno.legistar.com/LegislationDetail.aspx?ID=21601&GUID=E333C573-C32B-47E6-A1BF-54E3CCFD5C3D"
+  },
+  {
+   "id": "fresno:113069",
+   "jurisdiction": "Fresno",
+   "keyword": [
+    "energy_permit_rule"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://fresno.legistar.com/MeetingDetail.aspx?LEGID=4318&GID=392&G=5CDFE46C-C830-41E2-821F-18AAEC736CE6"
+  },
+  {
+   "id": "fresno:114036",
+   "jurisdiction": "Fresno",
+   "keyword": [],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://fresno.legistar.com/MeetingDetail.aspx?LEGID=4351&GID=392&G=5CDFE46C-C830-41E2-821F-18AAEC736CE6"
+  },
+  {
+   "id": "fresno:114937",
+   "jurisdiction": "Fresno",
+   "keyword": [],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://fresno.legistar.com/MeetingDetail.aspx?LEGID=4353&GID=392&G=5CDFE46C-C830-41E2-821F-18AAEC736CE6"
+  },
+  {
+   "id": "fresnocounty:92441",
+   "jurisdiction": "Fresno County",
+   "keyword": [
+    "energy_permit_rule"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://fresnocounty.legistar.com/LegislationDetail.aspx?ID=77752&GUID=C3DE23F0-D112-4584-8D5E-CC94E8C55A03"
+  },
+  {
+   "id": "fresnocounty:92447",
+   "jurisdiction": "Fresno County",
+   "keyword": [
+    "permit_system_contract"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://fresnocounty.legistar.com/LegislationDetail.aspx?ID=77382&GUID=2138F0A9-01B3-423E-8502-E9D4A2845A36"
+  },
+  {
+   "id": "fresnocounty:94011",
+   "jurisdiction": "Fresno County",
+   "keyword": [
+    "building_capacity"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://fresnocounty.legistar.com/LegislationDetail.aspx?ID=77717&GUID=0D172AAC-7100-459C-887D-B9D059B7B24D"
+  },
+  {
+   "id": "fresnocounty:94528",
+   "jurisdiction": "Fresno County",
+   "keyword": [
+    "permit_modernization_funding"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://fresnocounty.legistar.com/LegislationDetail.aspx?ID=78493&GUID=2F63B207-D837-43CD-A09B-025E926033A5"
+  },
+  {
+   "id": "fresnocounty:94722",
+   "jurisdiction": "Fresno County",
+   "keyword": [
+    "energy_permit_rule"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://fresnocounty.legistar.com/LegislationDetail.aspx?ID=78359&GUID=EAFAED9D-6086-4961-9741-6344F9E3A6CE"
+  },
+  {
+   "id": "fresnocounty:94763",
+   "jurisdiction": "Fresno County",
+   "keyword": [
+    "permit_modernization_funding"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://fresnocounty.legistar.com/LegislationDetail.aspx?ID=77966&GUID=C43528AB-009E-4CE7-8D7C-5CA86791D5D3"
+  },
+  {
+   "id": "fullerton:61694",
+   "jurisdiction": "Fullerton",
+   "keyword": [],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://fullerton.legistar.com/MeetingDetail.aspx?LEGID=2880&GID=546&G=AC149CF2-5213-4D0D-9EBE-C39B20F2FB40"
+  },
+  {
+   "id": "hayward:111587",
+   "jurisdiction": "Hayward",
+   "keyword": [
+    "permit_system_contract"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://hayward.legistar.com/LegislationDetail.aspx?ID=10897&GUID=E76DC618-EA06-4BD9-B9A2-67EE4404F580"
+  },
+  {
+   "id": "hayward:112022",
+   "jurisdiction": "Hayward",
+   "keyword": [],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://hayward.legistar.com/MeetingDetail.aspx?LEGID=4577&GID=606&G=8BD172FB-745A-490A-8888-40A9A73ADBF6"
+  },
+  {
+   "id": "hayward:114122",
+   "jurisdiction": "Hayward",
+   "keyword": [
+    "permit_modernization_funding"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://hayward.legistar.com/LegislationDetail.aspx?ID=11087&GUID=86E0B1B7-49A3-4397-AA42-81B6EDCF8AEC"
+  },
+  {
+   "id": "hesperia:51682",
+   "jurisdiction": "Hesperia",
+   "keyword": [
+    "building_capacity"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://hesperia.legistar.com/LegislationDetail.aspx?ID=7023&GUID=A7D68404-BD53-40C0-A54A-AE1307A55416"
+  },
+  {
+   "id": "hesperia:52066",
+   "jurisdiction": "Hesperia",
+   "keyword": [
+    "building_capacity"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://hesperia.legistar.com/LegislationDetail.aspx?ID=7076&GUID=7F1C14B1-0137-4E41-BA3D-FC816885B01A"
+  },
+  {
+   "id": "huntingtonbeach:175343",
+   "jurisdiction": "Huntington Beach",
+   "keyword": [],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://huntingtonbeach.legistar.com/LegislationDetail.aspx?ID=9653&GUID=441B169A-6617-4B30-9714-ABCB08987013"
+  },
+  {
+   "id": "lodica:24195",
+   "jurisdiction": "Lodi",
+   "keyword": [
+    "permit_modernization_funding"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://lodica.legistar.com/MeetingDetail.aspx?LEGID=1094&GID=960&G=7B9C67FB-D42A-492B-A7D6-8A36F67E4904"
+  },
+  {
+   "id": "manhattanbeach:66049",
+   "jurisdiction": "Manhattan Beach",
+   "keyword": [
+    "permit_system_contract"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://manhattanbeach.legistar.com/LegislationDetail.aspx?ID=8419&GUID=B13C2593-AD94-442B-9672-2E2087288953"
+  },
+  {
+   "id": "manhattanbeach:66295",
+   "jurisdiction": "Manhattan Beach",
+   "keyword": [
+    "energy_permit_rule"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://manhattanbeach.legistar.com/LegislationDetail.aspx?ID=8324&GUID=3D602B6D-B0CC-4221-B71A-05E34127341B"
+  },
+  {
+   "id": "manhattanbeach:66587",
+   "jurisdiction": "Manhattan Beach",
+   "keyword": [
+    "energy_permit_rule"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://manhattanbeach.legistar.com/LegislationDetail.aspx?ID=8493&GUID=7013BCCB-CC1F-45C0-895E-3BF27C27E94D"
+  },
+  {
+   "id": "manhattanbeach:66757",
+   "jurisdiction": "Manhattan Beach",
+   "keyword": [],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://manhattanbeach.legistar.com/LegislationDetail.aspx?ID=8494&GUID=B1699B8B-297E-407F-AEE3-117354F60980"
+  },
+  {
+   "id": "monterey:278203",
+   "jurisdiction": "Monterey",
+   "keyword": [
+    "permit_modernization_funding"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://monterey.legistar.com/MeetingDetail.aspx?LEGID=8870&GID=215&G=8138BA54-6F95-4EAC-8386-489031174587"
+  },
+  {
+   "id": "monterey:278764",
+   "jurisdiction": "Monterey",
+   "keyword": [
+    "energy_permit_rule"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://monterey.legistar.com/LegislationDetail.aspx?ID=65476&GUID=E3FEBB31-6513-4B89-ACBF-E7EA4398E72B"
+  },
+  {
+   "id": "monterey:279258",
+   "jurisdiction": "Monterey",
+   "keyword": [
+    "building_capacity"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://monterey.legistar.com/MeetingDetail.aspx?LEGID=8919&GID=215&G=8138BA54-6F95-4EAC-8386-489031174587"
+  },
+  {
+   "id": "monterey:279907",
+   "jurisdiction": "Monterey",
+   "keyword": [],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://monterey.legistar.com/MeetingDetail.aspx?LEGID=8953&GID=215&G=8138BA54-6F95-4EAC-8386-489031174587"
+  },
+  {
+   "id": "monterey:280351",
+   "jurisdiction": "Monterey",
+   "keyword": [
+    "permit_modernization_funding"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://monterey.legistar.com/MeetingDetail.aspx?LEGID=8977&GID=215&G=8138BA54-6F95-4EAC-8386-489031174587"
+  },
+  {
+   "id": "monterey:280494",
+   "jurisdiction": "Monterey",
+   "keyword": [],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://monterey.legistar.com/LegislationDetail.aspx?ID=66275&GUID=F1258FC1-C904-4CF0-928F-6809A2AC7D19"
+  },
+  {
+   "id": "monterey:280496",
+   "jurisdiction": "Monterey",
+   "keyword": [
+    "building_capacity"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://monterey.legistar.com/MeetingDetail.aspx?LEGID=8980&GID=215&G=8138BA54-6F95-4EAC-8386-489031174587"
+  },
+  {
+   "id": "monterey:281161",
+   "jurisdiction": "Monterey",
+   "keyword": [
+    "permit_system_contract"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://monterey.legistar.com/MeetingDetail.aspx?LEGID=9014&GID=215&G=8138BA54-6F95-4EAC-8386-489031174587"
+  },
+  {
+   "id": "monterey:283127",
+   "jurisdiction": "Monterey",
+   "keyword": [],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://monterey.legistar.com/MeetingDetail.aspx?LEGID=9127&GID=215&G=8138BA54-6F95-4EAC-8386-489031174587"
+  },
+  {
+   "id": "monterey:283864",
+   "jurisdiction": "Monterey",
+   "keyword": [
+    "energy_permit_rule"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://monterey.legistar.com/LegislationDetail.aspx?ID=66960&GUID=FECD5147-A1FA-4D13-8238-A85B501291BD"
+  },
+  {
+   "id": "monterey:285049",
+   "jurisdiction": "Monterey",
+   "keyword": [],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://monterey.legistar.com/LegislationDetail.aspx?ID=67291&GUID=30E73C13-FD62-40AB-82E5-673B89A1D10C"
+  },
+  {
+   "id": "monterey:285271",
+   "jurisdiction": "Monterey",
+   "keyword": [],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://monterey.legistar.com/LegislationDetail.aspx?ID=67359&GUID=E8B3EFE6-BACF-4EF7-9D6A-334B12105110"
+  },
+  {
+   "id": "mountainview:100408",
+   "jurisdiction": "Mountain View",
+   "keyword": [
+    "building_capacity"
+   ],
+   "runs": [
+    [
+     "building_capacity"
+    ],
+    [
+     "building_capacity"
+    ],
+    [
+     "building_capacity"
+    ]
+   ],
+   "truth": [
+    "building_capacity"
+   ],
+   "url": "https://mountainview.legistar.com/LegislationDetail.aspx?ID=10807&GUID=C4C047A0-0B4E-4E59-89AE-D6D5C341FA5C"
+  },
+  {
+   "id": "mountainview:98763",
+   "jurisdiction": "Mountain View",
+   "keyword": [
+    "building_capacity"
+   ],
+   "runs": [
+    [
+     "building_capacity"
+    ],
+    [
+     "building_capacity"
+    ],
+    [
+     "building_capacity"
+    ]
+   ],
+   "truth": [
+    "building_capacity"
+   ],
+   "url": "https://mountainview.legistar.com/LegislationDetail.aspx?ID=10611&GUID=D7F334D4-E759-49D6-BAA2-A66733CFF101"
+  },
+  {
+   "id": "mountainview:99284",
+   "jurisdiction": "Mountain View",
+   "keyword": [
+    "permit_modernization_funding"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://mountainview.legistar.com/LegislationDetail.aspx?ID=10556&GUID=5D5F7214-BEB7-4BD7-BB8F-A44372F162F7"
+  },
+  {
+   "id": "murrieta:88632",
+   "jurisdiction": "Murrieta",
+   "keyword": [
+    "online_permit_mandate",
+    "permit_system_contract"
+   ],
+   "runs": [
+    [
+     "online_permit_mandate"
+    ],
+    [
+     "online_permit_mandate"
+    ],
+    [
+     "online_permit_mandate"
+    ]
+   ],
+   "truth": [
+    "online_permit_mandate"
+   ],
+   "url": "https://murrieta.legistar.com/LegislationDetail.aspx?ID=1464&GUID=8A2477C9-F35E-4DB1-B902-CB7609411A1F"
+  },
+  {
+   "id": "murrieta:88789",
+   "jurisdiction": "Murrieta",
+   "keyword": [
+    "building_capacity"
+   ],
+   "runs": [
+    [
+     "building_capacity"
+    ],
+    [
+     "building_capacity"
+    ],
+    [
+     "building_capacity"
+    ]
+   ],
+   "truth": [
+    "building_capacity"
+   ],
+   "url": "https://murrieta.legistar.com/LegislationDetail.aspx?ID=1756&GUID=88442385-095D-43F6-A8F7-A44BFCB63660"
+  },
+  {
+   "id": "murrieta:89435",
+   "jurisdiction": "Murrieta",
+   "keyword": [
+    "energy_permit_rule"
+   ],
+   "runs": [
+    [
+     "energy_permit_rule"
+    ],
+    [
+     "energy_permit_rule"
+    ],
+    [
+     "energy_permit_rule"
+    ]
+   ],
+   "truth": [
+    "energy_permit_rule"
+   ],
+   "url": "https://murrieta.legistar.com/LegislationDetail.aspx?ID=1355&GUID=EE72A256-4504-4BB2-89D8-03CE3B091DD0"
+  },
+  {
+   "id": "murrieta:89679",
+   "jurisdiction": "Murrieta",
+   "keyword": [
+    "permit_system_contract"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://murrieta.legistar.com/LegislationDetail.aspx?ID=1773&GUID=C9E89517-C1A1-4F3E-AF40-5262917D6231"
+  },
+  {
+   "id": "murrieta:93168",
+   "jurisdiction": "Murrieta",
+   "keyword": [
+    "online_permit_mandate",
+    "permit_system_contract"
+   ],
+   "runs": [
+    [
+     "online_permit_mandate"
+    ],
+    [
+     "online_permit_mandate"
+    ],
+    [
+     "online_permit_mandate"
+    ]
+   ],
+   "truth": [
+    "online_permit_mandate"
+   ],
+   "url": "https://murrieta.legistar.com/LegislationDetail.aspx?ID=1464&GUID=8A2477C9-F35E-4DB1-B902-CB7609411A1F"
+  },
+  {
+   "id": "murrieta:93386",
+   "jurisdiction": "Murrieta",
+   "keyword": [
+    "building_capacity"
+   ],
+   "runs": [
+    [
+     "building_capacity"
+    ],
+    [
+     "building_capacity"
+    ],
+    [
+     "building_capacity"
+    ]
+   ],
+   "truth": [
+    "building_capacity"
+   ],
+   "url": "https://murrieta.legistar.com/LegislationDetail.aspx?ID=1964&GUID=F6DF2868-4FD2-4A30-8987-29514E8B3276"
+  },
+  {
+   "id": "newportbeach:84692",
+   "jurisdiction": "Newport Beach",
+   "keyword": [],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://newportbeach.legistar.com/MeetingDetail.aspx?LEGID=4571&GID=568&G=40777422-16DC-4CA0-B6D7-28AC6D96FE42"
+  },
+  {
+   "id": "newportbeach:84697",
+   "jurisdiction": "Newport Beach",
+   "keyword": [],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://newportbeach.legistar.com/MeetingDetail.aspx?LEGID=4571&GID=568&G=40777422-16DC-4CA0-B6D7-28AC6D96FE42"
+  },
+  {
+   "id": "newportbeach:85796",
+   "jurisdiction": "Newport Beach",
+   "keyword": [],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://newportbeach.legistar.com/LegislationDetail.aspx?ID=21540&GUID=83F5AE2C-E687-4112-83D6-9D0CA16BDE7B"
+  },
+  {
+   "id": "newportbeach:87257",
+   "jurisdiction": "Newport Beach",
+   "keyword": [],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://newportbeach.legistar.com/LegislationDetail.aspx?ID=21916&GUID=2E2C7570-5A81-4AD8-B2F9-04E5D3996F71"
+  },
+  {
+   "id": "oakland:237660",
+   "jurisdiction": "Oakland",
+   "keyword": [
+    "energy_permit_rule"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37280&GUID=84E9E161-4738-4A40-8A1C-C32FADFDA8B1"
+  },
+  {
+   "id": "oakland:237982",
+   "jurisdiction": "Oakland",
+   "keyword": [
+    "permit_modernization_funding"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37428&GUID=F478D92A-AD1B-487A-8C68-47ADDB555453"
+  },
+  {
+   "id": "oakland:238374",
+   "jurisdiction": "Oakland",
+   "keyword": [
+    "permit_modernization_funding"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37428&GUID=F478D92A-AD1B-487A-8C68-47ADDB555453"
+  },
+  {
+   "id": "oakland:238441",
+   "jurisdiction": "Oakland",
+   "keyword": [
+    "building_capacity"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37407&GUID=A3917321-538B-4651-AFDF-B477121767CC"
+  },
+  {
+   "id": "oakland:239247",
+   "jurisdiction": "Oakland",
+   "keyword": [],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9595&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E"
+  },
+  {
+   "id": "oakland:240052",
+   "jurisdiction": "Oakland",
+   "keyword": [
+    "building_capacity"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37680&GUID=CCD19D66-CD1C-458B-9DC1-B22A01C293D3"
+  },
+  {
+   "id": "oakland:240054",
+   "jurisdiction": "Oakland",
+   "keyword": [],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://oakland.legistar.com/MeetingDetail.aspx?LEGID=9610&GID=134&G=15529D0E-EFE8-4C09-817E-CE554309072E"
+  },
+  {
+   "id": "oakland:241226",
+   "jurisdiction": "Oakland",
+   "keyword": [
+    "energy_permit_rule"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37759&GUID=B670ED46-BDE5-48EB-8A1D-7D678CF33C44"
+  },
+  {
+   "id": "pomona:55024",
+   "jurisdiction": "Pomona",
+   "keyword": [
+    "energy_permit_rule"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://pomona.legistar.com/LegislationDetail.aspx?ID=13228&GUID=792B33AE-44E9-4E23-9D3E-4DD99D2B8201"
+  },
+  {
+   "id": "rialto:77103",
+   "jurisdiction": "Rialto",
+   "keyword": [
+    "building_capacity"
+   ],
+   "runs": [
+    [
+     "building_capacity"
+    ],
+    [
+     "building_capacity"
+    ],
+    [
+     "building_capacity"
+    ]
+   ],
+   "truth": [
+    "building_capacity"
+   ],
+   "url": "https://rialto.legistar.com/MeetingDetail.aspx?LEGID=3365&GID=219&G=2EB674DC-8DEB-46F4-B912-FF4DE16B0204"
+  },
+  {
+   "id": "rialto:77983",
+   "jurisdiction": "Rialto",
+   "keyword": [
+    "permit_modernization_funding"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://rialto.legistar.com/LegislationDetail.aspx?ID=16141&GUID=F065873A-2092-4255-948D-499150A138F2"
+  },
+  {
+   "id": "riversideca:246474",
+   "jurisdiction": "Riverside",
+   "keyword": [
+    "permit_system_contract"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://riversideca.legistar.com/LegislationDetail.aspx?ID=53434&GUID=D3CF07EE-A1E9-474D-9D55-E04DA3508EA4"
+  },
+  {
+   "id": "riversideca:246923",
+   "jurisdiction": "Riverside",
+   "keyword": [],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://riversideca.legistar.com/LegislationDetail.aspx?ID=53352&GUID=7526A419-7E4A-4026-8872-7754F8334D06"
+  },
+  {
+   "id": "riversideca:250818",
+   "jurisdiction": "Riverside",
+   "keyword": [],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://riversideca.legistar.com/LegislationDetail.aspx?ID=54374&GUID=371E91EC-54C6-491B-8145-A256784400B0"
+  },
+  {
+   "id": "riversideca:251526",
+   "jurisdiction": "Riverside",
+   "keyword": [
+    "permit_modernization_funding"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://riversideca.legistar.com/LegislationDetail.aspx?ID=54541&GUID=4CA20EAC-A23D-43AF-AB0C-826F4C363C02"
+  },
+  {
+   "id": "riversideca:253825",
+   "jurisdiction": "Riverside",
+   "keyword": [],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://riversideca.legistar.com/LegislationDetail.aspx?ID=55070&GUID=B46C7567-5A06-4D0E-A0F5-AECD5B3DB083"
+  },
+  {
+   "id": "riversideca:254242",
+   "jurisdiction": "Riverside",
+   "keyword": [
+    "permit_modernization_funding"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://riversideca.legistar.com/LegislationDetail.aspx?ID=55137&GUID=179BD6BD-16E0-4CBB-910A-E250037AEF13"
+  },
+  {
+   "id": "riversideca:254324",
+   "jurisdiction": "Riverside",
+   "keyword": [
+    "permit_system_contract"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://riversideca.legistar.com/LegislationDetail.aspx?ID=54909&GUID=6995BDC6-EAC1-4611-8E1E-9BD949F4D3AC"
+  },
+  {
+   "id": "sacramento:121917",
+   "jurisdiction": "Sacramento",
+   "keyword": [
+    "permit_system_contract"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://sacramento.legistar.com/LegislationDetail.aspx?ID=21086&GUID=177E40BC-6D08-4B78-9C6A-13082B6E45A5"
+  },
+  {
+   "id": "sacramento:123894",
+   "jurisdiction": "Sacramento",
+   "keyword": [
+    "permit_system_contract"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://sacramento.legistar.com/LegislationDetail.aspx?ID=21443&GUID=B2A9A12C-E966-46AB-8E58-B04AB16290A1"
+  },
+  {
+   "id": "sacramento:128498",
+   "jurisdiction": "Sacramento",
+   "keyword": [
+    "permit_modernization_funding"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://sacramento.legistar.com/LegislationDetail.aspx?ID=21970&GUID=6E608017-0F3D-444B-A4AD-F41D03F364AA"
+  },
+  {
+   "id": "sanbernardino:123080",
+   "jurisdiction": "San Bernardino",
+   "keyword": [
+    "permit_system_contract"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://sanbernardino.legistar.com/LegislationDetail.aspx?ID=80991&GUID=71150779-E950-467F-B93F-A64ED85843B0"
+  },
+  {
+   "id": "sanbernardino:124262",
+   "jurisdiction": "San Bernardino",
+   "keyword": [
+    "permit_system_contract"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://sanbernardino.legistar.com/LegislationDetail.aspx?ID=81272&GUID=F49B30B8-7A38-437E-8C11-27498BECF0DC"
+  },
+  {
+   "id": "sanbernardino:124420",
+   "jurisdiction": "San Bernardino",
+   "keyword": [],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://sanbernardino.legistar.com/LegislationDetail.aspx?ID=81372&GUID=F7FC48A8-30CD-4FB0-8F3D-66D17A301467"
+  },
+  {
+   "id": "sanbernardino:124571",
+   "jurisdiction": "San Bernardino",
+   "keyword": [
+    "permit_modernization_funding"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://sanbernardino.legistar.com/LegislationDetail.aspx?ID=81439&GUID=7E1A3B0C-055D-401A-96BC-42AB7F45AF9C"
+  },
+  {
+   "id": "sanjose:132005",
+   "jurisdiction": "San Jose",
+   "keyword": [],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://sanjose.legistar.com/MeetingDetail.aspx?LEGID=8093&GID=317&G=920296E4-80BE-4CA2-A78F-32C5EFCF78AF"
+  },
+  {
+   "id": "sanjose:133754",
+   "jurisdiction": "San Jose",
+   "keyword": [
+    "permit_system_contract"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://sanjose.legistar.com/LegislationDetail.aspx?ID=16465&GUID=91D43ED0-0634-4B49-A822-EF88878C95F1"
+  },
+  {
+   "id": "sanmateocounty:92347",
+   "jurisdiction": "San Mateo County",
+   "keyword": [],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://sanmateocounty.legistar.com/LegislationDetail.aspx?ID=94904&GUID=1C98D725-49E8-4C7E-A821-B3A2E4A26F0A"
+  },
+  {
+   "id": "sanpablo:89166",
+   "jurisdiction": "San Pablo",
+   "keyword": [
+    "permit_modernization_funding"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://sanpablo.legistar.com/LegislationDetail.aspx?ID=7469&GUID=4057F7CE-D84C-4E2A-B853-309580761457"
+  },
+  {
+   "id": "sanpablo:90112",
+   "jurisdiction": "San Pablo",
+   "keyword": [
+    "permit_system_contract"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://sanpablo.legistar.com/LegislationDetail.aspx?ID=7543&GUID=1DC51AC8-200A-4CD2-AAAF-598A81B32BFD"
+  },
+  {
+   "id": "santabarbara:118360",
+   "jurisdiction": "Santa Barbara",
+   "keyword": [
+    "permit_system_contract"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://santabarbara.legistar.com/LegislationDetail.aspx?ID=29006&GUID=A540E261-8013-4574-B646-418DBAD94C92"
+  },
+  {
+   "id": "santabarbara:118411",
+   "jurisdiction": "Santa Barbara",
+   "keyword": [],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://santabarbara.legistar.com/LegislationDetail.aspx?ID=29062&GUID=AAA1D2F2-E789-460A-AA4D-D83331FE9CF0"
+  },
+  {
+   "id": "santabarbara:118681",
+   "jurisdiction": "Santa Barbara",
+   "keyword": [
+    "energy_permit_rule"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://santabarbara.legistar.com/LegislationDetail.aspx?ID=29123&GUID=2FD9B42F-BC09-4E67-B845-913C3984E31B"
+  },
+  {
+   "id": "santabarbara:118935",
+   "jurisdiction": "Santa Barbara",
+   "keyword": [],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://santabarbara.legistar.com/LegislationDetail.aspx?ID=29247&GUID=1BC21CBB-F286-474F-B14C-E960BED72019"
+  },
+  {
+   "id": "santabarbara:119356",
+   "jurisdiction": "Santa Barbara",
+   "keyword": [
+    "energy_permit_rule"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://santabarbara.legistar.com/LegislationDetail.aspx?ID=29368&GUID=176E836A-9E2B-466E-8642-966109F1ACFA"
+  },
+  {
+   "id": "santaclara:254271",
+   "jurisdiction": "Santa Clara",
+   "keyword": [
+    "energy_permit_rule"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://santaclara.legistar.com/LegislationDetail.aspx?ID=26602&GUID=F5E5A330-CFA4-4118-8AC3-D082237C6A4C"
+  },
+  {
+   "id": "santaclara:262270",
+   "jurisdiction": "Santa Clara",
+   "keyword": [],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://santaclara.legistar.com/MeetingDetail.aspx?LEGID=5104&GID=693&G=51628CB4-1CB3-4C6E-87AA-7605356B8A63"
+  },
+  {
+   "id": "santaclara:263268",
+   "jurisdiction": "Santa Clara",
+   "keyword": [
+    "permit_system_contract"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://santaclara.legistar.com/LegislationDetail.aspx?ID=26820&GUID=2B0378AE-9CA2-4812-B47E-404A5BC0BD50"
+  },
+  {
+   "id": "sonoma-county:84373",
+   "jurisdiction": "Sonoma County",
+   "keyword": [
+    "permit_modernization_funding"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://sonoma-county.legistar.com/LegislationDetail.aspx?ID=15069&GUID=CD1ABC30-7517-4495-AFA1-57BA821E4499"
+  },
+  {
+   "id": "sonoma-county:84920",
+   "jurisdiction": "Sonoma County",
+   "keyword": [],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://sonoma-county.legistar.com/LegislationDetail.aspx?ID=15062&GUID=4FF57CC3-7048-483D-80F9-523CFFB8DC6F"
+  },
+  {
+   "id": "sonoma-county:86606",
+   "jurisdiction": "Sonoma County",
+   "keyword": [],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://sonoma-county.legistar.com/MeetingDetail.aspx?LEGID=1598&GID=738&G=84ECDCB0-E216-471C-8462-4FC1C218703C"
+  },
+  {
+   "id": "stockton:84502",
+   "jurisdiction": "Stockton",
+   "keyword": [
+    "building_capacity"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://stockton.legistar.com/LegislationDetail.aspx?ID=16505&GUID=27A64A47-A2FD-4F97-965E-5E5C7A119F3F"
+  },
+  {
+   "id": "stockton:84503",
+   "jurisdiction": "Stockton",
+   "keyword": [],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://stockton.legistar.com/LegislationDetail.aspx?ID=16585&GUID=2AE4F8E2-598A-4476-B59A-2D1B8F42072F"
+  },
+  {
+   "id": "stockton:84803",
+   "jurisdiction": "Stockton",
+   "keyword": [
+    "permit_system_contract"
+   ],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://stockton.legistar.com/LegislationDetail.aspx?ID=16614&GUID=B6C889BE-95AE-4963-8755-94424C3DC4B6"
+  },
+  {
+   "id": "stockton:85063",
+   "jurisdiction": "Stockton",
+   "keyword": [],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://stockton.legistar.com/LegislationDetail.aspx?ID=16730&GUID=1D0C4EA5-CE32-45CF-8B64-0B623E5409BF"
+  },
+  {
+   "id": "sunnyvaleca:182165",
+   "jurisdiction": "Sunnyvale",
+   "keyword": [
+    "energy_permit_rule"
+   ],
+   "runs": [
+    [
+     "energy_permit_rule"
+    ],
+    [
+     "energy_permit_rule"
+    ],
+    [
+     "energy_permit_rule"
+    ]
+   ],
+   "truth": [
+    "energy_permit_rule"
+   ],
+   "url": "https://sunnyvaleca.legistar.com/LegislationDetail.aspx?ID=17070&GUID=FEB8160F-5943-4E4E-98D3-B798B356241D"
+  },
+  {
+   "id": "temeculaca:45144",
+   "jurisdiction": "Temecula",
+   "keyword": [],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://temeculaca.legistar.com/MeetingDetail.aspx?LEGID=2750&GID=729&G=36B2AD12-5E39-415D-88E5-D0B3892EFDD9"
+  },
+  {
+   "id": "visalia:107139",
+   "jurisdiction": "Visalia",
+   "keyword": [],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://visalia.legistar.com/LegislationDetail.aspx?ID=8710&GUID=45B6B67B-810B-4CD9-981A-A2894CC4B84A"
+  },
+  {
+   "id": "visalia:112408",
+   "jurisdiction": "Visalia",
+   "keyword": [],
+   "runs": [
+    [],
+    [],
+    []
+   ],
+   "truth": [],
+   "url": "https://visalia.legistar.com/LegislationDetail.aspx?ID=8798&GUID=D7CF7464-5652-4027-AB0F-6EA79CED12F8"
+  },
+  {
+   "id": "westminsterca:53650",
+   "jurisdiction": "Westminster",
+   "keyword": [
+    "building_capacity"
+   ],
+   "runs": [
+    [
+     "building_capacity"
+    ],
+    [
+     "building_capacity"
+    ],
+    [
+     "building_capacity"
+    ]
+   ],
+   "truth": [
+    "building_capacity"
+   ],
+   "url": "https://westminsterca.legistar.com/LegislationDetail.aspx?ID=5226&GUID=7D94AF96-7F9F-4B70-8D34-14E670CCF3EF"
+  }
+ ],
+ "keyword_claude_mean": {
+  "item": {
+   "precision": 0.9231,
+   "recall": 1.0
+  },
+  "pair": {
+   "precision": 0.8571,
+   "recall": 1.0
+  }
+ },
+ "keyword_claude_runs": [
+  {
+   "item": {
+    "fn": 0,
+    "fp": 1,
+    "precision": 0.9231,
+    "recall": 1.0,
+    "tp": 12
+   },
+   "items": 121,
+   "pair": {
+    "fn": 0,
+    "fp": 2,
+    "precision": 0.8571,
+    "recall": 1.0,
+    "tp": 12
+   },
+   "run": 1
+  },
+  {
+   "item": {
+    "fn": 0,
+    "fp": 1,
+    "precision": 0.9231,
+    "recall": 1.0,
+    "tp": 12
+   },
+   "items": 121,
+   "pair": {
+    "fn": 0,
+    "fp": 2,
+    "precision": 0.8571,
+    "recall": 1.0,
+    "tp": 12
+   },
+   "run": 2
+  },
+  {
+   "item": {
+    "fn": 0,
+    "fp": 1,
+    "precision": 0.9231,
+    "recall": 1.0,
+    "tp": 12
+   },
+   "items": 121,
+   "pair": {
+    "fn": 0,
+    "fp": 2,
+    "precision": 0.8571,
+    "recall": 1.0,
+    "tp": 12
+   },
+   "run": 3
+  }
+ ],
  "keyword_only": {
   "item": {
    "fn": 0,

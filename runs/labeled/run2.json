@@ -1,0 +1,500 @@
+{
+ "cost_usd": 0.1383,
+ "effort": "low",
+ "item_hash": {
+  "alameda:77457": "55f832388782",
+  "alameda:77644": "58eb634d12f3",
+  "cityofcommerce:35522": "2962743d80cb",
+  "cityofcommerce:35712": "be0efe703a69",
+  "cityofmerced:52268": "a27a80150cf0",
+  "cityofredbluff:20121": "a008d3510fd1",
+  "cityofsignalhill:77286": "951a991f5473",
+  "claremontca:50877": "2661c638e778",
+  "countyoflake:46820": "f40b051ffa45",
+  "countyoflake:47069": "32760ab57ba5",
+  "countyoflake:47341": "9bb143df26d1",
+  "countyoflake:47491": "f2ce3bd63e85",
+  "cupertino:100908": "f8b0f8bca930",
+  "cupertino:100924": "d6c4164e9a50",
+  "cupertino:104138": "c1edf3370cc8",
+  "fresno:112450": "d120a50fa64e",
+  "fresno:113069": "0b0172292fbd",
+  "fresnocounty:92441": "e11c17c7c5e4",
+  "fresnocounty:92447": "821c3316168f",
+  "fresnocounty:94011": "aa4d2cfa44ce",
+  "fresnocounty:94528": "87eb9812a176",
+  "fresnocounty:94722": "04a3604f3d25",
+  "fresnocounty:94763": "5cb937541d4d",
+  "hayward:111587": "ba0780e07851",
+  "hayward:114122": "d8b3f899151e",
+  "hesperia:51682": "5566cf57ba48",
+  "hesperia:52066": "3a17cfb67e7f",
+  "lodica:24195": "4320b1bde430",
+  "manhattanbeach:66049": "f74169673b55",
+  "manhattanbeach:66295": "590b0d663845",
+  "manhattanbeach:66587": "c279f0003117",
+  "monterey:278203": "081ddf16cf4a",
+  "monterey:278764": "37ff92229e8a",
+  "monterey:279258": "bc4f89ab227f",
+  "monterey:280351": "4bc6c7e725bd",
+  "monterey:280496": "638d3ff6b176",
+  "monterey:281161": "a015c0b2c3f3",
+  "monterey:283864": "991a135c2b33",
+  "mountainview:100408": "dcf1a5772ad2",
+  "mountainview:98763": "aff5a7653edf",
+  "mountainview:99284": "88975c1411bd",
+  "murrieta:88632": "d0a16abd7b0f",
+  "murrieta:88789": "427938b1c5ce",
+  "murrieta:89435": "a9a95fe60925",
+  "murrieta:89679": "77ea9ffc4c06",
+  "murrieta:93168": "3a16311bee7c",
+  "murrieta:93386": "f573ea2ba16d",
+  "oakland:237660": "6c88f80d8cc3",
+  "oakland:237982": "3178605b3ab2",
+  "oakland:238374": "d1be3bc3e133",
+  "oakland:238441": "9e7ce91c58b0",
+  "oakland:240052": "f488edbf92a3",
+  "oakland:241226": "05fc9b0622f8",
+  "pomona:55024": "99d93cbc8eb9",
+  "rialto:77103": "b60f6c5ccaa5",
+  "rialto:77983": "af88d8899d4f",
+  "riversideca:246474": "30945d5f2c1c",
+  "riversideca:251526": "92e990fbf058",
+  "riversideca:254242": "6ae2056c6eea",
+  "riversideca:254324": "ad2aa90b417c",
+  "sacramento:121917": "601d8ebb1244",
+  "sacramento:123894": "1923d69b73fc",
+  "sacramento:128498": "8379d8e4a755",
+  "sanbernardino:123080": "c726b3b37e5b",
+  "sanbernardino:124262": "0060033b449b",
+  "sanbernardino:124571": "03f41d357819",
+  "sanjose:133754": "4504039105ff",
+  "sanpablo:89166": "1d076cd8c26a",
+  "sanpablo:90112": "5ede6a09904f",
+  "santabarbara:118360": "7dbd568e40f3",
+  "santabarbara:118681": "73e13a5d92a2",
+  "santabarbara:119356": "9aeb3161211c",
+  "santaclara:254271": "18b417356668",
+  "santaclara:263268": "86b4ed69f1bc",
+  "sonoma-county:84373": "7692d08d9b5c",
+  "stockton:84502": "13d90ecf3396",
+  "stockton:84803": "eb2c86adb38e",
+  "sunnyvaleca:182165": "80d84080a278",
+  "westminsterca:53650": "848d3bb775a8"
+ },
+ "model": "claude-opus-5-5",
+ "paid_items": 79,
+ "prompt_version": "v1",
+ "results": {
+  "alameda:77457": {
+   "hits": [],
+   "why_now": ""
+  },
+  "alameda:77644": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityofcommerce:35522": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityofcommerce:35712": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityofmerced:52268": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityofredbluff:20121": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityofsignalhill:77286": {
+   "hits": [
+    {
+     "confidence": "high",
+     "quote": "AMEND TITLE 15 (BUILDING AND CONSTRUCTION) TO COMPLY WITH STATE LAW REGARDING ELECTRIC VEHICLE CHARGING STATIONS",
+     "signal": "energy_permit_rule"
+    }
+   ],
+   "why_now": "Signal Hill's City Council is adopting on second reading, July 28, 2026, a Title 15 ordinance and EV checklist to bring its EV charging station permitting into compliance with state law (AB 1236)."
+  },
+  "claremontca:50877": {
+   "hits": [],
+   "why_now": ""
+  },
+  "countyoflake:46820": {
+   "hits": [
+    {
+     "confidence": "low",
+     "quote": "approved Budget Units 2602 Building & Safety, 2603 Code Enforcement, 2702 Planning with reports",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "At its June 15, 2026 budget hearing, Lake County's Board of Supervisors first failed, then reconsidered and approved the FY 2026-27 Building & Safety budget with reports required, which suggests scrutiny of the building function."
+  },
+  "countyoflake:47069": {
+   "hits": [],
+   "why_now": ""
+  },
+  "countyoflake:47341": {
+   "hits": [],
+   "why_now": ""
+  },
+  "countyoflake:47491": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:100908": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:100924": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "Study session on Permit Streamlining and Simplification for Small Home Upgrades",
+     "signal": "building_capacity"
+    },
+    {
+     "confidence": "low",
+     "quote": "discuss ongoing permit streamlining efforts, and provide input on priorities and potential next steps",
+     "signal": "energy_permit_rule"
+    }
+   ],
+   "why_now": "On July 14, 2026, Cupertino's Planning Commission is holding a study session on streamlining and simplifying permits for small home upgrades, reviewing an outreach survey and setting priorities for next steps."
+  },
+  "cupertino:104138": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:112450": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:113069": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresnocounty:92441": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresnocounty:92447": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresnocounty:94011": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresnocounty:94528": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresnocounty:94722": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresnocounty:94763": {
+   "hits": [],
+   "why_now": ""
+  },
+  "hayward:111587": {
+   "hits": [],
+   "why_now": ""
+  },
+  "hayward:114122": {
+   "hits": [],
+   "why_now": ""
+  },
+  "hesperia:51682": {
+   "hits": [],
+   "why_now": ""
+  },
+  "hesperia:52066": {
+   "hits": [],
+   "why_now": ""
+  },
+  "lodica:24195": {
+   "hits": [],
+   "why_now": ""
+  },
+  "manhattanbeach:66049": {
+   "hits": [],
+   "why_now": ""
+  },
+  "manhattanbeach:66295": {
+   "hits": [],
+   "why_now": ""
+  },
+  "manhattanbeach:66587": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:278203": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:278764": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:279258": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:280351": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:280496": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:281161": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:283864": {
+   "hits": [],
+   "why_now": ""
+  },
+  "mountainview:100408": {
+   "hits": [
+    {
+     "confidence": "high",
+     "quote": "Professional Service Agreements for Building Plan Check and Inspection Services",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "On November 17, 2026, Mountain View's City Council is set to add $1,000,000 from its Development Services Fund for building plan check, inspection and staffing, and to enlarge its outside plan check and inspection contracts with BPR, Independent Code Consultants and Interwest, which points to a building department short of capacity."
+  },
+  "mountainview:98763": {
+   "hits": [
+    {
+     "confidence": "high",
+     "quote": "building plan checking, inspection, and consultant/professional services",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "On June 23, 2026, Mountain View's City Council is approving FY 2026-27 outside plan check and inspection contracts totaling up to $1.4 million with BPR Consulting Group and Shums Coda Associates, which suggests the building department needs extra capacity."
+  },
+  "mountainview:99284": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:88632": {
+   "hits": [
+    {
+     "confidence": "high",
+     "quote": "Approve a Two-Year Extension to Comply with Assembly Bill 2234 Online Permitting System Requirements",
+     "signal": "online_permit_mandate"
+    }
+   ],
+   "why_now": "On October 13, 2026, Murrieta City Council is approving a two-year extension to meet AB 2234 online permitting requirements, so the city still needs a compliant online permit system within that window."
+  },
+  "murrieta:88789": {
+   "hits": [
+    {
+     "confidence": "low",
+     "quote": "Landscape Plan Check and Inspection Services",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "On 2026-10-13 Murrieta's City Council is approving three-year outside plan check and inspection contracts of up to $100,000 per fiscal year, suggesting it relies on consultants for review work, though these contracts cover landscape plans rather than building permits."
+  },
+  "murrieta:89435": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "Electric Vehicle Charging and Housing Element Implementation Ordinance",
+     "signal": "energy_permit_rule"
+    }
+   ],
+   "why_now": "Murrieta City Council is holding a public hearing on October 13, 2026 on an ordinance covering electric vehicle charging (MCA-2023-00001), which may change local EV charger permitting rules."
+  },
+  "murrieta:89679": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:93168": {
+   "hits": [
+    {
+     "confidence": "high",
+     "quote": "Approve a Two-Year Extension to Comply with Assembly Bill 2234 Online Permitting System Requirements",
+     "signal": "online_permit_mandate"
+    }
+   ],
+   "why_now": "On October 19, 2026, Murrieta City Council considered a two-year extension to comply with AB 2234's online permitting system requirements, meaning the city still needs to stand up an online permit system."
+  },
+  "murrieta:93386": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "As-Needed Fire Inspection and Plan Review Services",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "Murrieta City Council is approving an as-needed fire inspection and plan review agreement with Willdan Engineering on its October 19, 2026 consent calendar, which suggests the city is leaning on outside help for plan review."
+  },
+  "oakland:237660": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:237982": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:238374": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:238441": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:240052": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:241226": {
+   "hits": [],
+   "why_now": ""
+  },
+  "pomona:55024": {
+   "hits": [],
+   "why_now": ""
+  },
+  "rialto:77103": {
+   "hits": [
+    {
+     "confidence": "high",
+     "quote": "Public Works and Community Development are asking for substantial amounts for contract services which include inspections and plan check review",
+     "signal": "building_capacity"
+    },
+    {
+     "confidence": "medium",
+     "quote": "staff come back in December to report what they have done with recruitment of employees to fill those positions",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "At the June 23, 2026 budget hearing, Rialto's council proposed approving only 50% of Community Development's contract plan check and inspection funding, and asked staff to report back in December on hiring employees to replace those contractors."
+  },
+  "rialto:77983": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:246474": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:251526": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:254242": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:254324": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sacramento:121917": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sacramento:123894": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sacramento:128498": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanbernardino:123080": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanbernardino:124262": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanbernardino:124571": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanjose:133754": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanpablo:89166": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanpablo:90112": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santabarbara:118360": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santabarbara:118681": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santabarbara:119356": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santaclara:254271": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santaclara:263268": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sonoma-county:84373": {
+   "hits": [],
+   "why_now": ""
+  },
+  "stockton:84502": {
+   "hits": [],
+   "why_now": ""
+  },
+  "stockton:84803": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sunnyvaleca:182165": {
+   "hits": [
+    {
+     "confidence": "high",
+     "quote": "Make Supplemental Findings for the Locally Adopted Energy Standards",
+     "signal": "energy_permit_rule"
+    }
+   ],
+   "why_now": "On August 11, 2026, Sunnyvale City Council is adopting Ordinance No. 3260-26 to add findings for its locally adopted energy standards and amend its local amendments to the 2025 California Building Standards Code in Title 16."
+  },
+  "westminsterca:53650": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "Senior Code Enforcement Officer, and Permit Technician II",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "At its June 24, 2026 budget hearing, Westminster's City Council is approving a new Permit Technician II job description alongside the FY 2026-27 budget, a sign it is adding capacity in permit services."
+  }
+ },
+ "usage": {
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 171904,
+  "input_tokens": 45105,
+  "output_tokens": 3094
+ }
+}

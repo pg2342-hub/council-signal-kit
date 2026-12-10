@@ -11,8 +11,41 @@
     "input_tokens": 493568,
     "output_tokens": 25330
    }
+  },
+  {
+   "cost_usd": 0.1379,
+   "items": 79,
+   "run": "labeled/run1.json",
+   "usage": {
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 171904,
+    "input_tokens": 45105,
+    "output_tokens": 3046
+   }
+  },
+  {
+   "cost_usd": 0.1383,
+   "items": 79,
+   "run": "labeled/run2.json",
+   "usage": {
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 171904,
+    "input_tokens": 45105,
+    "output_tokens": 3094
+   }
+  },
+  {
+   "cost_usd": 0.1379,
+   "items": 79,
+   "run": "labeled/run3.json",
+   "usage": {
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 171904,
+    "input_tokens": 45105,
+    "output_tokens": 3052
+   }
   }
  ],
  "model": "claude-opus-5-5",
- "total_usd": 1.4232
+ "total_usd": 1.8373
 }
