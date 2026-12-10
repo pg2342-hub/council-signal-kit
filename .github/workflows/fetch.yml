@@ -25,9 +25,10 @@ jobs:
       - name: discover and fetch (public Legistar Web API, no token)
         run: |
           args=""
-          [ -n "${{ inputs.date }}" ] && args="$args --date ${{ inputs.date }}"
-          [ -n "${{ inputs.clients }}" ] && args="$args --clients ${{ inputs.clients }}"
-          [ "${{ inputs.top }}" != "0" ] && args="$args --top ${{ inputs.top }} --discover-only"
+          if [ -n "${{ inputs.date }}" ]; then args="$args --date ${{ inputs.date }}"; fi
+          if [ -n "${{ inputs.clients }}" ]; then args="$args --clients ${{ inputs.clients }}"; fi
+          if [ "${{ inputs.top }}" != "0" ]; then args="$args --top ${{ inputs.top }} --discover-only"; fi
+          echo "python scripts/fetch_legistar.py $args"
           python scripts/fetch_legistar.py $args
       - name: commit
         if: always()
