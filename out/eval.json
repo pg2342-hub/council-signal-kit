@@ -1,0 +1,29 @@
+{
+ "keyword_only": {
+  "item": {
+   "fn": 0,
+   "fp": 67,
+   "precision": 0.1519,
+   "recall": 1.0,
+   "tp": 12
+  },
+  "items": 121,
+  "pair": {
+   "fn": 0,
+   "fp": 71,
+   "precision": 0.1446,
+   "recall": 1.0,
+   "tp": 12
+  }
+ },
+ "labeled": 121,
+ "strata": {
+  "near_miss": 30,
+  "plain_miss": 12,
+  "prefilter:building_capacity": 19,
+  "prefilter:energy_permit_rule": 19,
+  "prefilter:online_permit_mandate": 3,
+  "prefilter:permit_modernization_funding": 19,
+  "prefilter:permit_system_contract": 19
+ }
+}

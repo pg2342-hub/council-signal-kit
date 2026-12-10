@@ -1,0 +1,4674 @@
+{
+ "cost_usd": 1.4232,
+ "effort": "low",
+ "item_hash": {
+  "alameda:76686": "21686329c891",
+  "alameda:76781": "01896fbe4d2f",
+  "alameda:77277": "947318b612fa",
+  "alameda:77361": "1d1e99aed79d",
+  "alameda:77457": "55f832388782",
+  "alameda:77644": "58eb634d12f3",
+  "alameda:77932": "0a0fb8c7e616",
+  "burlingameca:127867": "f85d4412bea3",
+  "burlingameca:128928": "bded1ae1ad4e",
+  "chino:52214": "0b782bd7ced6",
+  "chino:52217": "0fce089e7783",
+  "chino:52244": "08dd29e943b8",
+  "chino:52467": "d0244222e9bd",
+  "chino:53411": "e470dc6933ff",
+  "chino:60895": "8576f1ed04aa",
+  "cityofcommerce:34828": "df636b936b2d",
+  "cityofcommerce:34878": "bd2aa3eeefdf",
+  "cityofcommerce:34884": "6b9c0a17c9c6",
+  "cityofcommerce:35179": "12b7cc5df372",
+  "cityofcommerce:35361": "4141c63424ac",
+  "cityofcommerce:35522": "2962743d80cb",
+  "cityofcommerce:35712": "be0efe703a69",
+  "cityofmerced:52100": "412a6ea187b0",
+  "cityofmerced:52268": "a27a80150cf0",
+  "cityofmerced:52672": "a98d137cb17d",
+  "cityofmerced:52743": "91f85fef64b0",
+  "cityofmerced:52753": "350d7bddb4a5",
+  "cityofmerced:52754": "b3ce90c9a155",
+  "cityofmerced:52789": "9b2b961efcc7",
+  "cityofmerced:52840": "4a513159961c",
+  "cityofmerced:53026": "65b86120254f",
+  "cityofmerced:53099": "77abcc085f52",
+  "cityofmerced:53138": "92abb6d4581b",
+  "cityofmerced:53171": "9213edb2cd63",
+  "cityofmerced:53210": "85880b9f1777",
+  "cityofmerced:53222": "a70d734defff",
+  "cityofmerced:53249": "d1baf16ae428",
+  "cityofmerced:53289": "9f6c1ce9c995",
+  "cityofmerced:53407": "5f36efa07105",
+  "cityofmerced:53450": "8d583814034d",
+  "cityofmerced:53690": "fde67fa7956c",
+  "cityofmerced:53884": "2f67a1adcae8",
+  "cityofmerced:53888": "18be8b1c2b8d",
+  "cityofmerced:53953": "3769019a175d",
+  "cityoforange:91055": "2fc29d9132ca",
+  "cityoforange:91121": "1e9657313c93",
+  "cityoforange:91765": "0f11445887d3",
+  "cityoforange:91847": "e242acc902e5",
+  "cityoforange:92064": "f9b44e546a62",
+  "cityoforange:92065": "f7140e9fd966",
+  "cityoforange:92094": "4661992afc9d",
+  "cityoforange:92444": "d8bee313e72f",
+  "cityoforange:92445": "e3f825eab5aa",
+  "cityoforange:92727": "fb35ab3e8759",
+  "cityoforange:92728": "9f0fafd97897",
+  "cityoforange:93229": "96ab4e49e45b",
+  "cityoforange:93230": "815ee7c046cd",
+  "cityoforange:94472": "de05216571a8",
+  "cityoforange:95083": "4568907473b6",
+  "cityoforange:95980": "22043d208302",
+  "cityofredbluff:19232": "3e7ba69a90f0",
+  "cityofredbluff:20121": "a008d3510fd1",
+  "cityofredbluff:20127": "47074fc53848",
+  "cityofsignalhill:77152": "6cfabedf1a0e",
+  "cityofsignalhill:77286": "951a991f5473",
+  "claremontca:49834": "fb7bd2b0ad6f",
+  "claremontca:50641": "95530bddd5d8",
+  "claremontca:50677": "938f69450a2f",
+  "claremontca:50689": "eee036fc8cd8",
+  "claremontca:50877": "2661c638e778",
+  "claremontca:50878": "8f0e8e041fb4",
+  "claremontca:50943": "a08a31d2416f",
+  "claremontca:51212": "27679be497c5",
+  "claremontca:51355": "0d4952ae84f4",
+  "costamesa:32156": "b3cf8ef1fdc7",
+  "countyoflake:46820": "f40b051ffa45",
+  "countyoflake:46862": "5f94ae8cfab3",
+  "countyoflake:47002": "866bad703713",
+  "countyoflake:47069": "32760ab57ba5",
+  "countyoflake:47178": "e5dda996e1f0",
+  "countyoflake:47179": "75a7d352839c",
+  "countyoflake:47224": "ed57fee51fd1",
+  "countyoflake:47341": "9bb143df26d1",
+  "countyoflake:47407": "19ef33d678a1",
+  "countyoflake:47418": "2c567df4bf30",
+  "countyoflake:47491": "f2ce3bd63e85",
+  "countyoflake:47762": "d57d9e184ff0",
+  "countyoflake:47805": "5abd1fcf5279",
+  "countyoflake:47829": "3832a441aa13",
+  "cupertino:100091": "9b99d98b95e7",
+  "cupertino:100237": "51fd7bf5c09e",
+  "cupertino:100316": "9cc47abcb715",
+  "cupertino:100437": "b087895f9046",
+  "cupertino:100480": "30f1e4818f73",
+  "cupertino:100566": "ea90f7d0e74c",
+  "cupertino:100651": "51194124b225",
+  "cupertino:100712": "9380bfeaf815",
+  "cupertino:100801": "42e564ea57ab",
+  "cupertino:100908": "f8b0f8bca930",
+  "cupertino:100924": "d6c4164e9a50",
+  "cupertino:100927": "79782a13ac55",
+  "cupertino:100946": "396196a1048a",
+  "cupertino:101152": "eed3b3a2a1d9",
+  "cupertino:101164": "86f55204f4de",
+  "cupertino:101408": "eed58247ee07",
+  "cupertino:101446": "fff380bd5e23",
+  "cupertino:101568": "e34bfeed551b",
+  "cupertino:101629": "a4f945ddf245",
+  "cupertino:101653": "72347133dbb6",
+  "cupertino:101774": "4dabcc15697f",
+  "cupertino:101795": "b670345326fc",
+  "cupertino:101821": "4a26cad227c9",
+  "cupertino:101948": "d5f465308656",
+  "cupertino:101972": "b73ac64133a7",
+  "cupertino:102042": "db6430a9937d",
+  "cupertino:102060": "1a298d3136bb",
+  "cupertino:102229": "03172567c4cf",
+  "cupertino:102244": "863b3c6abfbd",
+  "cupertino:102563": "b6a3828e6cad",
+  "cupertino:102598": "2fbfc0d0ca6c",
+  "cupertino:102734": "3d30c9b35314",
+  "cupertino:102760": "851e89d3ceb2",
+  "cupertino:102808": "59717051ad7f",
+  "cupertino:102955": "a60f0d3631d1",
+  "cupertino:102974": "38f1420a1f5f",
+  "cupertino:102993": "4d59dd703e46",
+  "cupertino:103304": "6d6cdff5827c",
+  "cupertino:103328": "899613dbd122",
+  "cupertino:103393": "164dbbb90926",
+  "cupertino:103414": "011878135b85",
+  "cupertino:103524": "55f6a0057a13",
+  "cupertino:103656": "2c5e0a64253f",
+  "cupertino:103831": "520f647a6985",
+  "cupertino:103892": "3df09c000da5",
+  "cupertino:104138": "c1edf3370cc8",
+  "cupertino:104161": "25436f24b66c",
+  "cupertino:104335": "175ef51b365e",
+  "cupertino:104352": "64e69817e2a1",
+  "cupertino:104388": "95e852a96ce0",
+  "cupertino:104445": "35c72468fe40",
+  "cupertino:104522": "15ed7d061449",
+  "cupertino:104541": "5ebce714fb4a",
+  "cupertino:104566": "2b4d86c9d363",
+  "cupertino:104692": "fe1ebf31031d",
+  "cupertino:104714": "bb4db676a0bb",
+  "cupertino:104738": "662221352c7e",
+  "cupertino:104777": "56da7e303817",
+  "cupertino:104805": "e16718eef783",
+  "cupertino:104813": "da5ee51cb13c",
+  "cupertino:104868": "970743083321",
+  "cupertino:104917": "4a9b839de3ee",
+  "cupertino:104942": "6b3b0243a27d",
+  "cupertino:105009": "600b697a6109",
+  "cupertino:105030": "f4f804f8532b",
+  "cupertino:105059": "3162bd7a6dea",
+  "cupertino:105103": "f531812844c5",
+  "cupertino:105130": "b755f1cb3801",
+  "cupertino:105187": "47e813e44c83",
+  "cupertino:105425": "64f6d717338d",
+  "cupertino:99374": "85cb0eda32ec",
+  "cupertino:99802": "398c9327482b",
+  "dublin:13298": "719f2518981f",
+  "fontana:70294": "89ada97b2219",
+  "fontana:70411": "d7a05eeff2ce",
+  "fontana:71286": "26c277f74429",
+  "fontana:71492": "13f0827f7cc2",
+  "fontana:71578": "c636b85313bc",
+  "fontana:72478": "32f462c32225",
+  "fresno:112436": "9800e10722eb",
+  "fresno:112440": "315e841dc1e5",
+  "fresno:112450": "d120a50fa64e",
+  "fresno:112614": "61b3fdac7362",
+  "fresno:112627": "0673ac7c73c7",
+  "fresno:112644": "e285c0e043a5",
+  "fresno:112739": "153cfb554f1f",
+  "fresno:113055": "4088c7a497c2",
+  "fresno:113059": "20e782a994ed",
+  "fresno:113069": "0b0172292fbd",
+  "fresno:113072": "dd3e9b694764",
+  "fresno:113208": "680505fb9c41",
+  "fresno:113212": "12daf95daf3b",
+  "fresno:113222": "2dbed2cdb707",
+  "fresno:113552": "217c488ce524",
+  "fresno:113556": "2f30bc560902",
+  "fresno:113566": "780f360a5146",
+  "fresno:113569": "c3e0d4621450",
+  "fresno:114012": "a60d4fb45411",
+  "fresno:114223": "1998367523c9",
+  "fresno:114227": "43305ec14de7",
+  "fresno:114238": "4629f21b542f",
+  "fresno:114261": "05bbcd25b4ac",
+  "fresno:114798": "960ca3788921",
+  "fresno:114812": "4885b98ed6c3",
+  "fresno:115225": "cbc141f87fce",
+  "fresno:115229": "a5e58ef48d8c",
+  "fresno:115239": "501f8087ba55",
+  "fresno:115506": "3b79ebc0e08d",
+  "fresno:115507": "42d53d430a5a",
+  "fresno:115598": "32063a9850a5",
+  "fresno:115601": "53eb76954c23",
+  "fresno:115737": "6cd8363ff066",
+  "fresno:115751": "56b68ca902be",
+  "fresno:116151": "89f43e770a71",
+  "fresno:116166": "8227aa928750",
+  "fresno:116327": "ef624544df95",
+  "fresno:116344": "9780e48ef854",
+  "fresno:116409": "2299a7c02bb3",
+  "fresno:116410": "e0229079ea8a",
+  "fresno:116809": "ef3a7140d91b",
+  "fresno:116821": "e9bd34e00743",
+  "fresno:116835": "45f5177e0b85",
+  "fresno:117474": "8195b02db9c2",
+  "fresno:117481": "4e994aee21be",
+  "fresno:117489": "89f7f4513897",
+  "fresno:117521": "e28a0043c3a3",
+  "fresno:117760": "6b66fc24b85a",
+  "fresno:117779": "d05920d69d1e",
+  "fresno:117818": "a0facddda3f2",
+  "fresno:117832": "a7a8753abcd9",
+  "fresno:117837": "1ef04c553467",
+  "fresno:117838": "730ccad6edf9",
+  "fresnocounty:92441": "e11c17c7c5e4",
+  "fresnocounty:92447": "821c3316168f",
+  "fresnocounty:92452": "c2b093b944a3",
+  "fresnocounty:92469": "f7197bb76cb7",
+  "fresnocounty:92843": "a896b441f446",
+  "fresnocounty:92944": "65672df2a52b",
+  "fresnocounty:93071": "263c340215e2",
+  "fresnocounty:93659": "b3d60eb626ff",
+  "fresnocounty:93689": "5f07ed4d7509",
+  "fresnocounty:93705": "df7857c4b682",
+  "fresnocounty:93840": "d9fb5ccdffa8",
+  "fresnocounty:93962": "989e6914af72",
+  "fresnocounty:93993": "83218b33ade6",
+  "fresnocounty:94011": "aa4d2cfa44ce",
+  "fresnocounty:94528": "87eb9812a176",
+  "fresnocounty:94722": "04a3604f3d25",
+  "fresnocounty:94759": "33f7e00c5c2a",
+  "fresnocounty:94763": "5cb937541d4d",
+  "goleta:76572": "548098661df0",
+  "hayward:111460": "44436b4d5aa5",
+  "hayward:111587": "ba0780e07851",
+  "hayward:111883": "bd935e98c9d5",
+  "hayward:111897": "ee123e70aef7",
+  "hayward:111909": "22b52369be54",
+  "hayward:112152": "379c8d5e97e5",
+  "hayward:112584": "64ee8a705b21",
+  "hayward:112709": "d28b50ab35dd",
+  "hayward:112722": "963b8e179af0",
+  "hayward:112897": "cb54bca1eeb4",
+  "hayward:112904": "50a9c7b70842",
+  "hayward:113095": "75ca1eefca0e",
+  "hayward:113394": "6892e8ffe486",
+  "hayward:113833": "c63ceb430e6d",
+  "hayward:114122": "d8b3f899151e",
+  "hayward:114265": "8a9edbc76f5e",
+  "hayward:114464": "243db8594220",
+  "hesperia:50377": "f98bb877a5c1",
+  "hesperia:50593": "966fbee16c0d",
+  "hesperia:50984": "752cd231d64c",
+  "hesperia:50989": "12391e87bf89",
+  "hesperia:51378": "24a16c3e9751",
+  "hesperia:51540": "fdfaa0435675",
+  "hesperia:51543": "394c5791ee9e",
+  "hesperia:51682": "5566cf57ba48",
+  "hesperia:51698": "b295afe02463",
+  "hesperia:51940": "f555db54fa8a",
+  "hesperia:52027": "319c7dbdc8b2",
+  "hesperia:52066": "3a17cfb67e7f",
+  "lodica:21461": "caf17cd9a9b9",
+  "lodica:21761": "37758659c731",
+  "lodica:22620": "bf4906177daa",
+  "lodica:23408": "af68cda10404",
+  "lodica:23421": "a61274e9d7aa",
+  "lodica:23445": "89cdbc81caa5",
+  "lodica:23716": "f6be8d3abae5",
+  "lodica:24023": "91c96a2b83b6",
+  "lodica:24091": "37ad5e2659f8",
+  "lodica:24164": "a4a9b5db6238",
+  "lodica:24195": "4320b1bde430",
+  "lodica:24198": "6971412ad8fd",
+  "lodica:24335": "183b4f06de63",
+  "lodica:24344": "34ff66526c36",
+  "manhattanbeach:66014": "56f9fbd90bc3",
+  "manhattanbeach:66049": "f74169673b55",
+  "manhattanbeach:66214": "3ee45bf342a0",
+  "manhattanbeach:66295": "590b0d663845",
+  "manhattanbeach:66587": "c279f0003117",
+  "manhattanbeach:67005": "1ffa6eba8869",
+  "manhattanbeach:67240": "4b5c65fd4c33",
+  "manhattanbeach:67417": "9ee6aae90fe9",
+  "monterey:277117": "63e2b783f8f1",
+  "monterey:277926": "c7363e6c458e",
+  "monterey:278094": "9b32a178db60",
+  "monterey:278120": "2aa8e364b1e4",
+  "monterey:278192": "d17437c7ed53",
+  "monterey:278203": "081ddf16cf4a",
+  "monterey:278259": "c87c22e709a5",
+  "monterey:278496": "6a1da3a8aed5",
+  "monterey:278528": "e9857d7ce258",
+  "monterey:278571": "c459d4f0aa5b",
+  "monterey:278604": "44b8695d581e",
+  "monterey:278717": "6a41591736c6",
+  "monterey:278764": "37ff92229e8a",
+  "monterey:278775": "14094deb7041",
+  "monterey:278796": "66452918dc2f",
+  "monterey:278818": "89bc5ba2ce29",
+  "monterey:278833": "e07b6d3b1456",
+  "monterey:278835": "0abe7528d11f",
+  "monterey:278988": "a828fdfc7de4",
+  "monterey:279004": "1c9b649b4e6c",
+  "monterey:279047": "c6e64c9501fe",
+  "monterey:279119": "08dd49ad4379",
+  "monterey:279189": "bd2c1ef0a0b5",
+  "monterey:279206": "9b5cb6fd943f",
+  "monterey:279251": "40f900d6bf47",
+  "monterey:279258": "bc4f89ab227f",
+  "monterey:279333": "f53dc6c9b562",
+  "monterey:279401": "23e9fb44a01f",
+  "monterey:279476": "ada528ac9923",
+  "monterey:279527": "02f8cd7bd04c",
+  "monterey:279528": "eded52698fd6",
+  "monterey:279530": "925869527ec6",
+  "monterey:279532": "f44835e8b910",
+  "monterey:279533": "76c6c9a953a1",
+  "monterey:279554": "d0a2c95ce51d",
+  "monterey:279688": "afe5ef79bbb3",
+  "monterey:279725": "c38fb1ec7b65",
+  "monterey:279766": "21df06ba91fe",
+  "monterey:279810": "ea634e4f76d3",
+  "monterey:279858": "945b86c7b59f",
+  "monterey:279870": "8d772637dbba",
+  "monterey:279877": "173436bfd81d",
+  "monterey:279882": "0d1c42016cdc",
+  "monterey:279937": "ac5c88c531d3",
+  "monterey:279952": "308363f08bfb",
+  "monterey:279983": "76e456e0db55",
+  "monterey:279990": "84ac90456a72",
+  "monterey:280055": "45c697326403",
+  "monterey:280185": "56340bccd09a",
+  "monterey:280351": "4bc6c7e725bd",
+  "monterey:280411": "2fd2cd5b4f2e",
+  "monterey:280426": "020885766909",
+  "monterey:280437": "90062c2070eb",
+  "monterey:280462": "29d07d70e0ac",
+  "monterey:280496": "638d3ff6b176",
+  "monterey:280513": "44244327fb00",
+  "monterey:280529": "6951f88445b4",
+  "monterey:280569": "dedbd7b81fd4",
+  "monterey:280612": "9302cf071a1e",
+  "monterey:280653": "387209626ff6",
+  "monterey:280737": "7a3528b1cbe1",
+  "monterey:280845": "9320df054082",
+  "monterey:280888": "d6e72b414f29",
+  "monterey:280959": "cbb602ff25c4",
+  "monterey:281161": "a015c0b2c3f3",
+  "monterey:281165": "f040db25a5e4",
+  "monterey:281212": "4437ef6b107e",
+  "monterey:281243": "896004509bbd",
+  "monterey:281296": "89e6edfeb351",
+  "monterey:281299": "d3e591312084",
+  "monterey:281431": "2d8a01baa837",
+  "monterey:281492": "79f251001ec6",
+  "monterey:281624": "e193a7dd46aa",
+  "monterey:281692": "56ea9fdb3867",
+  "monterey:281704": "93d300cd1c53",
+  "monterey:281882": "c54778769696",
+  "monterey:281982": "661a44467146",
+  "monterey:282119": "5f3371d1137d",
+  "monterey:282184": "3ae3cdd929bc",
+  "monterey:282202": "037ac4d9435e",
+  "monterey:282285": "5fb36c8cdf76",
+  "monterey:282303": "7073eda8eef3",
+  "monterey:282425": "17ed17973903",
+  "monterey:282449": "52fef560f043",
+  "monterey:282497": "c6a4ba274fab",
+  "monterey:282502": "d99d38aa12bf",
+  "monterey:282619": "8d6769a0443d",
+  "monterey:282665": "689366153a89",
+  "monterey:282673": "a135c0be728c",
+  "monterey:282686": "457d5bf6bd3d",
+  "monterey:282738": "c8f732701568",
+  "monterey:282837": "b8647ff689c5",
+  "monterey:282859": "68321e4cb479",
+  "monterey:282890": "e3e705066078",
+  "monterey:282912": "8204ad2740ab",
+  "monterey:283015": "ff486d9fae4e",
+  "monterey:283150": "6e21f53c3d62",
+  "monterey:283323": "2600e2ac5d81",
+  "monterey:283347": "6e9dba9cddfb",
+  "monterey:283352": "00e78a4adffc",
+  "monterey:283370": "4f2d567dbc3f",
+  "monterey:283395": "bc9da36e53a0",
+  "monterey:283416": "1205c29c278a",
+  "monterey:283456": "62eefaf27ce9",
+  "monterey:283523": "253d914ce281",
+  "monterey:283574": "7793776cfd65",
+  "monterey:283637": "fca4f2c72ad5",
+  "monterey:283671": "1b3699023bfd",
+  "monterey:283753": "ff3dc4aeba29",
+  "monterey:283772": "2f5333d6b99d",
+  "monterey:283791": "3f8d92e2d1f2",
+  "monterey:283864": "991a135c2b33",
+  "monterey:283867": "611cb5acba5f",
+  "monterey:283869": "2ae3edcddcdc",
+  "monterey:284007": "eb42b203f646",
+  "monterey:284060": "035b5d7fc7d6",
+  "monterey:284063": "f2481e87f4a9",
+  "monterey:284163": "d3cf7d43d35b",
+  "monterey:284186": "38d79c64ddbc",
+  "monterey:284243": "b42a47eda4cb",
+  "monterey:284396": "1966fe70f05f",
+  "monterey:284413": "cf4f58750a17",
+  "monterey:284467": "bf9e2b14a917",
+  "monterey:284473": "eddf6cee2dfb",
+  "monterey:284627": "ff852745bbfd",
+  "monterey:284840": "8d4007354d5e",
+  "monterey:284900": "27d6a49cbe03",
+  "monterey:284916": "5bb6b554b02b",
+  "monterey:285087": "843b84f1da17",
+  "monterey:285224": "27eebb2960dc",
+  "mountainview:100408": "dcf1a5772ad2",
+  "mountainview:100566": "39ccae11041a",
+  "mountainview:98753": "b642e3fae0ee",
+  "mountainview:98754": "040481b7f908",
+  "mountainview:98763": "aff5a7653edf",
+  "mountainview:98825": "6076da0b53cb",
+  "mountainview:99284": "88975c1411bd",
+  "mountainview:99295": "385a6427388b",
+  "mountainview:99565": "7c111c8487e0",
+  "mountainview:99656": "95603b282e59",
+  "mountainview:99671": "45e529dc1369",
+  "mountainview:99878": "293ef90af0ec",
+  "murrieta:74493": "c38134030b75",
+  "murrieta:88541": "f37be847e854",
+  "murrieta:88556": "a9a95fe60925",
+  "murrieta:88602": "8910c6b70e29",
+  "murrieta:88632": "d0a16abd7b0f",
+  "murrieta:88667": "abea37c8d204",
+  "murrieta:88668": "70cd11a45fa4",
+  "murrieta:88674": "f32b2e2f5523",
+  "murrieta:88705": "ce22945ec0c4",
+  "murrieta:88709": "1e65d7934f3b",
+  "murrieta:88789": "427938b1c5ce",
+  "murrieta:88800": "77ea9ffc4c06",
+  "murrieta:88807": "a4ace9a777f3",
+  "murrieta:88810": "57d231c33fad",
+  "murrieta:88813": "5e9e2c2351da",
+  "murrieta:88814": "1782cac6e1d6",
+  "murrieta:88819": "ceb6b88f8d4d",
+  "murrieta:88835": "542cab3784b7",
+  "murrieta:88843": "5792d9d53315",
+  "murrieta:88854": "79100d8f5caf",
+  "murrieta:88883": "24fc9bc397cc",
+  "murrieta:88890": "baa587d799f7",
+  "murrieta:88929": "b7f15fd38555",
+  "murrieta:88943": "7a6b86e89117",
+  "murrieta:88968": "2cace1c912b9",
+  "murrieta:89006": "a6dc8120cf01",
+  "murrieta:89027": "005418c43fd4",
+  "murrieta:89052": "3a481939b4d6",
+  "murrieta:89095": "2d4d2ad0cdb7",
+  "murrieta:89097": "008327f70326",
+  "murrieta:89420": "f37be847e854",
+  "murrieta:89435": "a9a95fe60925",
+  "murrieta:89481": "8910c6b70e29",
+  "murrieta:89511": "d0a16abd7b0f",
+  "murrieta:89546": "abea37c8d204",
+  "murrieta:89547": "70cd11a45fa4",
+  "murrieta:89553": "f32b2e2f5523",
+  "murrieta:89584": "ce22945ec0c4",
+  "murrieta:89588": "1e65d7934f3b",
+  "murrieta:89668": "427938b1c5ce",
+  "murrieta:89679": "77ea9ffc4c06",
+  "murrieta:89686": "a4ace9a777f3",
+  "murrieta:89689": "57d231c33fad",
+  "murrieta:89692": "5e9e2c2351da",
+  "murrieta:89693": "1782cac6e1d6",
+  "murrieta:89698": "ceb6b88f8d4d",
+  "murrieta:89714": "542cab3784b7",
+  "murrieta:89722": "5792d9d53315",
+  "murrieta:89733": "79100d8f5caf",
+  "murrieta:89762": "24fc9bc397cc",
+  "murrieta:89769": "baa587d799f7",
+  "murrieta:89808": "b7f15fd38555",
+  "murrieta:89822": "7a6b86e89117",
+  "murrieta:93095": "427f0339e5df",
+  "murrieta:93168": "3a16311bee7c",
+  "murrieta:93195": "762a5a03744a",
+  "murrieta:93196": "eecd8665ec8b",
+  "murrieta:93202": "d963f8419f93",
+  "murrieta:93220": "ec4dd34a50ee",
+  "murrieta:93224": "dd2d0f060035",
+  "murrieta:93290": "d55d10163a33",
+  "murrieta:93299": "a001c1253b2f",
+  "murrieta:93303": "f78231e36f68",
+  "murrieta:93306": "cfe25ab65d1e",
+  "murrieta:93309": "2953866a2f51",
+  "murrieta:93310": "2ee12b3e5fe6",
+  "murrieta:93314": "870e8d06477b",
+  "murrieta:93321": "71340c991328",
+  "murrieta:93331": "28323583c126",
+  "murrieta:93339": "f5c3a41291aa",
+  "murrieta:93357": "53ac583d8cdf",
+  "murrieta:93364": "6df1e55e3cc8",
+  "murrieta:93386": "f573ea2ba16d",
+  "murrieta:93398": "930556477a79",
+  "murrieta:93412": "b1463b69646d",
+  "murrieta:93432": "3f0fa1091983",
+  "murrieta:93449": "2925fd80af15",
+  "murrieta:93471": "4304d6aafb65",
+  "murrieta:93494": "01a06667e330",
+  "murrieta:93496": "b3b3bb2b3f91",
+  "murrieta:93724": "73ac37eafb19",
+  "murrieta:93728": "b4c1ff512ac3",
+  "napa:592296": "43917038b2b2",
+  "napa:593956": "475355db10ec",
+  "napa:593964": "0960183f9138",
+  "napa:600876": "684eab47fac4",
+  "napa:600912": "e511dcb121e6",
+  "napa:601035": "c306a0309c9b",
+  "napa:608712": "8df912b591c2",
+  "napa:611343": "4efe9b92cf65",
+  "napa:615163": "1eb658dd119e",
+  "napa:615169": "9324bd222266",
+  "newportbeach:84808": "9cd6a65204c9",
+  "newportbeach:84816": "171305317649",
+  "newportbeach:85859": "bcdcc6efa286",
+  "newportbeach:86531": "0c869d14c567",
+  "newportbeach:86878": "e6f130764333",
+  "newportbeach:87155": "4e27b5bdec7d",
+  "oakland:237018": "ee346b72d94c",
+  "oakland:237279": "7e599c6af2d7",
+  "oakland:237433": "a0dd97e9400c",
+  "oakland:237434": "7be0c7f3d8f0",
+  "oakland:237462": "f46712bd8c59",
+  "oakland:237617": "8cb20cfe123c",
+  "oakland:237630": "fad5e0695ede",
+  "oakland:237632": "6e95200995e9",
+  "oakland:237636": "e7704ea57391",
+  "oakland:237637": "b52c79487fbf",
+  "oakland:237660": "6c88f80d8cc3",
+  "oakland:237940": "25438f9e04d9",
+  "oakland:237972": "19fa6878b2c3",
+  "oakland:237982": "3178605b3ab2",
+  "oakland:238020": "a142620731f2",
+  "oakland:238027": "c0850887c04c",
+  "oakland:238238": "8c11cc59091c",
+  "oakland:238374": "d1be3bc3e133",
+  "oakland:238381": "283a40f949a8",
+  "oakland:238390": "2956545be725",
+  "oakland:238423": "0bbc1a59a2b9",
+  "oakland:238441": "9e7ce91c58b0",
+  "oakland:238727": "481310c56827",
+  "oakland:239137": "b30721951c2c",
+  "oakland:239417": "4aa0930123e2",
+  "oakland:239584": "92f5928b8187",
+  "oakland:239867": "6b9a7a408828",
+  "oakland:239906": "4f1fc4d0beb3",
+  "oakland:240017": "da6027ff07f4",
+  "oakland:240045": "1ae4bda99456",
+  "oakland:240052": "f488edbf92a3",
+  "oakland:240184": "41da797d262e",
+  "oakland:240414": "366913e2e1be",
+  "oakland:240418": "c3a2d3ade407",
+  "oakland:240518": "1e7c1d5bd9fd",
+  "oakland:240697": "4a7ba3a39645",
+  "oakland:240785": "6cd98999ccb9",
+  "oakland:240804": "e15ee0fa13b1",
+  "oakland:241219": "8f8b35587d36",
+  "oakland:241226": "05fc9b0622f8",
+  "pomona:53182": "c6a2585de514",
+  "pomona:53562": "7cb129305638",
+  "pomona:53660": "f492aa0ddb7b",
+  "pomona:54349": "9c523624f65c",
+  "pomona:54436": "6f2b83476cd8",
+  "pomona:54850": "3a4eec685071",
+  "pomona:54935": "2acb508e4f3e",
+  "pomona:54939": "7f4393fc2903",
+  "pomona:54967": "4a32693ba345",
+  "pomona:54968": "a1a9076fa288",
+  "pomona:55023": "674e34822087",
+  "pomona:55024": "99d93cbc8eb9",
+  "pomona:55084": "cb95663e6d1b",
+  "rialto:77005": "6da834eb419d",
+  "rialto:77069": "86bec849521b",
+  "rialto:77094": "c453c143d5b1",
+  "rialto:77097": "787d68e55212",
+  "rialto:77103": "b60f6c5ccaa5",
+  "rialto:77168": "7337b31ddc0d",
+  "rialto:77177": "a112a04fca23",
+  "rialto:77427": "ddfadb9eb1b3",
+  "rialto:77704": "b0379461e057",
+  "rialto:77983": "af88d8899d4f",
+  "rialto:78102": "380a15102c3f",
+  "riversideca:245920": "8a40e39121ca",
+  "riversideca:245941": "7a12eef143f0",
+  "riversideca:246031": "45addfefcab3",
+  "riversideca:246071": "4551b7efff03",
+  "riversideca:246378": "9e1e09f1097a",
+  "riversideca:246388": "30945d5f2c1c",
+  "riversideca:246474": "30945d5f2c1c",
+  "riversideca:246509": "9e1e09f1097a",
+  "riversideca:246714": "5b62089687b0",
+  "riversideca:246757": "5b62089687b0",
+  "riversideca:246816": "9d39dbe91f05",
+  "riversideca:246889": "45addfefcab3",
+  "riversideca:246917": "9d39dbe91f05",
+  "riversideca:246933": "8a40e39121ca",
+  "riversideca:246957": "7a12eef143f0",
+  "riversideca:247083": "1e524124a844",
+  "riversideca:247104": "c718eecfbfea",
+  "riversideca:247421": "1e524124a844",
+  "riversideca:247451": "c718eecfbfea",
+  "riversideca:247713": "3fa64f93921b",
+  "riversideca:247727": "deeec1370cd3",
+  "riversideca:247889": "deeec1370cd3",
+  "riversideca:248346": "bdb07f2ec5eb",
+  "riversideca:248444": "bdb07f2ec5eb",
+  "riversideca:248767": "3fa64f93921b",
+  "riversideca:249917": "77afc0b7d4ba",
+  "riversideca:249977": "77afc0b7d4ba",
+  "riversideca:250837": "8de8d7e0e462",
+  "riversideca:250967": "8de8d7e0e462",
+  "riversideca:251508": "92e990fbf058",
+  "riversideca:251526": "92e990fbf058",
+  "riversideca:251530": "539c721cb6af",
+  "riversideca:251562": "539c721cb6af",
+  "riversideca:251830": "cb50e5d33d9d",
+  "riversideca:251960": "8360c76ea4d9",
+  "riversideca:251972": "096373d23041",
+  "riversideca:251988": "8549fafb6e94",
+  "riversideca:252110": "8360c76ea4d9",
+  "riversideca:252122": "096373d23041",
+  "riversideca:252137": "8549fafb6e94",
+  "riversideca:252503": "cb50e5d33d9d",
+  "riversideca:252718": "18f935e766f8",
+  "riversideca:252734": "98309af10a1c",
+  "riversideca:252785": "12f2f85cff74",
+  "riversideca:252803": "12f2f85cff74",
+  "riversideca:253169": "ad2aa90b417c",
+  "riversideca:253989": "18f935e766f8",
+  "riversideca:254005": "98309af10a1c",
+  "riversideca:254079": "67b43a0ad992",
+  "riversideca:254108": "948cdea30fa9",
+  "riversideca:254242": "6ae2056c6eea",
+  "riversideca:254312": "6ae2056c6eea",
+  "riversideca:254324": "ad2aa90b417c",
+  "riversideca:254474": "f80dad0ef954",
+  "riversideca:254666": "47c0c2d930f9",
+  "riversideca:254830": "67b43a0ad992",
+  "riversideca:254866": "948cdea30fa9",
+  "riversideca:255026": "f80dad0ef954",
+  "sacramento:121810": "96af5752f332",
+  "sacramento:121917": "601d8ebb1244",
+  "sacramento:122602": "c957c07b421e",
+  "sacramento:123894": "1923d69b73fc",
+  "sacramento:127756": "dad42b10e0fe",
+  "sacramento:128498": "8379d8e4a755",
+  "salinas:50399": "0f7fad68e712",
+  "salinas:50614": "efbc7f80489b",
+  "salinas:50773": "0fd4f2a710d7",
+  "salinas:50781": "09621475a745",
+  "salinas:51644": "1e0490dbcf33",
+  "salinas:51723": "107b534bc213",
+  "sanbernardino:123080": "c726b3b37e5b",
+  "sanbernardino:123137": "e7a6c341b622",
+  "sanbernardino:123142": "7335cb71d7d6",
+  "sanbernardino:123180": "2399b9e75c25",
+  "sanbernardino:123869": "4562f29c6481",
+  "sanbernardino:123880": "b8aba1f9564c",
+  "sanbernardino:123887": "1f2dd9c70855",
+  "sanbernardino:123915": "83b33aeacc3a",
+  "sanbernardino:123917": "da4528e4d41b",
+  "sanbernardino:124072": "ae8cab099e32",
+  "sanbernardino:124093": "d1c09b35ed6e",
+  "sanbernardino:124142": "225af629ac19",
+  "sanbernardino:124230": "fa667a8704b9",
+  "sanbernardino:124236": "a93b5a0b5d3f",
+  "sanbernardino:124246": "9e767b45ceda",
+  "sanbernardino:124249": "12f5aa196484",
+  "sanbernardino:124262": "0060033b449b",
+  "sanbernardino:124489": "a6a0ccc98cbc",
+  "sanbernardino:124571": "03f41d357819",
+  "sanbernardino:124681": "07c83dc08115",
+  "sanbernardino:124950": "27a7382bfe6a",
+  "sanbernardino:125027": "ce1b1a861157",
+  "sanbernardino:125035": "de56b0cd8468",
+  "sanbernardino:125170": "27b55cd52791",
+  "sanbernardino:125193": "7351619bc7fa",
+  "sanjose:131566": "843b5f06b4b5",
+  "sanjose:131676": "ee5640cbfe1a",
+  "sanjose:132225": "3ef22ca74d66",
+  "sanjose:132358": "2058196cc662",
+  "sanjose:132368": "e8f37bc2a33e",
+  "sanjose:133754": "4504039105ff",
+  "sanjose:133899": "56640bd2cb20",
+  "sanjose:133908": "0be9519d1450",
+  "sanmateocounty:91308": "fb1b473cd21f",
+  "sanmateocounty:91588": "418f6f28e1ed",
+  "sanmateocounty:91776": "2551714b6ddb",
+  "sanmateocounty:92358": "4be524271f44",
+  "sanmateocounty:92373": "85d3ffdfbc03",
+  "sanmateocounty:92409": "49d9afe3f5b1",
+  "sanmateocounty:92430": "8eb109735578",
+  "sanmateocounty:92465": "b7451e8c1fc4",
+  "sanmateocounty:93733": "eeed828cd5cb",
+  "sanmateocounty:93750": "70138416ea12",
+  "sanmateocounty:93776": "657f44205bfd",
+  "sanmateocounty:94694": "2ef1f89c89d1",
+  "sanmateocounty:95043": "0c944421e1b0",
+  "sanmateocounty:95651": "005149f37ac7",
+  "sanmateocounty:95675": "bee20dbfbc95",
+  "sanmateocounty:96371": "21b9c28b9f43",
+  "sanmateocounty:96949": "a94da699d85b",
+  "sanmateocounty:96950": "078e6eaa180f",
+  "sanmateocounty:96956": "0ada5f4f6a9a",
+  "sanmateocounty:96963": "e099c14781bc",
+  "sanmateocounty:96964": "de58ab0f3949",
+  "sanmateocounty:97028": "e8c9efafd04c",
+  "sanmateocounty:97243": "a501ead0a5a8",
+  "sanpablo:88795": "f39008d43d96",
+  "sanpablo:88812": "cbf8093a5213",
+  "sanpablo:89012": "dbf8d0f6a45c",
+  "sanpablo:89013": "cd2016643633",
+  "sanpablo:89166": "1d076cd8c26a",
+  "sanpablo:89683": "8575777ff135",
+  "sanpablo:89866": "66f07442d0ff",
+  "sanpablo:90108": "f5f3fc51a627",
+  "sanpablo:90112": "5ede6a09904f",
+  "sanpablo:90894": "3a7e6f4de819",
+  "sanpablo:91659": "72f4db7c536c",
+  "santabarbara:118277": "b7b7b308f1ab",
+  "santabarbara:118322": "1688db9fff32",
+  "santabarbara:118334": "8d206341d378",
+  "santabarbara:118342": "819eb166c397",
+  "santabarbara:118360": "7dbd568e40f3",
+  "santabarbara:118365": "d3a6caf08614",
+  "santabarbara:118372": "842b2005eb02",
+  "santabarbara:118430": "c51443050590",
+  "santabarbara:118460": "3b0088c2d890",
+  "santabarbara:118539": "ad58757ae93c",
+  "santabarbara:118546": "34a2f83211d9",
+  "santabarbara:118549": "7b555879bc5f",
+  "santabarbara:118634": "1e227c4a3b79",
+  "santabarbara:118680": "291a4c6bf8c5",
+  "santabarbara:118681": "73e13a5d92a2",
+  "santabarbara:118815": "f11c81deab54",
+  "santabarbara:118817": "64c4fa455397",
+  "santabarbara:118821": "0b7ce83b0dc3",
+  "santabarbara:118826": "bc98970964c7",
+  "santabarbara:118991": "89159dcddda0",
+  "santabarbara:119000": "d3aa5ba22f07",
+  "santabarbara:119006": "57c65353acf7",
+  "santabarbara:119019": "d8b5a8d61b3c",
+  "santabarbara:119074": "6ce0dafe7ddb",
+  "santabarbara:119159": "df893ef1a851",
+  "santabarbara:119241": "d5991a9aec28",
+  "santabarbara:119356": "9aeb3161211c",
+  "santabarbara:119392": "0be1a0cc7f8c",
+  "santabarbara:119581": "755828d15247",
+  "santabarbara:119692": "c776fc06713d",
+  "santabarbara:119780": "c2f414672caf",
+  "santabarbara:119790": "ae9ed8845f76",
+  "santaclara:252643": "cd80ddaafc95",
+  "santaclara:252651": "e9d435f1da61",
+  "santaclara:253504": "7a10d4659da0",
+  "santaclara:254271": "18b417356668",
+  "santaclara:254325": "d46fad399016",
+  "santaclara:255097": "954d83689cc1",
+  "santaclara:261801": "6866de9e3cc5",
+  "santaclara:263268": "86b4ed69f1bc",
+  "santaclara:263270": "7d3f1c0c2a77",
+  "santaclara:264769": "3926cfb0a8a8",
+  "sonoma-county:83787": "540564638bc5",
+  "sonoma-county:84373": "7692d08d9b5c",
+  "sonoma-county:85702": "cb20644dab43",
+  "sonoma-county:88387": "477eac35795f",
+  "stockton:84502": "13d90ecf3396",
+  "stockton:84803": "eb2c86adb38e",
+  "stockton:85521": "6f1a7e655fdb",
+  "stockton:86438": "56115c9e5420",
+  "stockton:86767": "d92a50f00182",
+  "stockton:86779": "90d78419b60c",
+  "sunnyvaleca:181721": "1e45098b7d62",
+  "sunnyvaleca:181770": "4e34ae18e1bc",
+  "sunnyvaleca:182165": "80d84080a278",
+  "sunnyvaleca:182364": "d39d524d593f",
+  "sunnyvaleca:182763": "c67aae5e98c4",
+  "sunnyvaleca:182782": "36c073356234",
+  "sunnyvaleca:182983": "eea5cda73f06",
+  "sunnyvaleca:183067": "e61f01eb0331",
+  "sunnyvaleca:183182": "ae4b874eabac",
+  "sunnyvaleca:183761": "5b4d239d2033",
+  "sunnyvaleca:183767": "a94ef87ce2aa",
+  "sunnyvaleca:184739": "ac4af128b145",
+  "tehamacounty:113042": "cfa63f775b5b",
+  "tehamacounty:113051": "b9b31dea8e4c",
+  "tehamacounty:113789": "013f2c455910",
+  "tehamacounty:115188": "1d64151b680d",
+  "temeculaca:44708": "6c46fe89b555",
+  "temeculaca:45183": "cd146e179100",
+  "temeculaca:45184": "1dab8fec7df8",
+  "visalia:102523": "3b72e173f0cc",
+  "visalia:102531": "5f474afe5c2f",
+  "visalia:105683": "0f1012bfac32",
+  "visalia:107147": "f1eaa778a0ad",
+  "visalia:107149": "ad835bd2db68",
+  "visalia:107472": "d43bab08bcb0",
+  "visalia:107478": "fd16060dff9f",
+  "visalia:109288": "0855834dab3e",
+  "visalia:110081": "61759ad1d4e0",
+  "visalia:110087": "efdd5247cd66",
+  "westminsterca:53530": "544a43317f58",
+  "westminsterca:53647": "c5d25e353ecc",
+  "westminsterca:53650": "848d3bb775a8"
+ },
+ "model": "claude-opus-5-5",
+ "paid_items": 816,
+ "prompt_version": "v1",
+ "results": {
+  "alameda:76686": {
+   "hits": [
+    {
+     "confidence": "low",
+     "quote": "Permit Technician I-Clean; Permit Technician II-Clean; Permit Technician III-Clean",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "On July 15, 2026, Alameda's Civil Service Board is reviewing revised job specifications for Permit Technician I-III, Permit Center Supervisor and Plan Check Engineer, which points to changes in permit center staffing."
+  },
+  "alameda:76781": {
+   "hits": [],
+   "why_now": ""
+  },
+  "alameda:77277": {
+   "hits": [],
+   "why_now": ""
+  },
+  "alameda:77361": {
+   "hits": [],
+   "why_now": ""
+  },
+  "alameda:77457": {
+   "hits": [],
+   "why_now": ""
+  },
+  "alameda:77644": {
+   "hits": [],
+   "why_now": ""
+  },
+  "alameda:77932": {
+   "hits": [],
+   "why_now": ""
+  },
+  "burlingameca:127867": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "Study Session on Reach Codes for Existing Buildings",
+     "signal": "energy_permit_rule"
+    }
+   ],
+   "why_now": "Burlingame City Council is holding a study session on July 6, 2026 on reach codes for existing buildings, which could change electrification and solar permit requirements."
+  },
+  "burlingameca:128928": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "Discussion of Reach Codes for Existing Buildings",
+     "signal": "energy_permit_rule"
+    }
+   ],
+   "why_now": "Burlingame City Council is discussing reach codes for existing buildings at its November 2, 2026 meeting, which could change local electrification and energy permit rules."
+  },
+  "chino:52214": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "General Plan Check Services and Other Related Engineering Services",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "On June 16, 2026, Chino City Council is awarding outside plan check service agreements to Cannon, WestLAND and Bureau Veritas, signaling reliance on consultants for permit review capacity."
+  },
+  "chino:52217": {
+   "hits": [
+    {
+     "confidence": "high",
+     "quote": "Approve Contract Amendment #4 with E-Plan Inc., for Electronic Plan Review Software Licenses through June 30, 2027",
+     "signal": "permit_system_contract"
+    }
+   ],
+   "why_now": "On June 16, 2026, Chino City Council is set to approve a $161,000 amendment extending its E-Plan electronic plan review software licenses through June 30, 2027, bringing the contract total to $482,000."
+  },
+  "chino:52244": {
+   "hits": [
+    {
+     "confidence": "high",
+     "quote": "Contract Amendment with IK Consulting, LLC for Accela Training and Consulting Services",
+     "signal": "permit_system_contract"
+    }
+   ],
+   "why_now": "On June 16, 2026, Chino's City Council is approving Amendment #4 with IK Consulting for Accela training and consulting, extending it through June 30, 2027 and raising the not-to-exceed amount to $250,000. This shows the city is actively investing in its Accela permit system."
+  },
+  "chino:52467": {
+   "hits": [],
+   "why_now": ""
+  },
+  "chino:53411": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "General Plan Check Services provided by Bureau Veritas North America, Inc.",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "On July 7, 2026 Chino's City Council is adding $150,000 from General Fund reserves for outside plan check services by Bureau Veritas, which suggests the development review workload is more than staff can handle."
+  },
+  "chino:60895": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityofcommerce:34828": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityofcommerce:34878": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityofcommerce:34884": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityofcommerce:35179": {
+   "hits": [
+    {
+     "confidence": "high",
+     "quote": "AMENDING CHAPTER 15.13 TITLED ELECTRIC VEHICLE CHARGING STATIONS",
+     "signal": "energy_permit_rule"
+    }
+   ],
+   "why_now": "Commerce City Council is adopting Ordinance No. 835 on second reading on 2026-08-25, amending its EV charging station streamlining rules (Chapter 15.13), so the building department is actively reworking its expedited permitting for small energy projects."
+  },
+  "cityofcommerce:35361": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityofcommerce:35522": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityofcommerce:35712": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityofmerced:52100": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "Approving the use of State of California Cooperative Agreement SLP-24-70-0064G (Accela) with vendor Carahsoft",
+     "signal": "permit_system_contract"
+    }
+   ],
+   "why_now": "On July 6, 2026 Merced City Council approved cooperative purchasing for FY 2026/27 technology, including an Accela agreement through Carahsoft, as part of a $275,000 not-to-exceed authorization."
+  },
+  "cityofmerced:52268": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityofmerced:52672": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityofmerced:52743": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityofmerced:52753": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityofmerced:52754": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityofmerced:52789": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityofmerced:52840": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityofmerced:53026": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityofmerced:53099": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityofmerced:53138": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityofmerced:53171": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityofmerced:53210": {
+   "hits": [
+    {
+     "confidence": "high",
+     "quote": "Considers approving Professional Services Agreements with three consultants for plan check, inspections, and other building division related services.",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "On 2026-10-05 Merced's City Council approved two-year agreements with Interwest, CSG and Bureau Veritas for outside plan check and inspection services, which shows the building division is relying on contractors for capacity."
+  },
+  "cityofmerced:53222": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityofmerced:53249": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityofmerced:53289": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityofmerced:53407": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityofmerced:53450": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityofmerced:53690": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityofmerced:53884": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityofmerced:53888": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityofmerced:53953": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityoforange:91055": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityoforange:91121": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityoforange:91765": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityoforange:91847": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityoforange:92064": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityoforange:92065": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityoforange:92094": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "in the amount of $200,000 for on-call building services",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "On August 11, 2026, the Orange City Council approved a $200,000 second amendment to its on-call building services contract with Willdan Engineering, which suggests the building department is relying on outside help to keep up."
+  },
+  "cityoforange:92444": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityoforange:92445": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityoforange:92727": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityoforange:92728": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityoforange:93229": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityoforange:93230": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityoforange:94472": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityoforange:95083": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityoforange:95980": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityofredbluff:19232": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "Cooperative Agreement with Tehama County for Building Department Support",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "On October 20, 2026, Red Bluff City Council adopted a resolution approving a cooperative agreement with Tehama County for building department support, a sign that the city's building function needs outside capacity."
+  },
+  "cityofredbluff:20121": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityofredbluff:20127": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cityofsignalhill:77152": {
+   "hits": [
+    {
+     "confidence": "high",
+     "quote": "AMEND TITLE 15 (BUILDING AND CONSTRUCTION) TO COMPLY WITH STATE LAW REGARDING ELECTRIC VEHICLE CHARGING STATIONS",
+     "signal": "energy_permit_rule"
+    }
+   ],
+   "why_now": "On July 14, 2026, Signal Hill's City Council is considering an ordinance amending Title 15 to comply with AB 1236 for streamlined EV charging station permitting, including an EV checklist."
+  },
+  "cityofsignalhill:77286": {
+   "hits": [
+    {
+     "confidence": "high",
+     "quote": "AMEND TITLE 15 (BUILDING AND CONSTRUCTION) TO COMPLY WITH STATE LAW REGARDING ELECTRIC VEHICLE CHARGING STATIONS",
+     "signal": "energy_permit_rule"
+    }
+   ],
+   "why_now": "Signal Hill's City Council is adopting, on second reading on July 28, 2026, an ordinance amending Title 15 to streamline EV charging station permits under AB 1236, with an EV permit checklist attached."
+  },
+  "claremontca:49834": {
+   "hits": [],
+   "why_now": ""
+  },
+  "claremontca:50641": {
+   "hits": [],
+   "why_now": ""
+  },
+  "claremontca:50677": {
+   "hits": [],
+   "why_now": ""
+  },
+  "claremontca:50689": {
+   "hits": [],
+   "why_now": ""
+  },
+  "claremontca:50877": {
+   "hits": [],
+   "why_now": ""
+  },
+  "claremontca:50878": {
+   "hits": [
+    {
+     "confidence": "high",
+     "quote": "fund a permit and business license software implementation project",
+     "signal": "permit_modernization_funding"
+    },
+    {
+     "confidence": "medium",
+     "quote": "permit and business license software implementation project",
+     "signal": "permit_system_contract"
+    }
+   ],
+   "why_now": "At its October 27, 2026 meeting, Claremont's City Council is set to appropriate part of its 2025-26 General Fund surplus to a permit and business license software implementation project, so a new permit system is being funded now."
+  },
+  "claremontca:50943": {
+   "hits": [],
+   "why_now": ""
+  },
+  "claremontca:51212": {
+   "hits": [],
+   "why_now": ""
+  },
+  "claremontca:51355": {
+   "hits": [],
+   "why_now": ""
+  },
+  "costamesa:32156": {
+   "hits": [],
+   "why_now": ""
+  },
+  "countyoflake:46820": {
+   "hits": [
+    {
+     "confidence": "low",
+     "quote": "approved Budget Units 2602 Building & Safety, 2603 Code Enforcement, 2702 Planning with reports",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "At its June 15, 2026 budget hearing, Lake County's Board initially voted down the FY 2026-27 Building & Safety and Planning budgets, then approved them on the condition that staff bring back reports, which suggests board scrutiny of the building department's operations."
+  },
+  "countyoflake:46862": {
+   "hits": [],
+   "why_now": ""
+  },
+  "countyoflake:47002": {
+   "hits": [],
+   "why_now": ""
+  },
+  "countyoflake:47069": {
+   "hits": [],
+   "why_now": ""
+  },
+  "countyoflake:47178": {
+   "hits": [],
+   "why_now": ""
+  },
+  "countyoflake:47179": {
+   "hits": [],
+   "why_now": ""
+  },
+  "countyoflake:47224": {
+   "hits": [],
+   "why_now": ""
+  },
+  "countyoflake:47341": {
+   "hits": [],
+   "why_now": ""
+  },
+  "countyoflake:47407": {
+   "hits": [],
+   "why_now": ""
+  },
+  "countyoflake:47418": {
+   "hits": [],
+   "why_now": ""
+  },
+  "countyoflake:47491": {
+   "hits": [],
+   "why_now": ""
+  },
+  "countyoflake:47762": {
+   "hits": [],
+   "why_now": ""
+  },
+  "countyoflake:47805": {
+   "hits": [],
+   "why_now": ""
+  },
+  "countyoflake:47829": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:100091": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:100237": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:100316": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:100437": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:100480": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:100566": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:100651": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:100712": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:100801": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:100908": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:100924": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "Study session on Permit Streamlining and Simplification for Small Home Upgrades",
+     "signal": "building_capacity"
+    },
+    {
+     "confidence": "low",
+     "quote": "discuss ongoing permit streamlining efforts, and provide input on priorities and potential next steps",
+     "signal": "energy_permit_rule"
+    }
+   ],
+   "why_now": "Cupertino's Planning Commission is holding a study session on July 14, 2026 on streamlining and simplifying permits for small home upgrades, including findings from a local permitting outreach survey, so priorities and next steps are being set now."
+  },
+  "cupertino:100927": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:100946": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:101152": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:101164": {
+   "hits": [
+    {
+     "confidence": "low",
+     "quote": "streamline the permitting process for small businesses",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "Cupertino's Economic Development Committee on 2026-07-30 is reviewing an approach to evaluate streamlining the permitting process for small businesses."
+  },
+  "cupertino:101408": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:101446": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:101568": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:101629": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:101653": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:101774": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:101795": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:101821": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:101948": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:101972": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:102042": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:102060": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:102229": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:102244": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:102563": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:102598": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:102734": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:102760": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:102808": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:102955": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:102974": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:102993": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:103304": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:103328": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:103393": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:103414": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:103524": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:103656": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:103831": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:103892": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:104138": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:104161": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:104335": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:104352": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:104388": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:104445": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:104522": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:104541": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:104566": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:104692": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:104714": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:104738": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:104777": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:104805": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:104813": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:104868": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:104917": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:104942": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:105009": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:105030": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:105059": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:105103": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:105130": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:105187": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:105425": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:99374": {
+   "hits": [],
+   "why_now": ""
+  },
+  "cupertino:99802": {
+   "hits": [],
+   "why_now": ""
+  },
+  "dublin:13298": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fontana:70294": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fontana:70411": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fontana:71286": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fontana:71492": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "NV5, Inc. for Plan Check, Map Check, and WQMP Review Services",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "On September 8, 2026, Fontana's City Council is amending its NV5 task order for outside plan check and review services, which suggests the city is leaning on consultants to keep up with plan review."
+  },
+  "fontana:71578": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fontana:72478": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:112436": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:112440": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:112450": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:112614": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:112627": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:112644": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:112739": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:113055": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:113059": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:113069": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:113072": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:113208": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:113212": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:113222": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:113552": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:113556": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:113566": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:113569": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:114012": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:114223": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:114227": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:114238": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:114261": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:114798": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:114812": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:115225": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:115229": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:115239": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:115506": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:115507": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:115598": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:115601": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:115737": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:115751": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:116151": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:116166": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:116327": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:116344": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:116409": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:116410": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:116809": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:116821": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:116835": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:117474": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:117481": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:117489": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:117521": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:117760": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:117779": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:117818": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:117832": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:117837": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresno:117838": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresnocounty:92441": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresnocounty:92447": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresnocounty:92452": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresnocounty:92469": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresnocounty:92843": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresnocounty:92944": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresnocounty:93071": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresnocounty:93659": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresnocounty:93689": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresnocounty:93705": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresnocounty:93840": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresnocounty:93962": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresnocounty:93993": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresnocounty:94011": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresnocounty:94528": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresnocounty:94722": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresnocounty:94759": {
+   "hits": [],
+   "why_now": ""
+  },
+  "fresnocounty:94763": {
+   "hits": [],
+   "why_now": ""
+  },
+  "goleta:76572": {
+   "hits": [
+    {
+     "confidence": "low",
+     "quote": "Electric Vehicle Charging Fees Update",
+     "signal": "energy_permit_rule"
+    }
+   ],
+   "why_now": "Goleta City Council holds a public hearing on November 3, 2026 to update electric vehicle charging fees; it is unclear whether these are EV charger permit fees or user fees at city-owned chargers."
+  },
+  "hayward:111460": {
+   "hits": [],
+   "why_now": ""
+  },
+  "hayward:111587": {
+   "hits": [],
+   "why_now": ""
+  },
+  "hayward:111883": {
+   "hits": [],
+   "why_now": ""
+  },
+  "hayward:111897": {
+   "hits": [],
+   "why_now": ""
+  },
+  "hayward:111909": {
+   "hits": [],
+   "why_now": ""
+  },
+  "hayward:112152": {
+   "hits": [],
+   "why_now": ""
+  },
+  "hayward:112584": {
+   "hits": [],
+   "why_now": ""
+  },
+  "hayward:112709": {
+   "hits": [],
+   "why_now": ""
+  },
+  "hayward:112722": {
+   "hits": [],
+   "why_now": ""
+  },
+  "hayward:112897": {
+   "hits": [],
+   "why_now": ""
+  },
+  "hayward:112904": {
+   "hits": [],
+   "why_now": ""
+  },
+  "hayward:113095": {
+   "hits": [],
+   "why_now": ""
+  },
+  "hayward:113394": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "Introduction of the New Chief Building Official and Summary of Process Improvements",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "On October 6, 2026, Hayward's City Council held a work session introducing its new Chief Building Official and summarizing building process improvements, a natural opening to discuss permit automation."
+  },
+  "hayward:113833": {
+   "hits": [],
+   "why_now": ""
+  },
+  "hayward:114122": {
+   "hits": [],
+   "why_now": ""
+  },
+  "hayward:114265": {
+   "hits": [],
+   "why_now": ""
+  },
+  "hayward:114464": {
+   "hits": [],
+   "why_now": ""
+  },
+  "hesperia:50377": {
+   "hits": [],
+   "why_now": ""
+  },
+  "hesperia:50593": {
+   "hits": [],
+   "why_now": ""
+  },
+  "hesperia:50984": {
+   "hits": [],
+   "why_now": ""
+  },
+  "hesperia:50989": {
+   "hits": [],
+   "why_now": ""
+  },
+  "hesperia:51378": {
+   "hits": [],
+   "why_now": ""
+  },
+  "hesperia:51540": {
+   "hits": [],
+   "why_now": ""
+  },
+  "hesperia:51543": {
+   "hits": [
+    {
+     "confidence": "high",
+     "quote": "provide an additional year of licensing support and maintenance of the City's current land management system (TRAKiT)",
+     "signal": "permit_system_contract"
+    }
+   ],
+   "why_now": "On October 6, 2026, Hesperia's City Council is considering a $69,026 amendment with Superion that extends licensing and maintenance of its TRAKiT land management system by one more year, raising the contract total to $417,036."
+  },
+  "hesperia:51682": {
+   "hits": [],
+   "why_now": ""
+  },
+  "hesperia:51698": {
+   "hits": [],
+   "why_now": ""
+  },
+  "hesperia:51940": {
+   "hits": [],
+   "why_now": ""
+  },
+  "hesperia:52027": {
+   "hits": [],
+   "why_now": ""
+  },
+  "hesperia:52066": {
+   "hits": [],
+   "why_now": ""
+  },
+  "lodica:21461": {
+   "hits": [],
+   "why_now": ""
+  },
+  "lodica:21761": {
+   "hits": [],
+   "why_now": ""
+  },
+  "lodica:22620": {
+   "hits": [],
+   "why_now": ""
+  },
+  "lodica:23408": {
+   "hits": [],
+   "why_now": ""
+  },
+  "lodica:23421": {
+   "hits": [],
+   "why_now": ""
+  },
+  "lodica:23445": {
+   "hits": [],
+   "why_now": ""
+  },
+  "lodica:23716": {
+   "hits": [],
+   "why_now": ""
+  },
+  "lodica:24023": {
+   "hits": [],
+   "why_now": ""
+  },
+  "lodica:24091": {
+   "hits": [],
+   "why_now": ""
+  },
+  "lodica:24164": {
+   "hits": [],
+   "why_now": ""
+  },
+  "lodica:24195": {
+   "hits": [],
+   "why_now": ""
+  },
+  "lodica:24198": {
+   "hits": [],
+   "why_now": ""
+  },
+  "lodica:24335": {
+   "hits": [],
+   "why_now": ""
+  },
+  "lodica:24344": {
+   "hits": [],
+   "why_now": ""
+  },
+  "manhattanbeach:66014": {
+   "hits": [
+    {
+     "confidence": "high",
+     "quote": "fill a Critical Need for Conducting Building Inspections in the Community Development Department",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "On 2026-08-18 Manhattan Beach's council adopted a resolution waiving the CalPERS 180-day wait to rehire a retired annuitant to fill a critical need for building inspections in Community Development, signaling a building department capacity shortfall."
+  },
+  "manhattanbeach:66049": {
+   "hits": [],
+   "why_now": ""
+  },
+  "manhattanbeach:66214": {
+   "hits": [],
+   "why_now": ""
+  },
+  "manhattanbeach:66295": {
+   "hits": [],
+   "why_now": ""
+  },
+  "manhattanbeach:66587": {
+   "hits": [],
+   "why_now": ""
+  },
+  "manhattanbeach:67005": {
+   "hits": [],
+   "why_now": ""
+  },
+  "manhattanbeach:67240": {
+   "hits": [],
+   "why_now": ""
+  },
+  "manhattanbeach:67417": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:277117": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:277926": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:278094": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:278120": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:278192": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:278203": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:278259": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:278496": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:278528": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:278571": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:278604": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:278717": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:278764": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:278775": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:278796": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:278818": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:278833": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:278835": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:278988": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:279004": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:279047": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:279119": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:279189": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:279206": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:279251": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:279258": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:279333": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:279401": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:279476": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:279527": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:279528": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:279530": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:279532": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:279533": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:279554": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:279688": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:279725": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:279766": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:279810": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:279858": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:279870": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:279877": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:279882": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:279937": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:279952": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:279983": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:279990": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:280055": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:280185": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:280351": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:280411": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:280426": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:280437": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:280462": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:280496": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:280513": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:280529": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:280569": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:280612": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:280653": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:280737": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:280845": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:280888": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:280959": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:281161": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:281165": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:281212": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:281243": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:281296": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:281299": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:281431": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:281492": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:281624": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:281692": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:281704": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:281882": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:281982": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:282119": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:282184": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:282202": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:282285": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:282303": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:282425": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:282449": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:282497": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:282502": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:282619": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:282665": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:282673": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:282686": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:282738": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:282837": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:282859": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:282890": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:282912": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:283015": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:283150": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:283323": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:283347": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:283352": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:283370": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:283395": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:283416": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:283456": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:283523": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:283574": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:283637": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:283671": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:283753": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:283772": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:283791": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:283864": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:283867": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:283869": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:284007": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:284060": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:284063": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:284163": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:284186": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:284243": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:284396": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:284413": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:284467": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:284473": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:284627": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:284840": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:284900": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:284916": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:285087": {
+   "hits": [],
+   "why_now": ""
+  },
+  "monterey:285224": {
+   "hits": [],
+   "why_now": ""
+  },
+  "mountainview:100408": {
+   "hits": [
+    {
+     "confidence": "high",
+     "quote": "Professional Service Agreements for Building Plan Check and Inspection Services",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "On November 17, 2026, Mountain View's City Council is set to add $1,000,000 for building plan check, inspection and staffing and raise its outside plan check consultant contracts (BPR, Independent Code Consultants, Interwest) by $1,000,000 combined to cover extra demand."
+  },
+  "mountainview:100566": {
+   "hits": [],
+   "why_now": ""
+  },
+  "mountainview:98753": {
+   "hits": [],
+   "why_now": ""
+  },
+  "mountainview:98754": {
+   "hits": [],
+   "why_now": ""
+  },
+  "mountainview:98763": {
+   "hits": [
+    {
+     "confidence": "high",
+     "quote": "for building plan checking, inspection, and consultant/professional services in an amount not-to-exceed $800,000",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "On June 23, 2026, Mountain View's City Council is approving up to $1.4 million in outside building plan check and inspection contracts with BPR Consulting Group and Shums Coda Associates for FY 2026-27, which shows the building department is relying on consultants to keep up with its workload."
+  },
+  "mountainview:98825": {
+   "hits": [
+    {
+     "confidence": "high",
+     "quote": "Land Management System advisory services, including request for proposal development, vendor selection support",
+     "signal": "permit_system_contract"
+    }
+   ],
+   "why_now": "On June 23, 2026, Mountain View's council is set to expand Plante Moran's contract to $397,604 to write the RFP and run vendor selection for a new Land Management System, so a permit system procurement is coming."
+  },
+  "mountainview:99284": {
+   "hits": [],
+   "why_now": ""
+  },
+  "mountainview:99295": {
+   "hits": [],
+   "why_now": ""
+  },
+  "mountainview:99565": {
+   "hits": [],
+   "why_now": ""
+  },
+  "mountainview:99656": {
+   "hits": [],
+   "why_now": ""
+  },
+  "mountainview:99671": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "All Electric Construction Zoning Program Amendments",
+     "signal": "energy_permit_rule"
+    }
+   ],
+   "why_now": "On 2026-10-07 Mountain View's Environmental Planning Commission held a public hearing and voted on a draft ordinance amending the zoning code for its all-electric construction program, which changes local rules for building electrification projects."
+  },
+  "mountainview:99878": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:74493": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:88541": {
+   "hits": [
+    {
+     "confidence": "high",
+     "quote": "Tyler Technologies, Inc. Second Amendment for Energov Data Conversion",
+     "signal": "permit_system_contract"
+    }
+   ],
+   "why_now": "Murrieta City Council is approving a second amendment to its Tyler Technologies EnerGov contract for data conversion on the October 13, 2026 consent calendar, showing an active permit system implementation."
+  },
+  "murrieta:88556": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "Electric Vehicle Charging and Housing Element Implementation Ordinance",
+     "signal": "energy_permit_rule"
+    }
+   ],
+   "why_now": "Murrieta City Council is holding a public hearing on 2026-10-13 on an ordinance covering electric vehicle charging, a sign the city is changing its local rules for EV charger permits."
+  },
+  "murrieta:88602": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "Second Reading of Electric Vehicle Charging and Housing Element Implementation Ordinance",
+     "signal": "energy_permit_rule"
+    }
+   ],
+   "why_now": "Murrieta's City Council holds the second reading of an ordinance on electric vehicle charging and Housing Element implementation on October 13, 2026, which may change local EV charger permitting rules."
+  },
+  "murrieta:88632": {
+   "hits": [
+    {
+     "confidence": "high",
+     "quote": "Approve a Two-Year Extension to Comply with Assembly Bill 2234 Online Permitting System Requirements",
+     "signal": "online_permit_mandate"
+    }
+   ],
+   "why_now": "Murrieta City Council is approving a two-year extension on its AB 2234 online permitting system deadline on October 13, 2026, so the city still needs a compliant online permit system and has a defined window to put one in place."
+  },
+  "murrieta:88667": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:88668": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "On-Call Plan Check Engineering Services - Bureau Veritas North America, Inc. and Michael Baker International, Inc.",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "On October 13, 2026, Murrieta's City Council is taking up on-call plan check engineering contracts with Bureau Veritas and Michael Baker on its consent calendar, which suggests the city relies on outside help for plan review."
+  },
+  "murrieta:88674": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:88705": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "New Contract Services Agreements for Building and Safety",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "On October 13, 2026, Murrieta City Council considered new contract services agreements with BPR Consulting, Interwest and True North Compliance Services for Building and Safety, which suggests the department is relying on outside help for plan check or inspection."
+  },
+  "murrieta:88709": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:88789": {
+   "hits": [
+    {
+     "confidence": "low",
+     "quote": "Landscape Plan Check and Inspection Services",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "On Oct 13, 2026, Murrieta's council is approving three-year outside contracts, up to $100,000 per fiscal year, for landscape plan check and inspection. This suggests the city relies on consultants for some plan review work."
+  },
+  "murrieta:88800": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:88807": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "Approval of Purchase Order with HR Green Pacific, Inc for On-Call Plan Check Engineering Services",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "On October 13, 2026, Murrieta City Council is approving a purchase order with HR Green Pacific for on-call plan check engineering services, which suggests the city relies on outside help for plan review."
+  },
+  "murrieta:88810": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "Approval of Purchase Order for On-Call Plan Check",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "On October 13, 2026, Murrieta City Council is approving a purchase order with Michael Baker International for on-call plan check and land development review services, which suggests the city is leaning on outside help for plan review."
+  },
+  "murrieta:88813": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:88814": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:88819": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:88835": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:88843": {
+   "hits": [
+    {
+     "confidence": "low",
+     "quote": "Third Amendment to an Agreement with Tyler Technologies, Inc.",
+     "signal": "permit_system_contract"
+    }
+   ],
+   "why_now": "Murrieta City Council is considering a third amendment to its Tyler Technologies agreement, with a related operating budget amendment, on the October 13, 2026 consent calendar; the item does not say which Tyler software it covers, so confirm whether it is the permit system."
+  },
+  "murrieta:88854": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:88883": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:88890": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:88929": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "As-Needed Fire Inspection and Plan Review Services",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "Murrieta City Council is approving an as-needed fire inspection and plan review agreement with Willdan Engineering on October 13, 2026, which suggests the city is using outside help for plan review."
+  },
+  "murrieta:88943": {
+   "hits": [
+    {
+     "confidence": "low",
+     "quote": "On-Call Engineering Plan Check Services",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "Murrieta City Council is approving an on-call engineering plan check agreement with Michael Baker International on its October 13, 2026 consent calendar, which may point to outside help for plan review."
+  },
+  "murrieta:88968": {
+   "hits": [
+    {
+     "confidence": "high",
+     "quote": "Annual Renewal with Tyler Technologies, Inc. for the EnerGov Land Management System Software",
+     "signal": "permit_system_contract"
+    }
+   ],
+   "why_now": "Murrieta City Council is approving the annual renewal of its Tyler Technologies EnerGov Land Management System on the October 13, 2026 consent calendar, a timely opening to pitch automated solar permitting that integrates with EnerGov."
+  },
+  "murrieta:89006": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:89027": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:89052": {
+   "hits": [
+    {
+     "confidence": "low",
+     "quote": "On-Call Engineering Plan Check Services",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "On October 13, 2026, Murrieta's City Council is approving purchase orders for on-call engineering plan check services with four outside firms, a possible sign the city relies on outside help for plan review."
+  },
+  "murrieta:89095": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:89097": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:89420": {
+   "hits": [
+    {
+     "confidence": "high",
+     "quote": "Tyler Technologies, Inc. Second Amendment for Energov Data Conversion",
+     "signal": "permit_system_contract"
+    }
+   ],
+   "why_now": "Murrieta City Council is approving a second amendment with Tyler Technologies for EnerGov data conversion on its October 13, 2026 consent calendar, showing an active EnerGov permit system implementation."
+  },
+  "murrieta:89435": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "Electric Vehicle Charging and Housing Element Implementation Ordinance",
+     "signal": "energy_permit_rule"
+    }
+   ],
+   "why_now": "Murrieta City Council is holding a public hearing on 2026-10-13 on an ordinance covering electric vehicle charging and Housing Element implementation, which may change local EV charger permitting rules."
+  },
+  "murrieta:89481": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "Second Reading of Electric Vehicle Charging and Housing Element Implementation Ordinance",
+     "signal": "energy_permit_rule"
+    }
+   ],
+   "why_now": "Murrieta's City Council is holding the second reading of an ordinance on electric vehicle charging and Housing Element implementation on October 13, 2026, which may change local EV charger permit rules."
+  },
+  "murrieta:89511": {
+   "hits": [
+    {
+     "confidence": "high",
+     "quote": "Approve a Two-Year Extension to Comply with Assembly Bill 2234 Online Permitting System Requirements",
+     "signal": "online_permit_mandate"
+    }
+   ],
+   "why_now": "On October 13, 2026, Murrieta City Council's consent calendar includes a two-year extension to comply with AB 2234 online permitting requirements, which means the city does not yet have a compliant online permit system and is now working against a new deadline."
+  },
+  "murrieta:89546": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:89547": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "On-Call Plan Check Engineering Services - Bureau Veritas North America, Inc. and Michael Baker International, Inc.",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "On October 13, 2026, Murrieta's City Council is acting on its on-call plan check agreements with Bureau Veritas and Michael Baker International, which shows the city relies on outside firms for plan review."
+  },
+  "murrieta:89553": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:89584": {
+   "hits": [
+    {
+     "confidence": "high",
+     "quote": "New Contract Services Agreements for Building and Safety",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "On October 13, 2026, Murrieta City Council is approving new contract services agreements with BPR Consulting, Interwest and True North Compliance Services for Building and Safety, a sign the department is relying on outside help to keep up with permit work."
+  },
+  "murrieta:89588": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:89668": {
+   "hits": [
+    {
+     "confidence": "low",
+     "quote": "Landscape Plan Check and Inspection Services",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "On October 13, 2026, Murrieta's City Council is approving three-year outside plan check and inspection contracts (up to $100,000 per year) with Architerra and Van Dyke, which suggests the city relies on outside help for plan review, though these contracts cover landscape plans only."
+  },
+  "murrieta:89679": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:89686": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "On-Call Plan Check Engineering Services",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "Murrieta City Council is approving a purchase order with HR Green Pacific for on-call plan check engineering services on its October 13, 2026 consent calendar, which points to outsourced plan review capacity."
+  },
+  "murrieta:89689": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "Approval of Purchase Order for On-Call Plan Check",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "On October 13, 2026, Murrieta City Council is approving a purchase order with Michael Baker International for on-call plan check and land development review services, which suggests the city is leaning on outside help for plan review."
+  },
+  "murrieta:89692": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:89693": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:89698": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:89714": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:89722": {
+   "hits": [
+    {
+     "confidence": "low",
+     "quote": "Third Amendment to an Agreement with Tyler Technologies, Inc.",
+     "signal": "permit_system_contract"
+    }
+   ],
+   "why_now": "Murrieta City Council is approving a third amendment to its Tyler Technologies agreement with a budget amendment on the October 13, 2026 consent calendar; the title doesn't say which Tyler product, so confirm whether it covers permitting (e.g., EnerGov)."
+  },
+  "murrieta:89733": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:89762": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:89769": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:89808": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "As-Needed Fire Inspection and Plan Review Services",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "Murrieta's City Council is approving an as-needed fire inspection and plan review agreement with Willdan Engineering on October 13, 2026, which suggests the city is using outside help for plan review."
+  },
+  "murrieta:89822": {
+   "hits": [
+    {
+     "confidence": "low",
+     "quote": "On-Call Engineering Plan Check Services",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "Murrieta City Council is approving an on-call engineering plan check agreement with Michael Baker International on its October 13, 2026 consent calendar, which may point to outside help for plan review."
+  },
+  "murrieta:93095": {
+   "hits": [
+    {
+     "confidence": "high",
+     "quote": "Tyler Technologies, Inc. Second Amendment for Energov Data Conversion",
+     "signal": "permit_system_contract"
+    }
+   ],
+   "why_now": "Murrieta City Council is approving a second amendment with Tyler Technologies for EnerGov data conversion on its October 19, 2026 consent calendar, so the city is actively implementing its EnerGov permit system."
+  },
+  "murrieta:93168": {
+   "hits": [
+    {
+     "confidence": "high",
+     "quote": "Two-Year Extension to Comply with Assembly Bill 2234 Online Permitting System Requirements",
+     "signal": "online_permit_mandate"
+    }
+   ],
+   "why_now": "On October 19, 2026, Murrieta's City Council is approving a two-year extension to comply with AB 2234 online permitting requirements, so the city still needs to bring an online permit system into compliance within that window."
+  },
+  "murrieta:93195": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:93196": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "On-Call Plan Check Engineering Services - Bureau Veritas North America, Inc. and Michael Baker International, Inc.",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "Murrieta City Council is acting on on-call plan check contracts with Bureau Veritas and Michael Baker at its October 19, 2026 meeting, which shows the city relies on outside help for plan review."
+  },
+  "murrieta:93202": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:93220": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "New Contract Services Agreements for Building and Safety",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "On October 19, 2026, Murrieta City Council is approving new contract services agreements with BPR Consulting, Interwest and True North Compliance Services for Building and Safety support, which points to outside help for its building department."
+  },
+  "murrieta:93224": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:93290": {
+   "hits": [
+    {
+     "confidence": "low",
+     "quote": "Landscape Plan Check and Inspection Services",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "On 2026-10-19 Murrieta's City Council is approving three-year outside plan check and inspection agreements (up to $100,000 per year), which suggests it relies on contractors for plan review capacity, though these contracts cover landscape plans only."
+  },
+  "murrieta:93299": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:93303": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "Approval of Purchase Order with HR Green Pacific, Inc for On-Call Plan Check Engineering Services",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "Murrieta City Council is approving a purchase order with HR Green Pacific for on-call plan check engineering services on its October 19, 2026 consent calendar, signaling reliance on outside help for plan review."
+  },
+  "murrieta:93306": {
+   "hits": [
+    {
+     "confidence": "low",
+     "quote": "On-Call Plan Check, National Pollutant Discharge Eliminations System and Land Development Review Engineering Services",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "On October 19, 2026, Murrieta's City Council is approving a purchase order with Michael Baker International for on-call plan check and land development review services. That suggests the city is supplementing in-house review capacity, though the plan check may be engineering-focused rather than building."
+  },
+  "murrieta:93309": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:93310": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:93314": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:93321": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:93331": {
+   "hits": [
+    {
+     "confidence": "low",
+     "quote": "Third Amendment to an Agreement with Tyler Technologies, Inc.",
+     "signal": "permit_system_contract"
+    }
+   ],
+   "why_now": "On October 19, 2026, Murrieta City Council is considering a third amendment to its Tyler Technologies agreement with a budget amendment; the title does not say which Tyler product is covered, so confirm whether it is the city's permit system."
+  },
+  "murrieta:93339": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:93357": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:93364": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:93386": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "As-Needed Fire Inspection and Plan Review Services",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "Murrieta City Council is approving an as-needed agreement with Willdan Engineering for fire inspection and plan review services on its October 19, 2026 consent calendar, a sign the city is relying on outside help for plan review."
+  },
+  "murrieta:93398": {
+   "hits": [
+    {
+     "confidence": "low",
+     "quote": "On-Call Engineering Plan Check Services",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "Murrieta City Council is approving an on-call plan check agreement with Michael Baker International on its October 19, 2026 consent calendar, which may point to outside help with plan review."
+  },
+  "murrieta:93412": {
+   "hits": [
+    {
+     "confidence": "high",
+     "quote": "Annual Renewal with Tyler Technologies, Inc. for the EnerGov Land Management System Software",
+     "signal": "permit_system_contract"
+    }
+   ],
+   "why_now": "Murrieta City Council is renewing its annual Tyler Technologies EnerGov land management (permit) software contract on the October 19, 2026 consent calendar."
+  },
+  "murrieta:93432": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:93449": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:93471": {
+   "hits": [
+    {
+     "confidence": "low",
+     "quote": "On-Call Engineering Plan Check Services",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "On October 19, 2026, Murrieta City Council considers purchase orders for on-call engineering plan check services with four outside firms, which suggests it relies on outside plan review capacity."
+  },
+  "murrieta:93494": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:93496": {
+   "hits": [],
+   "why_now": ""
+  },
+  "murrieta:93724": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "Electric Vehicle Charging and Housing Element Implementation Ordinance",
+     "signal": "energy_permit_rule"
+    }
+   ],
+   "why_now": "Murrieta City Council holds a public hearing on 2026-10-19 on an ordinance (MCA-2023-00001) amending local rules for electric vehicle charging, which may change how EV charger permits are handled."
+  },
+  "murrieta:93728": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "Electric Vehicle Charging and Housing Element Implementation Ordinance",
+     "signal": "energy_permit_rule"
+    }
+   ],
+   "why_now": "Murrieta City Council held the second reading on 2026-10-19 of an ordinance on electric vehicle charging and Housing Element implementation (MCA-2023-00001), which may change local EV charger permitting rules."
+  },
+  "napa:592296": {
+   "hits": [],
+   "why_now": ""
+  },
+  "napa:593956": {
+   "hits": [],
+   "why_now": ""
+  },
+  "napa:593964": {
+   "hits": [],
+   "why_now": ""
+  },
+  "napa:600876": {
+   "hits": [],
+   "why_now": ""
+  },
+  "napa:600912": {
+   "hits": [],
+   "why_now": ""
+  },
+  "napa:601035": {
+   "hits": [],
+   "why_now": ""
+  },
+  "napa:608712": {
+   "hits": [
+    {
+     "confidence": "high",
+     "quote": "additional reporting and enhancement requirements for Environmental Health Accela permitting migration",
+     "signal": "permit_system_contract"
+    }
+   ],
+   "why_now": "On 2026-09-15 the Board of Supervisors considered Amendment No. 1 with Byrne Software Technologies, adding $90,675 and extending the term through June 30, 2027, to configure Conditions of Approval monitoring records and finish the Environmental Health Accela permitting migration."
+  },
+  "napa:611343": {
+   "hits": [],
+   "why_now": ""
+  },
+  "napa:615163": {
+   "hits": [],
+   "why_now": ""
+  },
+  "napa:615169": {
+   "hits": [],
+   "why_now": ""
+  },
+  "newportbeach:84808": {
+   "hits": [],
+   "why_now": ""
+  },
+  "newportbeach:84816": {
+   "hits": [],
+   "why_now": ""
+  },
+  "newportbeach:85859": {
+   "hits": [],
+   "why_now": ""
+  },
+  "newportbeach:86531": {
+   "hits": [],
+   "why_now": ""
+  },
+  "newportbeach:86878": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "Staff Augmentation and Plan Review Services",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "On November 10, 2026, Newport Beach City Council is taking up amendments to its outside staff augmentation and plan review contracts with TRB and Associates, Willdan Engineering and CSG Consultants, which points to the building department relying on outside help to keep up with plan review."
+  },
+  "newportbeach:87155": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:237018": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:237279": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:237433": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:237434": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:237462": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:237617": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:237630": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:237632": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:237636": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:237637": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:237660": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:237940": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:237972": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:237982": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:238020": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:238027": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:238238": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:238374": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:238381": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:238390": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:238423": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:238441": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:238727": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:239137": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:239417": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:239584": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:239867": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:239906": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:240017": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:240045": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:240052": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:240184": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:240414": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:240418": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:240518": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:240697": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:240785": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:240804": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:241219": {
+   "hits": [],
+   "why_now": ""
+  },
+  "oakland:241226": {
+   "hits": [],
+   "why_now": ""
+  },
+  "pomona:53182": {
+   "hits": [],
+   "why_now": ""
+  },
+  "pomona:53562": {
+   "hits": [],
+   "why_now": ""
+  },
+  "pomona:53660": {
+   "hits": [],
+   "why_now": ""
+  },
+  "pomona:54349": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "Increase Appropriation in the Amount of $60,000 for Enterprise Permit Software System Renewal",
+     "signal": "permit_system_contract"
+    },
+    {
+     "confidence": "medium",
+     "quote": "AMEND THE FY 2026-27 OPERATING BUDGET FOR PERMIT SYSTEM IMPROVEMENT / UPGRADE FUND",
+     "signal": "permit_modernization_funding"
+    }
+   ],
+   "why_now": "On September 14, 2026, Pomona's City Council is set to add $60,000 from its Permit System Improvement/Upgrade Fund to renew its enterprise permit software system."
+  },
+  "pomona:54436": {
+   "hits": [],
+   "why_now": ""
+  },
+  "pomona:54850": {
+   "hits": [],
+   "why_now": ""
+  },
+  "pomona:54935": {
+   "hits": [],
+   "why_now": ""
+  },
+  "pomona:54939": {
+   "hits": [],
+   "why_now": ""
+  },
+  "pomona:54967": {
+   "hits": [],
+   "why_now": ""
+  },
+  "pomona:54968": {
+   "hits": [],
+   "why_now": ""
+  },
+  "pomona:55023": {
+   "hits": [],
+   "why_now": ""
+  },
+  "pomona:55024": {
+   "hits": [],
+   "why_now": ""
+  },
+  "pomona:55084": {
+   "hits": [],
+   "why_now": ""
+  },
+  "rialto:77005": {
+   "hits": [],
+   "why_now": ""
+  },
+  "rialto:77069": {
+   "hits": [
+    {
+     "confidence": "low",
+     "quote": "Building & Safety Plan Review Status Report",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "Rialto's Economic Development Committee reviewed a Building & Safety plan review status report on June 25, 2026, which may show plan check workload or processing times."
+  },
+  "rialto:77094": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "they have seen an issue with their plan check companies and inspection services",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "During Rialto's June 23, 2026 budget discussion, the City Manager said contracted plan check and inspection services are not performing at the level of full-time staff, and the Mayor backed hiring permanent employees."
+  },
+  "rialto:77097": {
+   "hits": [
+    {
+     "confidence": "high",
+     "quote": "they currently have one full-time Plans Examiner in Building and Safety but he also spends some of his time doing some inspections as well",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "At the June 23, 2026 Rialto City Council meeting, council members said residents complain that plan checks take too long. They noted Building and Safety has only one full-time plans examiner and relies on contract plan checkers, and they questioned whether in-house staffing would be better."
+  },
+  "rialto:77103": {
+   "hits": [
+    {
+     "confidence": "high",
+     "quote": "Public Works and Community Development are asking for substantial amounts for contract services which include inspections and plan check review",
+     "signal": "building_capacity"
+    },
+    {
+     "confidence": "medium",
+     "quote": "staff come back in December to report what they have done with recruitment of employees to fill those positions",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "At the June 23, 2026 budget hearing, Rialto's council proposed funding only 50% of contract plan check and inspection services, pressing staff to hire in-house replacements and report back on recruitment in December."
+  },
+  "rialto:77168": {
+   "hits": [
+    {
+     "confidence": "low",
+     "quote": "On-Call Fire Plan Check, Fire Inspection and Additional Fire Support Services",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "On July 28, 2026, Rialto's City Council is set to approve on-call contracts with four consultants for fire plan check and fire inspection, a sign the city is outsourcing part of its plan review workload."
+  },
+  "rialto:77177": {
+   "hits": [],
+   "why_now": ""
+  },
+  "rialto:77427": {
+   "hits": [],
+   "why_now": ""
+  },
+  "rialto:77704": {
+   "hits": [],
+   "why_now": ""
+  },
+  "rialto:77983": {
+   "hits": [],
+   "why_now": ""
+  },
+  "rialto:78102": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:245920": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:245941": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:246031": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:246071": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:246378": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:246388": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:246474": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:246509": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:246714": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:246757": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:246816": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:246889": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:246917": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:246933": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:246957": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:247083": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:247104": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:247421": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:247451": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:247713": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:247727": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:247889": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:248346": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:248444": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:248767": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:249917": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:249977": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:250837": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:250967": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:251508": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:251526": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:251530": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:251562": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:251830": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:251960": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:251972": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:251988": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:252110": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:252122": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:252137": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:252503": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:252718": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "Approve creation of Principal Plan Check Engineer classification",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "On November 10, 2026, Riverside City Council is set to raise pay for its Senior Plan Check Engineer, Assistant Building Official and Building Official roles and create a new Principal Plan Check Engineer position, which points to investment in building and plan check capacity."
+  },
+  "riversideca:252734": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:252785": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:252803": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:253169": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:253989": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "Approve creation of Principal Plan Check Engineer classification",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "On November 10, 2026, Riverside City Council is acting on salary adjustments for senior plan check and building official classifications and creating a new Principal Plan Check Engineer classification, which points to an effort to strengthen building department capacity."
+  },
+  "riversideca:254005": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:254079": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:254108": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:254242": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:254312": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:254324": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:254474": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:254666": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "Software Subscription Services with Accela, Inc., San Ramon, for ten-year term paid annually",
+     "signal": "permit_system_contract"
+    }
+   ],
+   "why_now": "Riverside's Board of Public Utilities on 2026-11-30 is recommending that City Council approve a new ten-year Accela software subscription, with the utilities funding their share starting in FY 2026-27, so the city is committing to Accela as its long-term platform now."
+  },
+  "riversideca:254830": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:254866": {
+   "hits": [],
+   "why_now": ""
+  },
+  "riversideca:255026": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sacramento:121810": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sacramento:121917": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sacramento:122602": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sacramento:123894": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sacramento:127756": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sacramento:128498": {
+   "hits": [],
+   "why_now": ""
+  },
+  "salinas:50399": {
+   "hits": [],
+   "why_now": ""
+  },
+  "salinas:50614": {
+   "hits": [],
+   "why_now": ""
+  },
+  "salinas:50773": {
+   "hits": [],
+   "why_now": ""
+  },
+  "salinas:50781": {
+   "hits": [],
+   "why_now": ""
+  },
+  "salinas:51644": {
+   "hits": [],
+   "why_now": ""
+  },
+  "salinas:51723": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanbernardino:123080": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanbernardino:123137": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanbernardino:123142": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanbernardino:123180": {
+   "hits": [
+    {
+     "confidence": "low",
+     "quote": "Mutual Non-Disclosure Agreement with Bluebeam, Inc.",
+     "signal": "permit_system_contract"
+    }
+   ],
+   "why_now": "On 2026-06-23 the San Bernardino Board approved a mutual non-disclosure agreement with Bluebeam, Inc., which may come before a plan review software purchase, though the attachments suggest it is with the public health department and the item never mentions permits."
+  },
+  "sanbernardino:123869": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanbernardino:123880": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanbernardino:123887": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanbernardino:123915": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanbernardino:123917": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanbernardino:124072": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanbernardino:124093": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanbernardino:124142": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanbernardino:124230": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanbernardino:124236": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanbernardino:124246": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanbernardino:124249": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanbernardino:124262": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanbernardino:124489": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanbernardino:124571": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanbernardino:124681": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanbernardino:124950": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanbernardino:125027": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanbernardino:125035": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanbernardino:125170": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanbernardino:125193": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanjose:131566": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanjose:131676": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanjose:132225": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanjose:132358": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanjose:132368": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanjose:133754": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanjose:133899": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanjose:133908": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanmateocounty:91308": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanmateocounty:91588": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanmateocounty:91776": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanmateocounty:92358": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanmateocounty:92373": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanmateocounty:92409": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanmateocounty:92430": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanmateocounty:92465": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanmateocounty:93733": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanmateocounty:93750": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanmateocounty:93776": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanmateocounty:94694": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanmateocounty:95043": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanmateocounty:95651": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanmateocounty:95675": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanmateocounty:96371": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanmateocounty:96949": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanmateocounty:96950": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanmateocounty:96956": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanmateocounty:96963": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanmateocounty:96964": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanmateocounty:97028": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanmateocounty:97243": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanpablo:88795": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanpablo:88812": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanpablo:89012": {
+   "hits": [
+    {
+     "confidence": "high",
+     "quote": "ON-CALL INSPECTION, PLAN CHECK, PERMIT TECHNICIAN AND RELATED SERVICES",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "San Pablo's City Council on June 15, 2026 adopted a two-year, up to $384,500 agreement with 4LEAF, Inc. for on-call inspection, plan check and permit technician services covering FY2026-27 through FY2027-28, which shows the building function is relying on outside staff."
+  },
+  "sanpablo:89013": {
+   "hits": [
+    {
+     "confidence": "high",
+     "quote": "FOR ON-CALL PLAN CHECK, PLAT REVIEW, INSPECTION, PERMIT PROCESSING AND RELATED SERVICES",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "On June 15, 2026, San Pablo's City Council approved a two-year, up to $150,000 agreement with Bureau Veritas for on-call plan check, inspection and permit processing (FY2026-27 through 2027-28), which shows the building department is relying on outside help to handle permit workload."
+  },
+  "sanpablo:89166": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanpablo:89683": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanpablo:89866": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanpablo:90108": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanpablo:90112": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanpablo:90894": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sanpablo:91659": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santabarbara:118277": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santabarbara:118322": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santabarbara:118334": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santabarbara:118342": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santabarbara:118360": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santabarbara:118365": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santabarbara:118372": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santabarbara:118430": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santabarbara:118460": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santabarbara:118539": {
+   "hits": [
+    {
+     "confidence": "high",
+     "quote": "five-year Agreement with Accela, Inc. for the procurement of Accela licenses and services",
+     "signal": "permit_system_contract"
+    }
+   ],
+   "why_now": "On July 7, 2026 the Board of Supervisors approved a five-year, $5.7 million Accela licensing and services agreement running July 1, 2026 through June 30, 2031, confirming Accela as the permit platform to integrate with."
+  },
+  "santabarbara:118546": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "provide plan check and business inspection services in the amount of $38,140.00",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "On July 7, 2026 the Board of Supervisors approved a $38,140 contract with Wallace Group for outside plan check and inspection services through June 30, 2027, signaling the county is supplementing its in-house plan review capacity."
+  },
+  "santabarbara:118549": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santabarbara:118634": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santabarbara:118680": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "progress of the Accela platform implementation and planned future updates",
+     "signal": "permit_system_contract"
+    }
+   ],
+   "why_now": "On July 14, 2026 the Board of Supervisors received a progress report on its Accela implementation and directed staff to work on future priorities and improvements to the software, opening a window for Accela-integrated add-ons."
+  },
+  "santabarbara:118681": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santabarbara:118815": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santabarbara:118817": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santabarbara:118821": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santabarbara:118826": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santabarbara:118991": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santabarbara:119000": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santabarbara:119006": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santabarbara:119019": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santabarbara:119074": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santabarbara:119159": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santabarbara:119241": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santabarbara:119356": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santabarbara:119392": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santabarbara:119581": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santabarbara:119692": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santabarbara:119780": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santabarbara:119790": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santaclara:252643": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santaclara:252651": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santaclara:253504": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santaclara:254271": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santaclara:254325": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santaclara:255097": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santaclara:261801": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santaclara:263268": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santaclara:263270": {
+   "hits": [],
+   "why_now": ""
+  },
+  "santaclara:264769": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sonoma-county:83787": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sonoma-county:84373": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sonoma-county:85702": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sonoma-county:88387": {
+   "hits": [],
+   "why_now": ""
+  },
+  "stockton:84502": {
+   "hits": [],
+   "why_now": ""
+  },
+  "stockton:84803": {
+   "hits": [],
+   "why_now": ""
+  },
+  "stockton:85521": {
+   "hits": [],
+   "why_now": ""
+  },
+  "stockton:86438": {
+   "hits": [],
+   "why_now": ""
+  },
+  "stockton:86767": {
+   "hits": [],
+   "why_now": ""
+  },
+  "stockton:86779": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sunnyvaleca:181721": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sunnyvaleca:181770": {
+   "hits": [
+    {
+     "confidence": "high",
+     "quote": "Revise the Recently Adopted 2025 Triennial California Building Code Amendments with Clarifications Related to the Energy Code and Green Building Code",
+     "signal": "energy_permit_rule"
+    }
+   ],
+   "why_now": "On July 28, 2026, Sunnyvale City Council introduced an ordinance revising its local 2025 California Building Code amendments with clarifications to the Energy Code and Green Building Code, presented by Chief Building Officer Suzanne Park."
+  },
+  "sunnyvaleca:182165": {
+   "hits": [
+    {
+     "confidence": "high",
+     "quote": "Make Supplemental Findings for the Locally Adopted Energy Standards",
+     "signal": "energy_permit_rule"
+    },
+    {
+     "confidence": "medium",
+     "quote": "Remove Certain Local Amendments to the 2025 California Building Standards Code",
+     "signal": "energy_permit_rule"
+    }
+   ],
+   "why_now": "On August 11, 2026, Sunnyvale City Council is adopting Ordinance No. 3260-26 to add findings for its local energy standards (reach code) and amend its local amendments to the 2025 California Building Standards Code in Title 16."
+  },
+  "sunnyvaleca:182364": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sunnyvaleca:182763": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sunnyvaleca:182782": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sunnyvaleca:182983": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sunnyvaleca:183067": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sunnyvaleca:183182": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sunnyvaleca:183761": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sunnyvaleca:183767": {
+   "hits": [],
+   "why_now": ""
+  },
+  "sunnyvaleca:184739": {
+   "hits": [],
+   "why_now": ""
+  },
+  "tehamacounty:113042": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "Attachments: Tehama Full Renewal.pdf; AATF Open Gov",
+     "signal": "permit_system_contract"
+    }
+   ],
+   "why_now": "On 2026-08-04 the Tehama County Board of Supervisors approved a Building & Safety agreement renewal that appears to be for OpenGov, likely its permit software."
+  },
+  "tehamacounty:113051": {
+   "hits": [],
+   "why_now": ""
+  },
+  "tehamacounty:113789": {
+   "hits": [
+    {
+     "confidence": "low",
+     "quote": "Ground Mount Solar Resolution 2026.pdf",
+     "signal": "energy_permit_rule"
+    }
+   ],
+   "why_now": "On 2026-09-15 Tehama County's Board of Supervisors tabled a resolution on ground-mount solar brought jointly by the Planning Director, Building Official and Fire Marshal, so the county's solar permit rules are still open."
+  },
+  "tehamacounty:115188": {
+   "hits": [],
+   "why_now": ""
+  },
+  "temeculaca:44708": {
+   "hits": [],
+   "why_now": ""
+  },
+  "temeculaca:45183": {
+   "hits": [
+    {
+     "confidence": "low",
+     "quote": "Proactive Fire Design & Consulting, Inc. for Fire Department Plan Review Services",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "On August 11, 2026, Temecula's City Council is approving a fifth amendment to its outside fire plan review services contract with Proactive Fire Design & Consulting, which suggests ongoing reliance on contract plan review capacity."
+  },
+  "temeculaca:45184": {
+   "hits": [
+    {
+     "confidence": "medium",
+     "quote": "Fire Department Plan Review Services for Fiscal Year 2026-27",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "On August 11, 2026, Temecula's City Council is approving a new agreement for outside fire department plan review services for FY 2026-27, which suggests the city relies on contract help for plan check."
+  },
+  "visalia:102523": {
+   "hits": [],
+   "why_now": ""
+  },
+  "visalia:102531": {
+   "hits": [],
+   "why_now": ""
+  },
+  "visalia:105683": {
+   "hits": [],
+   "why_now": ""
+  },
+  "visalia:107147": {
+   "hits": [],
+   "why_now": ""
+  },
+  "visalia:107149": {
+   "hits": [],
+   "why_now": ""
+  },
+  "visalia:107472": {
+   "hits": [],
+   "why_now": ""
+  },
+  "visalia:107478": {
+   "hits": [],
+   "why_now": ""
+  },
+  "visalia:109288": {
+   "hits": [
+    {
+     "confidence": "high",
+     "quote": "extend the contract for building safety plan check, inspection and related services to Interwest Consulting Group Inc",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "On October 19, 2026, Visalia's City Council extended its outside building plan check and inspection contract with Interwest Consulting Group by six months (up to $300,000, through April 7, 2027), showing the building department still relies on outside staff for plan check and inspection."
+  },
+  "visalia:110081": {
+   "hits": [],
+   "why_now": ""
+  },
+  "visalia:110087": {
+   "hits": [],
+   "why_now": ""
+  },
+  "westminsterca:53530": {
+   "hits": [],
+   "why_now": ""
+  },
+  "westminsterca:53647": {
+   "hits": [],
+   "why_now": ""
+  },
+  "westminsterca:53650": {
+   "hits": [
+    {
+     "confidence": "low",
+     "quote": "Senior Code Enforcement Officer, and Permit Technician II",
+     "signal": "building_capacity"
+    }
+   ],
+   "why_now": "On June 24, 2026, Westminster City Council considers its FY 2026-27 budget, which includes approving a job description for a Permit Technician II position."
+  }
+ },
+ "usage": {
+  "cache_creation_input_tokens": 2176,
+  "cache_read_input_tokens": 1773440,
+  "input_tokens": 493568,
+  "output_tokens": 25330
+ }
+}

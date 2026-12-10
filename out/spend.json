@@ -1,0 +1,18 @@
+{
+ "api": "Message Batches (50% price), spec in a cached system prompt",
+ "batches": [
+  {
+   "cost_usd": 1.4232,
+   "items": 816,
+   "run": "all/run1.json",
+   "usage": {
+    "cache_creation_input_tokens": 2176,
+    "cache_read_input_tokens": 1773440,
+    "input_tokens": 493568,
+    "output_tokens": 25330
+   }
+  }
+ ],
+ "model": "claude-opus-5-5",
+ "total_usd": 1.4232
+}
