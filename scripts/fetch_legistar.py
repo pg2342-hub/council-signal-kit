@@ -25,7 +25,13 @@ from signalkit import legistar as L
 DATA = ROOT / "data"
 
 
+# Slugs that do not follow the name patterns, found on the jurisdiction's own site
+EXTRA = {"San Francisco": ["sfgov"]}
+
+
 def slug_variants(name, kind):
+    if kind == "city" and name in EXTRA:
+        return EXTRA[name]
     base = re.sub(r"[^a-z0-9]", "", name.lower().replace("county", ""))
     if kind == "city":
         return [base, f"cityof{base}", f"{base}ca", f"{base}city"]
@@ -107,7 +113,14 @@ def main():
 
     cpath = DATA / "clients.json"
     if a.clients:
-        clients = [c for c in json.loads(cpath.read_text()) if c["slug"] in a.clients.split(",")]
+        known = json.loads(cpath.read_text())
+        want = a.clients.split(",")
+        juris = {j["name"]: j for j in csv.DictReader((DATA / "ca_jurisdictions.csv").open()) if j["kind"] == "city"}
+        new = [n for n, slugs in EXTRA.items() if set(slugs) & set(want) and not any(c["slug"] in slugs for c in known)]
+        if new:
+            known += discover([juris[n] for n in new], a.date)
+            cpath.write_text(json.dumps(known, indent=1) + "\n")
+        clients = [c for c in known if c["slug"] in want]
     else:
         juris = list(csv.DictReader((DATA / "ca_jurisdictions.csv").open()))
         juris.sort(key=lambda j: -int(j["population"]))
