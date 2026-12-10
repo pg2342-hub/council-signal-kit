@@ -41,7 +41,7 @@ why_now:
     source: https://california.public.law/codes/ca_gov't_code_section_65913.3.5
     original: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=65913.3.5
     checked: 2026-12-10
-  - fact: "The CEC reports SolarAPP+, the vendor's product and custom in-house tools as the most common platforms in use."
+  - fact: "The CEC reports SolarAPP+, commercial permitting software and custom in-house tools as the most common platforms in use."
     source: https://www.energy.ca.gov/programs-and-topics/programs/residential-solar-permit-reporting-program-sb-379
     checked: 2026-12-10
 

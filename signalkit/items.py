@@ -3,6 +3,7 @@
 import gzip
 import json
 import re
+import statistics
 from pathlib import Path
 
 import yaml
@@ -33,8 +34,31 @@ def item_text(it):
     return "\n".join(p for p in parts if p)
 
 
-def build_items(raw_dir, clients):
-    """Rows sorted by id. Upcoming meetings are kept per client for the next-meeting date."""
+# A Legistar "meeting" far bigger than the client's usual one is an archive dump, not an agenda: Murrieta has two
+# removed City Council placeholders (1,000 and 707 items, mostly 2023-2024 matters) and Chino one parks commission
+# event with 251 items, 157 of them repeated titles. Their items carry the placeholder's date, so they would score
+# as recent. Rule: drop an event with at least ARCHIVE_MIN items and more than ARCHIVE_X times the client's median.
+ARCHIVE_MIN = 200
+ARCHIVE_X = 5
+
+
+def archive_events(events, fetched):
+    past = [len(e["items"]) for e in events if (e.get("EventDate") or "")[:10] <= fetched and e["items"]]
+    if not past:
+        return set()
+    med = statistics.median(past)
+    return {
+        e["EventId"]
+        for e in events
+        if (e.get("EventDate") or "")[:10] <= fetched
+        and len(e["items"]) >= ARCHIVE_MIN
+        and len(e["items"]) > ARCHIVE_X * med
+    }
+
+
+def build_items(raw_dir, clients, dropped=None):
+    """Rows sorted by id. Upcoming meetings are kept per client for the next-meeting date.
+    Archive-dump events are skipped and, if `dropped` is a list, recorded there."""
     meta = {c["slug"]: c for c in clients if c["status"] == "ok"}
     rows, upcoming = [], {}
     for path in sorted(Path(raw_dir).glob("*.json.gz")):
@@ -43,8 +67,21 @@ def build_items(raw_dir, clients):
         c = meta.get(slug)
         if not c:
             continue
+        skip = archive_events(raw["events"], fetched)
         for e in raw["events"]:
             day = (e.get("EventDate") or "")[:10]
+            if e.get("EventId") in skip:
+                if dropped is not None:
+                    dropped.append(
+                        {
+                            "slug": slug,
+                            "event_id": e.get("EventId"),
+                            "body": e.get("EventBodyName"),
+                            "date": day,
+                            "items": len(e["items"]),
+                        }
+                    )
+                continue
             if day > fetched:
                 upcoming.setdefault(slug, []).append({"date": day, "body": e.get("EventBodyName")})
                 continue
@@ -57,6 +94,7 @@ def build_items(raw_dir, clients):
                         "kind": c["kind"],
                         "county": c["county"],
                         "body": e.get("EventBodyName"),
+                        "event_id": e.get("EventId"),
                         "date": day,
                         "agenda_number": it.get("EventItemAgendaNumber"),
                         "matter_id": it.get("EventItemMatterId"),

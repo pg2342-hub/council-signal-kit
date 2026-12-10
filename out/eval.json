@@ -1,8 +1,8 @@
 {
  "agreement": {
-  "of": 121,
+  "of": 73,
   "runs": 3,
-  "same_on_all_runs": 121
+  "same_on_all_runs": 73
  },
  "cases": [
   {
@@ -31,7 +31,7 @@
     []
    ],
    "truth": [],
-   "url": "https://alameda.legistar.com/LegislationDetail.aspx?ID=16190&GUID=E09E6CC0-5CE3-4796-81C2-6C35F57EE59A"
+   "url": "https://alameda.legistar.com/gateway.aspx?M=L&ID=16190"
   },
   {
    "id": "burlingameca:128230",
@@ -43,7 +43,7 @@
     []
    ],
    "truth": [],
-   "url": "https://burlingameca.legistar.com/LegislationDetail.aspx?ID=11395&GUID=EA0DAE3C-29FF-4496-BF6F-5BB622AE6B0E"
+   "url": "https://burlingameca.legistar.com/gateway.aspx?M=L&ID=11395"
   },
   {
    "id": "chino:53474",
@@ -55,7 +55,7 @@
     []
    ],
    "truth": [],
-   "url": "https://chino.legistar.com/LegislationDetail.aspx?ID=3194&GUID=F8B706DC-64E1-43CC-B375-D407BD3F22E7"
+   "url": "https://chino.legistar.com/gateway.aspx?M=L&ID=3194"
   },
   {
    "id": "cityofcommerce:35522",
@@ -69,7 +69,7 @@
     []
    ],
    "truth": [],
-   "url": "https://cityofcommerce.legistar.com/LegislationDetail.aspx?ID=7326&GUID=465B90D2-31AC-49F7-B941-1E04AE5672BC"
+   "url": "https://cityofcommerce.legistar.com/gateway.aspx?M=L&ID=7326"
   },
   {
    "id": "cityofcommerce:35712",
@@ -83,7 +83,7 @@
     []
    ],
    "truth": [],
-   "url": "https://cityofcommerce.legistar.com/LegislationDetail.aspx?ID=7378&GUID=3283D6CA-5293-4228-A0E9-ECF9AAAB0C77"
+   "url": "https://cityofcommerce.legistar.com/gateway.aspx?M=L&ID=7378"
   },
   {
    "id": "cityofmerced:52268",
@@ -98,7 +98,7 @@
     []
    ],
    "truth": [],
-   "url": "https://cityofmerced.legistar.com/LegislationDetail.aspx?ID=12070&GUID=E9DE191E-4BC8-4B5C-A3FF-52062FDAC75F"
+   "url": "https://cityofmerced.legistar.com/gateway.aspx?M=L&ID=12070"
   },
   {
    "id": "cityofredbluff:17849",
@@ -124,7 +124,7 @@
     []
    ],
    "truth": [],
-   "url": "https://cityofredbluff.legistar.com/LegislationDetail.aspx?ID=1596&GUID=951AFFC7-34F2-4C1A-B53E-7B2F8B6D4674"
+   "url": "https://cityofredbluff.legistar.com/gateway.aspx?M=L&ID=1596"
   },
   {
    "id": "cityofredbluff:20148",
@@ -158,7 +158,7 @@
    "truth": [
     "energy_permit_rule"
    ],
-   "url": "https://cityofsignalhill.legistar.com/LegislationDetail.aspx?ID=4563&GUID=B517CC2F-8DEE-4A9D-ACDA-6B89D8EB8254"
+   "url": "https://cityofsignalhill.legistar.com/gateway.aspx?M=L&ID=4563"
   },
   {
    "id": "cityofsignalhill:77631",
@@ -185,7 +185,7 @@
     []
    ],
    "truth": [],
-   "url": "https://claremontca.legistar.com/LegislationDetail.aspx?ID=6199&GUID=5B3D21C5-5445-4E6E-B225-C2BDD527AD45"
+   "url": "https://claremontca.legistar.com/gateway.aspx?M=L&ID=6199"
   },
   {
    "id": "costamesa:32696",
@@ -229,7 +229,7 @@
     ]
    ],
    "truth": [],
-   "url": "https://countyoflake.legistar.com/LegislationDetail.aspx?ID=18376&GUID=6C4FE412-CEE4-4334-B2C6-3FE19EB5A59F"
+   "url": "https://countyoflake.legistar.com/gateway.aspx?M=L&ID=18376"
   },
   {
    "id": "countyoflake:47069",
@@ -243,7 +243,7 @@
     []
    ],
    "truth": [],
-   "url": "https://countyoflake.legistar.com/LegislationDetail.aspx?ID=18442&GUID=1FF42B27-5EF7-4271-8808-2F681EA82744"
+   "url": "https://countyoflake.legistar.com/gateway.aspx?M=L&ID=18442"
   },
   {
    "id": "countyoflake:47341",
@@ -257,7 +257,7 @@
     []
    ],
    "truth": [],
-   "url": "https://countyoflake.legistar.com/LegislationDetail.aspx?ID=18607&GUID=0296AF8F-E7FE-4BA6-8369-41A9A9158B92"
+   "url": "https://countyoflake.legistar.com/gateway.aspx?M=L&ID=18607"
   },
   {
    "id": "countyoflake:47491",
@@ -271,7 +271,7 @@
     []
    ],
    "truth": [],
-   "url": "https://countyoflake.legistar.com/LegislationDetail.aspx?ID=18675&GUID=B47A11CE-62DE-47FF-AFF3-13F9CAF86C15"
+   "url": "https://countyoflake.legistar.com/gateway.aspx?M=L&ID=18675"
   },
   {
    "id": "cupertino:100908",
@@ -310,7 +310,7 @@
    "truth": [
     "building_capacity"
    ],
-   "url": "https://cupertino.legistar.com/LegislationDetail.aspx?ID=16273&GUID=2AC2F90E-0BBD-4111-80E0-79215941C9F8"
+   "url": "https://cupertino.legistar.com/gateway.aspx?M=L&ID=16273"
   },
   {
    "id": "cupertino:102988",
@@ -322,7 +322,7 @@
     []
    ],
    "truth": [],
-   "url": "https://cupertino.legistar.com/LegislationDetail.aspx?ID=16525&GUID=71C73A56-A8DA-428E-B3B4-BCD031F6C019"
+   "url": "https://cupertino.legistar.com/gateway.aspx?M=L&ID=16525"
   },
   {
    "id": "cupertino:104138",
@@ -362,7 +362,7 @@
     []
    ],
    "truth": [],
-   "url": "https://fresno.legistar.com/LegislationDetail.aspx?ID=21601&GUID=E333C573-C32B-47E6-A1BF-54E3CCFD5C3D"
+   "url": "https://fresno.legistar.com/gateway.aspx?M=L&ID=21601"
   },
   {
    "id": "fresno:113069",
@@ -414,7 +414,7 @@
     []
    ],
    "truth": [],
-   "url": "https://fresnocounty.legistar.com/LegislationDetail.aspx?ID=77752&GUID=C3DE23F0-D112-4584-8D5E-CC94E8C55A03"
+   "url": "https://fresnocounty.legistar.com/gateway.aspx?M=L&ID=77752"
   },
   {
    "id": "fresnocounty:92447",
@@ -428,7 +428,7 @@
     []
    ],
    "truth": [],
-   "url": "https://fresnocounty.legistar.com/LegislationDetail.aspx?ID=77382&GUID=2138F0A9-01B3-423E-8502-E9D4A2845A36"
+   "url": "https://fresnocounty.legistar.com/gateway.aspx?M=L&ID=77382"
   },
   {
    "id": "fresnocounty:94011",
@@ -442,7 +442,7 @@
     []
    ],
    "truth": [],
-   "url": "https://fresnocounty.legistar.com/LegislationDetail.aspx?ID=77717&GUID=0D172AAC-7100-459C-887D-B9D059B7B24D"
+   "url": "https://fresnocounty.legistar.com/gateway.aspx?M=L&ID=77717"
   },
   {
    "id": "fresnocounty:94528",
@@ -456,7 +456,7 @@
     []
    ],
    "truth": [],
-   "url": "https://fresnocounty.legistar.com/LegislationDetail.aspx?ID=78493&GUID=2F63B207-D837-43CD-A09B-025E926033A5"
+   "url": "https://fresnocounty.legistar.com/gateway.aspx?M=L&ID=78493"
   },
   {
    "id": "fresnocounty:94722",
@@ -470,7 +470,7 @@
     []
    ],
    "truth": [],
-   "url": "https://fresnocounty.legistar.com/LegislationDetail.aspx?ID=78359&GUID=EAFAED9D-6086-4961-9741-6344F9E3A6CE"
+   "url": "https://fresnocounty.legistar.com/gateway.aspx?M=L&ID=78359"
   },
   {
    "id": "fresnocounty:94763",
@@ -484,7 +484,7 @@
     []
    ],
    "truth": [],
-   "url": "https://fresnocounty.legistar.com/LegislationDetail.aspx?ID=77966&GUID=C43528AB-009E-4CE7-8D7C-5CA86791D5D3"
+   "url": "https://fresnocounty.legistar.com/gateway.aspx?M=L&ID=77966"
   },
   {
    "id": "fullerton:61694",
@@ -510,7 +510,7 @@
     []
    ],
    "truth": [],
-   "url": "https://hayward.legistar.com/LegislationDetail.aspx?ID=10897&GUID=E76DC618-EA06-4BD9-B9A2-67EE4404F580"
+   "url": "https://hayward.legistar.com/gateway.aspx?M=L&ID=10897"
   },
   {
    "id": "hayward:112022",
@@ -536,7 +536,7 @@
     []
    ],
    "truth": [],
-   "url": "https://hayward.legistar.com/LegislationDetail.aspx?ID=11087&GUID=86E0B1B7-49A3-4397-AA42-81B6EDCF8AEC"
+   "url": "https://hayward.legistar.com/gateway.aspx?M=L&ID=11087"
   },
   {
    "id": "hesperia:51682",
@@ -550,7 +550,7 @@
     []
    ],
    "truth": [],
-   "url": "https://hesperia.legistar.com/LegislationDetail.aspx?ID=7023&GUID=A7D68404-BD53-40C0-A54A-AE1307A55416"
+   "url": "https://hesperia.legistar.com/gateway.aspx?M=L&ID=7023"
   },
   {
    "id": "hesperia:52066",
@@ -564,7 +564,7 @@
     []
    ],
    "truth": [],
-   "url": "https://hesperia.legistar.com/LegislationDetail.aspx?ID=7076&GUID=7F1C14B1-0137-4E41-BA3D-FC816885B01A"
+   "url": "https://hesperia.legistar.com/gateway.aspx?M=L&ID=7076"
   },
   {
    "id": "huntingtonbeach:175343",
@@ -576,7 +576,7 @@
     []
    ],
    "truth": [],
-   "url": "https://huntingtonbeach.legistar.com/LegislationDetail.aspx?ID=9653&GUID=441B169A-6617-4B30-9714-ABCB08987013"
+   "url": "https://huntingtonbeach.legistar.com/gateway.aspx?M=L&ID=9653"
   },
   {
    "id": "lodica:24195",
@@ -604,7 +604,7 @@
     []
    ],
    "truth": [],
-   "url": "https://manhattanbeach.legistar.com/LegislationDetail.aspx?ID=8419&GUID=B13C2593-AD94-442B-9672-2E2087288953"
+   "url": "https://manhattanbeach.legistar.com/gateway.aspx?M=L&ID=8419"
   },
   {
    "id": "manhattanbeach:66295",
@@ -618,7 +618,7 @@
     []
    ],
    "truth": [],
-   "url": "https://manhattanbeach.legistar.com/LegislationDetail.aspx?ID=8324&GUID=3D602B6D-B0CC-4221-B71A-05E34127341B"
+   "url": "https://manhattanbeach.legistar.com/gateway.aspx?M=L&ID=8324"
   },
   {
    "id": "manhattanbeach:66587",
@@ -632,7 +632,7 @@
     []
    ],
    "truth": [],
-   "url": "https://manhattanbeach.legistar.com/LegislationDetail.aspx?ID=8493&GUID=7013BCCB-CC1F-45C0-895E-3BF27C27E94D"
+   "url": "https://manhattanbeach.legistar.com/gateway.aspx?M=L&ID=8493"
   },
   {
    "id": "manhattanbeach:66757",
@@ -644,7 +644,7 @@
     []
    ],
    "truth": [],
-   "url": "https://manhattanbeach.legistar.com/LegislationDetail.aspx?ID=8494&GUID=B1699B8B-297E-407F-AEE3-117354F60980"
+   "url": "https://manhattanbeach.legistar.com/gateway.aspx?M=L&ID=8494"
   },
   {
    "id": "monterey:278203",
@@ -672,7 +672,7 @@
     []
    ],
    "truth": [],
-   "url": "https://monterey.legistar.com/LegislationDetail.aspx?ID=65476&GUID=E3FEBB31-6513-4B89-ACBF-E7EA4398E72B"
+   "url": "https://monterey.legistar.com/gateway.aspx?M=L&ID=65476"
   },
   {
    "id": "monterey:279258",
@@ -724,7 +724,7 @@
     []
    ],
    "truth": [],
-   "url": "https://monterey.legistar.com/LegislationDetail.aspx?ID=66275&GUID=F1258FC1-C904-4CF0-928F-6809A2AC7D19"
+   "url": "https://monterey.legistar.com/gateway.aspx?M=L&ID=66275"
   },
   {
    "id": "monterey:280496",
@@ -778,7 +778,7 @@
     []
    ],
    "truth": [],
-   "url": "https://monterey.legistar.com/LegislationDetail.aspx?ID=66960&GUID=FECD5147-A1FA-4D13-8238-A85B501291BD"
+   "url": "https://monterey.legistar.com/gateway.aspx?M=L&ID=66960"
   },
   {
    "id": "monterey:285049",
@@ -790,7 +790,7 @@
     []
    ],
    "truth": [],
-   "url": "https://monterey.legistar.com/LegislationDetail.aspx?ID=67291&GUID=30E73C13-FD62-40AB-82E5-673B89A1D10C"
+   "url": "https://monterey.legistar.com/gateway.aspx?M=L&ID=67291"
   },
   {
    "id": "monterey:285271",
@@ -802,7 +802,7 @@
     []
    ],
    "truth": [],
-   "url": "https://monterey.legistar.com/LegislationDetail.aspx?ID=67359&GUID=E8B3EFE6-BACF-4EF7-9D6A-334B12105110"
+   "url": "https://monterey.legistar.com/gateway.aspx?M=L&ID=67359"
   },
   {
    "id": "mountainview:100408",
@@ -824,7 +824,7 @@
    "truth": [
     "building_capacity"
    ],
-   "url": "https://mountainview.legistar.com/LegislationDetail.aspx?ID=10807&GUID=C4C047A0-0B4E-4E59-89AE-D6D5C341FA5C"
+   "url": "https://mountainview.legistar.com/gateway.aspx?M=L&ID=10807"
   },
   {
    "id": "mountainview:98763",
@@ -846,7 +846,7 @@
    "truth": [
     "building_capacity"
    ],
-   "url": "https://mountainview.legistar.com/LegislationDetail.aspx?ID=10611&GUID=D7F334D4-E759-49D6-BAA2-A66733CFF101"
+   "url": "https://mountainview.legistar.com/gateway.aspx?M=L&ID=10611"
   },
   {
    "id": "mountainview:99284",
@@ -860,133 +860,7 @@
     []
    ],
    "truth": [],
-   "url": "https://mountainview.legistar.com/LegislationDetail.aspx?ID=10556&GUID=5D5F7214-BEB7-4BD7-BB8F-A44372F162F7"
-  },
-  {
-   "id": "murrieta:88632",
-   "jurisdiction": "Murrieta",
-   "keyword": [
-    "online_permit_mandate",
-    "permit_system_contract"
-   ],
-   "runs": [
-    [
-     "online_permit_mandate"
-    ],
-    [
-     "online_permit_mandate"
-    ],
-    [
-     "online_permit_mandate"
-    ]
-   ],
-   "truth": [
-    "online_permit_mandate"
-   ],
-   "url": "https://murrieta.legistar.com/LegislationDetail.aspx?ID=1464&GUID=8A2477C9-F35E-4DB1-B902-CB7609411A1F"
-  },
-  {
-   "id": "murrieta:88789",
-   "jurisdiction": "Murrieta",
-   "keyword": [
-    "building_capacity"
-   ],
-   "runs": [
-    [
-     "building_capacity"
-    ],
-    [
-     "building_capacity"
-    ],
-    [
-     "building_capacity"
-    ]
-   ],
-   "truth": [
-    "building_capacity"
-   ],
-   "url": "https://murrieta.legistar.com/LegislationDetail.aspx?ID=1756&GUID=88442385-095D-43F6-A8F7-A44BFCB63660"
-  },
-  {
-   "id": "murrieta:89435",
-   "jurisdiction": "Murrieta",
-   "keyword": [
-    "energy_permit_rule"
-   ],
-   "runs": [
-    [
-     "energy_permit_rule"
-    ],
-    [
-     "energy_permit_rule"
-    ],
-    [
-     "energy_permit_rule"
-    ]
-   ],
-   "truth": [
-    "energy_permit_rule"
-   ],
-   "url": "https://murrieta.legistar.com/LegislationDetail.aspx?ID=1355&GUID=EE72A256-4504-4BB2-89D8-03CE3B091DD0"
-  },
-  {
-   "id": "murrieta:89679",
-   "jurisdiction": "Murrieta",
-   "keyword": [
-    "permit_system_contract"
-   ],
-   "runs": [
-    [],
-    [],
-    []
-   ],
-   "truth": [],
-   "url": "https://murrieta.legistar.com/LegislationDetail.aspx?ID=1773&GUID=C9E89517-C1A1-4F3E-AF40-5262917D6231"
-  },
-  {
-   "id": "murrieta:93168",
-   "jurisdiction": "Murrieta",
-   "keyword": [
-    "online_permit_mandate",
-    "permit_system_contract"
-   ],
-   "runs": [
-    [
-     "online_permit_mandate"
-    ],
-    [
-     "online_permit_mandate"
-    ],
-    [
-     "online_permit_mandate"
-    ]
-   ],
-   "truth": [
-    "online_permit_mandate"
-   ],
-   "url": "https://murrieta.legistar.com/LegislationDetail.aspx?ID=1464&GUID=8A2477C9-F35E-4DB1-B902-CB7609411A1F"
-  },
-  {
-   "id": "murrieta:93386",
-   "jurisdiction": "Murrieta",
-   "keyword": [
-    "building_capacity"
-   ],
-   "runs": [
-    [
-     "building_capacity"
-    ],
-    [
-     "building_capacity"
-    ],
-    [
-     "building_capacity"
-    ]
-   ],
-   "truth": [
-    "building_capacity"
-   ],
-   "url": "https://murrieta.legistar.com/LegislationDetail.aspx?ID=1964&GUID=F6DF2868-4FD2-4A30-8987-29514E8B3276"
+   "url": "https://mountainview.legistar.com/gateway.aspx?M=L&ID=10556"
   },
   {
    "id": "newportbeach:84692",
@@ -1022,7 +896,7 @@
     []
    ],
    "truth": [],
-   "url": "https://newportbeach.legistar.com/LegislationDetail.aspx?ID=21540&GUID=83F5AE2C-E687-4112-83D6-9D0CA16BDE7B"
+   "url": "https://newportbeach.legistar.com/gateway.aspx?M=L&ID=21540"
   },
   {
    "id": "newportbeach:87257",
@@ -1034,7 +908,7 @@
     []
    ],
    "truth": [],
-   "url": "https://newportbeach.legistar.com/LegislationDetail.aspx?ID=21916&GUID=2E2C7570-5A81-4AD8-B2F9-04E5D3996F71"
+   "url": "https://newportbeach.legistar.com/gateway.aspx?M=L&ID=21916"
   },
   {
    "id": "oakland:237660",
@@ -1048,7 +922,7 @@
     []
    ],
    "truth": [],
-   "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37280&GUID=84E9E161-4738-4A40-8A1C-C32FADFDA8B1"
+   "url": "https://oakland.legistar.com/gateway.aspx?M=L&ID=37280"
   },
   {
    "id": "oakland:237982",
@@ -1062,7 +936,7 @@
     []
    ],
    "truth": [],
-   "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37428&GUID=F478D92A-AD1B-487A-8C68-47ADDB555453"
+   "url": "https://oakland.legistar.com/gateway.aspx?M=L&ID=37428"
   },
   {
    "id": "oakland:238374",
@@ -1076,7 +950,7 @@
     []
    ],
    "truth": [],
-   "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37428&GUID=F478D92A-AD1B-487A-8C68-47ADDB555453"
+   "url": "https://oakland.legistar.com/gateway.aspx?M=L&ID=37428"
   },
   {
    "id": "oakland:238441",
@@ -1090,7 +964,7 @@
     []
    ],
    "truth": [],
-   "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37407&GUID=A3917321-538B-4651-AFDF-B477121767CC"
+   "url": "https://oakland.legistar.com/gateway.aspx?M=L&ID=37407"
   },
   {
    "id": "oakland:239247",
@@ -1116,7 +990,7 @@
     []
    ],
    "truth": [],
-   "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37680&GUID=CCD19D66-CD1C-458B-9DC1-B22A01C293D3"
+   "url": "https://oakland.legistar.com/gateway.aspx?M=L&ID=37680"
   },
   {
    "id": "oakland:240054",
@@ -1142,7 +1016,7 @@
     []
    ],
    "truth": [],
-   "url": "https://oakland.legistar.com/LegislationDetail.aspx?ID=37759&GUID=B670ED46-BDE5-48EB-8A1D-7D678CF33C44"
+   "url": "https://oakland.legistar.com/gateway.aspx?M=L&ID=37759"
   },
   {
    "id": "pomona:55024",
@@ -1156,7 +1030,7 @@
     []
    ],
    "truth": [],
-   "url": "https://pomona.legistar.com/LegislationDetail.aspx?ID=13228&GUID=792B33AE-44E9-4E23-9D3E-4DD99D2B8201"
+   "url": "https://pomona.legistar.com/gateway.aspx?M=L&ID=13228"
   },
   {
    "id": "rialto:77103",
@@ -1192,7 +1066,7 @@
     []
    ],
    "truth": [],
-   "url": "https://rialto.legistar.com/LegislationDetail.aspx?ID=16141&GUID=F065873A-2092-4255-948D-499150A138F2"
+   "url": "https://rialto.legistar.com/gateway.aspx?M=L&ID=16141"
   },
   {
    "id": "riversideca:246474",
@@ -1206,7 +1080,7 @@
     []
    ],
    "truth": [],
-   "url": "https://riversideca.legistar.com/LegislationDetail.aspx?ID=53434&GUID=D3CF07EE-A1E9-474D-9D55-E04DA3508EA4"
+   "url": "https://riversideca.legistar.com/gateway.aspx?M=L&ID=53434"
   },
   {
    "id": "riversideca:246923",
@@ -1218,7 +1092,7 @@
     []
    ],
    "truth": [],
-   "url": "https://riversideca.legistar.com/LegislationDetail.aspx?ID=53352&GUID=7526A419-7E4A-4026-8872-7754F8334D06"
+   "url": "https://riversideca.legistar.com/gateway.aspx?M=L&ID=53352"
   },
   {
    "id": "riversideca:250818",
@@ -1230,7 +1104,7 @@
     []
    ],
    "truth": [],
-   "url": "https://riversideca.legistar.com/LegislationDetail.aspx?ID=54374&GUID=371E91EC-54C6-491B-8145-A256784400B0"
+   "url": "https://riversideca.legistar.com/gateway.aspx?M=L&ID=54374"
   },
   {
    "id": "riversideca:251526",
@@ -1244,7 +1118,7 @@
     []
    ],
    "truth": [],
-   "url": "https://riversideca.legistar.com/LegislationDetail.aspx?ID=54541&GUID=4CA20EAC-A23D-43AF-AB0C-826F4C363C02"
+   "url": "https://riversideca.legistar.com/gateway.aspx?M=L&ID=54541"
   },
   {
    "id": "riversideca:253825",
@@ -1256,7 +1130,7 @@
     []
    ],
    "truth": [],
-   "url": "https://riversideca.legistar.com/LegislationDetail.aspx?ID=55070&GUID=B46C7567-5A06-4D0E-A0F5-AECD5B3DB083"
+   "url": "https://riversideca.legistar.com/gateway.aspx?M=L&ID=55070"
   },
   {
    "id": "riversideca:254242",
@@ -1270,7 +1144,7 @@
     []
    ],
    "truth": [],
-   "url": "https://riversideca.legistar.com/LegislationDetail.aspx?ID=55137&GUID=179BD6BD-16E0-4CBB-910A-E250037AEF13"
+   "url": "https://riversideca.legistar.com/gateway.aspx?M=L&ID=55137"
   },
   {
    "id": "riversideca:254324",
@@ -1284,7 +1158,7 @@
     []
    ],
    "truth": [],
-   "url": "https://riversideca.legistar.com/LegislationDetail.aspx?ID=54909&GUID=6995BDC6-EAC1-4611-8E1E-9BD949F4D3AC"
+   "url": "https://riversideca.legistar.com/gateway.aspx?M=L&ID=54909"
   },
   {
    "id": "sacramento:121917",
@@ -1298,7 +1172,7 @@
     []
    ],
    "truth": [],
-   "url": "https://sacramento.legistar.com/LegislationDetail.aspx?ID=21086&GUID=177E40BC-6D08-4B78-9C6A-13082B6E45A5"
+   "url": "https://sacramento.legistar.com/gateway.aspx?M=L&ID=21086"
   },
   {
    "id": "sacramento:123894",
@@ -1312,7 +1186,7 @@
     []
    ],
    "truth": [],
-   "url": "https://sacramento.legistar.com/LegislationDetail.aspx?ID=21443&GUID=B2A9A12C-E966-46AB-8E58-B04AB16290A1"
+   "url": "https://sacramento.legistar.com/gateway.aspx?M=L&ID=21443"
   },
   {
    "id": "sacramento:128498",
@@ -1326,7 +1200,7 @@
     []
    ],
    "truth": [],
-   "url": "https://sacramento.legistar.com/LegislationDetail.aspx?ID=21970&GUID=6E608017-0F3D-444B-A4AD-F41D03F364AA"
+   "url": "https://sacramento.legistar.com/gateway.aspx?M=L&ID=21970"
   },
   {
    "id": "sanbernardino:123080",
@@ -1340,7 +1214,7 @@
     []
    ],
    "truth": [],
-   "url": "https://sanbernardino.legistar.com/LegislationDetail.aspx?ID=80991&GUID=71150779-E950-467F-B93F-A64ED85843B0"
+   "url": "https://sanbernardino.legistar.com/gateway.aspx?M=L&ID=80991"
   },
   {
    "id": "sanbernardino:124262",
@@ -1354,7 +1228,7 @@
     []
    ],
    "truth": [],
-   "url": "https://sanbernardino.legistar.com/LegislationDetail.aspx?ID=81272&GUID=F49B30B8-7A38-437E-8C11-27498BECF0DC"
+   "url": "https://sanbernardino.legistar.com/gateway.aspx?M=L&ID=81272"
   },
   {
    "id": "sanbernardino:124420",
@@ -1366,7 +1240,7 @@
     []
    ],
    "truth": [],
-   "url": "https://sanbernardino.legistar.com/LegislationDetail.aspx?ID=81372&GUID=F7FC48A8-30CD-4FB0-8F3D-66D17A301467"
+   "url": "https://sanbernardino.legistar.com/gateway.aspx?M=L&ID=81372"
   },
   {
    "id": "sanbernardino:124571",
@@ -1380,7 +1254,7 @@
     []
    ],
    "truth": [],
-   "url": "https://sanbernardino.legistar.com/LegislationDetail.aspx?ID=81439&GUID=7E1A3B0C-055D-401A-96BC-42AB7F45AF9C"
+   "url": "https://sanbernardino.legistar.com/gateway.aspx?M=L&ID=81439"
   },
   {
    "id": "sanjose:132005",
@@ -1406,7 +1280,7 @@
     []
    ],
    "truth": [],
-   "url": "https://sanjose.legistar.com/LegislationDetail.aspx?ID=16465&GUID=91D43ED0-0634-4B49-A822-EF88878C95F1"
+   "url": "https://sanjose.legistar.com/gateway.aspx?M=L&ID=16465"
   },
   {
    "id": "sanmateocounty:92347",
@@ -1418,7 +1292,7 @@
     []
    ],
    "truth": [],
-   "url": "https://sanmateocounty.legistar.com/LegislationDetail.aspx?ID=94904&GUID=1C98D725-49E8-4C7E-A821-B3A2E4A26F0A"
+   "url": "https://sanmateocounty.legistar.com/gateway.aspx?M=L&ID=94904"
   },
   {
    "id": "sanpablo:89166",
@@ -1432,7 +1306,7 @@
     []
    ],
    "truth": [],
-   "url": "https://sanpablo.legistar.com/LegislationDetail.aspx?ID=7469&GUID=4057F7CE-D84C-4E2A-B853-309580761457"
+   "url": "https://sanpablo.legistar.com/gateway.aspx?M=L&ID=7469"
   },
   {
    "id": "sanpablo:90112",
@@ -1446,7 +1320,7 @@
     []
    ],
    "truth": [],
-   "url": "https://sanpablo.legistar.com/LegislationDetail.aspx?ID=7543&GUID=1DC51AC8-200A-4CD2-AAAF-598A81B32BFD"
+   "url": "https://sanpablo.legistar.com/gateway.aspx?M=L&ID=7543"
   },
   {
    "id": "santabarbara:118360",
@@ -1460,7 +1334,7 @@
     []
    ],
    "truth": [],
-   "url": "https://santabarbara.legistar.com/LegislationDetail.aspx?ID=29006&GUID=A540E261-8013-4574-B646-418DBAD94C92"
+   "url": "https://santabarbara.legistar.com/gateway.aspx?M=L&ID=29006"
   },
   {
    "id": "santabarbara:118411",
@@ -1472,7 +1346,7 @@
     []
    ],
    "truth": [],
-   "url": "https://santabarbara.legistar.com/LegislationDetail.aspx?ID=29062&GUID=AAA1D2F2-E789-460A-AA4D-D83331FE9CF0"
+   "url": "https://santabarbara.legistar.com/gateway.aspx?M=L&ID=29062"
   },
   {
    "id": "santabarbara:118681",
@@ -1486,7 +1360,7 @@
     []
    ],
    "truth": [],
-   "url": "https://santabarbara.legistar.com/LegislationDetail.aspx?ID=29123&GUID=2FD9B42F-BC09-4E67-B845-913C3984E31B"
+   "url": "https://santabarbara.legistar.com/gateway.aspx?M=L&ID=29123"
   },
   {
    "id": "santabarbara:118935",
@@ -1498,7 +1372,7 @@
     []
    ],
    "truth": [],
-   "url": "https://santabarbara.legistar.com/LegislationDetail.aspx?ID=29247&GUID=1BC21CBB-F286-474F-B14C-E960BED72019"
+   "url": "https://santabarbara.legistar.com/gateway.aspx?M=L&ID=29247"
   },
   {
    "id": "santabarbara:119356",
@@ -1512,7 +1386,7 @@
     []
    ],
    "truth": [],
-   "url": "https://santabarbara.legistar.com/LegislationDetail.aspx?ID=29368&GUID=176E836A-9E2B-466E-8642-966109F1ACFA"
+   "url": "https://santabarbara.legistar.com/gateway.aspx?M=L&ID=29368"
   },
   {
    "id": "santaclara:254271",
@@ -1526,7 +1400,7 @@
     []
    ],
    "truth": [],
-   "url": "https://santaclara.legistar.com/LegislationDetail.aspx?ID=26602&GUID=F5E5A330-CFA4-4118-8AC3-D082237C6A4C"
+   "url": "https://santaclara.legistar.com/gateway.aspx?M=L&ID=26602"
   },
   {
    "id": "santaclara:262270",
@@ -1552,7 +1426,7 @@
     []
    ],
    "truth": [],
-   "url": "https://santaclara.legistar.com/LegislationDetail.aspx?ID=26820&GUID=2B0378AE-9CA2-4812-B47E-404A5BC0BD50"
+   "url": "https://santaclara.legistar.com/gateway.aspx?M=L&ID=26820"
   },
   {
    "id": "sonoma-county:84373",
@@ -1566,7 +1440,7 @@
     []
    ],
    "truth": [],
-   "url": "https://sonoma-county.legistar.com/LegislationDetail.aspx?ID=15069&GUID=CD1ABC30-7517-4495-AFA1-57BA821E4499"
+   "url": "https://sonoma-county.legistar.com/gateway.aspx?M=L&ID=15069"
   },
   {
    "id": "sonoma-county:84920",
@@ -1578,7 +1452,7 @@
     []
    ],
    "truth": [],
-   "url": "https://sonoma-county.legistar.com/LegislationDetail.aspx?ID=15062&GUID=4FF57CC3-7048-483D-80F9-523CFFB8DC6F"
+   "url": "https://sonoma-county.legistar.com/gateway.aspx?M=L&ID=15062"
   },
   {
    "id": "sonoma-county:86606",
@@ -1604,7 +1478,7 @@
     []
    ],
    "truth": [],
-   "url": "https://stockton.legistar.com/LegislationDetail.aspx?ID=16505&GUID=27A64A47-A2FD-4F97-965E-5E5C7A119F3F"
+   "url": "https://stockton.legistar.com/gateway.aspx?M=L&ID=16505"
   },
   {
    "id": "stockton:84503",
@@ -1616,7 +1490,7 @@
     []
    ],
    "truth": [],
-   "url": "https://stockton.legistar.com/LegislationDetail.aspx?ID=16585&GUID=2AE4F8E2-598A-4476-B59A-2D1B8F42072F"
+   "url": "https://stockton.legistar.com/gateway.aspx?M=L&ID=16585"
   },
   {
    "id": "stockton:84803",
@@ -1630,7 +1504,7 @@
     []
    ],
    "truth": [],
-   "url": "https://stockton.legistar.com/LegislationDetail.aspx?ID=16614&GUID=B6C889BE-95AE-4963-8755-94424C3DC4B6"
+   "url": "https://stockton.legistar.com/gateway.aspx?M=L&ID=16614"
   },
   {
    "id": "stockton:85063",
@@ -1642,7 +1516,7 @@
     []
    ],
    "truth": [],
-   "url": "https://stockton.legistar.com/LegislationDetail.aspx?ID=16730&GUID=1D0C4EA5-CE32-45CF-8B64-0B623E5409BF"
+   "url": "https://stockton.legistar.com/gateway.aspx?M=L&ID=16730"
   },
   {
    "id": "sunnyvaleca:182165",
@@ -1664,7 +1538,7 @@
    "truth": [
     "energy_permit_rule"
    ],
-   "url": "https://sunnyvaleca.legistar.com/LegislationDetail.aspx?ID=17070&GUID=FEB8160F-5943-4E4E-98D3-B798B356241D"
+   "url": "https://sunnyvaleca.legistar.com/gateway.aspx?M=L&ID=17070"
   },
   {
    "id": "temeculaca:45144",
@@ -1688,7 +1562,7 @@
     []
    ],
    "truth": [],
-   "url": "https://visalia.legistar.com/LegislationDetail.aspx?ID=8710&GUID=45B6B67B-810B-4CD9-981A-A2894CC4B84A"
+   "url": "https://visalia.legistar.com/gateway.aspx?M=L&ID=8710"
   },
   {
    "id": "visalia:112408",
@@ -1700,7 +1574,7 @@
     []
    ],
    "truth": [],
-   "url": "https://visalia.legistar.com/LegislationDetail.aspx?ID=8798&GUID=D7CF7464-5652-4027-AB0F-6EA79CED12F8"
+   "url": "https://visalia.legistar.com/gateway.aspx?M=L&ID=8798"
   },
   {
    "id": "westminsterca:53650",
@@ -1722,16 +1596,16 @@
    "truth": [
     "building_capacity"
    ],
-   "url": "https://westminsterca.legistar.com/LegislationDetail.aspx?ID=5226&GUID=7D94AF96-7F9F-4B70-8D34-14E670CCF3EF"
+   "url": "https://westminsterca.legistar.com/gateway.aspx?M=L&ID=5226"
   }
  ],
  "keyword_claude_mean": {
   "item": {
-   "precision": 0.9231,
+   "precision": 0.875,
    "recall": 1.0
   },
   "pair": {
-   "precision": 0.8571,
+   "precision": 0.7778,
    "recall": 1.0
   }
  },
@@ -1740,17 +1614,17 @@
    "item": {
     "fn": 0,
     "fp": 1,
-    "precision": 0.9231,
+    "precision": 0.875,
     "recall": 1.0,
-    "tp": 12
+    "tp": 7
    },
-   "items": 121,
+   "items": 115,
    "pair": {
     "fn": 0,
     "fp": 2,
-    "precision": 0.8571,
+    "precision": 0.7778,
     "recall": 1.0,
-    "tp": 12
+    "tp": 7
    },
    "run": 1
   },
@@ -1758,17 +1632,17 @@
    "item": {
     "fn": 0,
     "fp": 1,
-    "precision": 0.9231,
+    "precision": 0.875,
     "recall": 1.0,
-    "tp": 12
+    "tp": 7
    },
-   "items": 121,
+   "items": 115,
    "pair": {
     "fn": 0,
     "fp": 2,
-    "precision": 0.8571,
+    "precision": 0.7778,
     "recall": 1.0,
-    "tp": 12
+    "tp": 7
    },
    "run": 2
   },
@@ -1776,17 +1650,17 @@
    "item": {
     "fn": 0,
     "fp": 1,
-    "precision": 0.9231,
+    "precision": 0.875,
     "recall": 1.0,
-    "tp": 12
+    "tp": 7
    },
-   "items": 121,
+   "items": 115,
    "pair": {
     "fn": 0,
     "fp": 2,
-    "precision": 0.8571,
+    "precision": 0.7778,
     "recall": 1.0,
-    "tp": 12
+    "tp": 7
    },
    "run": 3
   }
@@ -1794,28 +1668,36 @@
  "keyword_only": {
   "item": {
    "fn": 0,
-   "fp": 67,
-   "precision": 0.1519,
+   "fp": 66,
+   "precision": 0.0959,
    "recall": 1.0,
-   "tp": 12
+   "tp": 7
   },
-  "items": 121,
+  "items": 115,
   "pair": {
    "fn": 0,
-   "fp": 71,
-   "precision": 0.1446,
+   "fp": 68,
+   "precision": 0.0933,
    "recall": 1.0,
-   "tp": 12
+   "tp": 7
   }
  },
- "labeled": 121,
+ "labeled": 115,
+ "labeled_dropped_with_archive_events": [
+  "murrieta:88632",
+  "murrieta:88789",
+  "murrieta:89435",
+  "murrieta:89679",
+  "murrieta:93168",
+  "murrieta:93386"
+ ],
  "strata": {
   "near_miss": 30,
   "plain_miss": 12,
-  "prefilter:building_capacity": 19,
-  "prefilter:energy_permit_rule": 19,
-  "prefilter:online_permit_mandate": 3,
+  "prefilter:building_capacity": 17,
+  "prefilter:energy_permit_rule": 18,
+  "prefilter:online_permit_mandate": 1,
   "prefilter:permit_modernization_funding": 19,
-  "prefilter:permit_system_contract": 19
+  "prefilter:permit_system_contract": 18
  }
 }

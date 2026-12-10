@@ -4,7 +4,7 @@
 # prefilter pattern matches and no prefilter_exclude pattern does.
 #
 # To add a signal: copy a block, give it a new id, write the definition and rules, set a weight, add patterns, then
-# rerun `python scripts/run.py` (see README, "Runbook for the customer's admin").
+# rerun the steps in README, "Runbook for the customer's admin".
 
 recency_half_life_days: 90
 # Account score: per evidence item, weight x confidence multiplier x 0.5^(age / half life). Within one signal the

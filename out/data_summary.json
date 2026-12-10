@@ -1,8 +1,32 @@
 {
+ "archive_events_dropped": [
+  {
+   "body": "Community Services, Parks and Recreation Commission",
+   "date": "2026-09-14",
+   "event_id": 2027,
+   "items": 251,
+   "slug": "chino"
+  },
+  {
+   "body": "City Council",
+   "date": "2026-10-13",
+   "event_id": 1296,
+   "items": 1000,
+   "slug": "murrieta"
+  },
+  {
+   "body": "City Council",
+   "date": "2026-10-19",
+   "event_id": 1297,
+   "items": 707,
+   "slug": "murrieta"
+  }
+ ],
+ "archive_items_dropped": 1958,
  "as_of": "2026-12-10",
  "check_notes": {},
- "claude_hits": 95,
- "claude_read": 822,
+ "claude_hits": 55,
+ "claude_read": 741,
  "clients_fetched": 57,
  "clients_found": 57,
  "clients_no_meetings_in_window": [
@@ -10817,14 +10841,15 @@
  ],
  "clients_with_meetings": 51,
  "covered_clients": 52,
- "items": 75286,
- "meetings": 3719,
+ "items": 73328,
+ "meetings": 2966,
+ "meetings_upcoming": 135,
  "prefilter_by_signal": {
-  "building_capacity": 211,
-  "energy_permit_rule": 135,
-  "online_permit_mandate": 4,
+  "building_capacity": 179,
+  "energy_permit_rule": 129,
+  "online_permit_mandate": 1,
   "permit_modernization_funding": 77,
-  "permit_system_contract": 405
+  "permit_system_contract": 362
  },
- "prefilter_hits": 822
+ "prefilter_hits": 741
 }

@@ -31,8 +31,15 @@ _cache = {}
 
 def load_items(root=ROOT):
     if root not in _cache:
-        _cache[root] = I.build_items(root / "data" / "raw", load_clients(root))
+        dropped = []
+        rows, up = I.build_items(root / "data" / "raw", load_clients(root), dropped)
+        _cache[root] = (rows, up, dropped)
     return _cache[root][0]
+
+
+def load_dropped(root=ROOT):
+    load_items(root)
+    return _cache[root][2]
 
 
 def load_upcoming(root=ROOT):
@@ -78,6 +85,8 @@ def checked(run, rows, spec):
     mult = spec["confidence_multiplier"]
     out = {}
     for i, ans in run["results"].items():
+        if i not in rows:  # item no longer in the data (e.g. an archive-dump event dropped after the run)
+            continue
         hits, notes = R.check(ans, rows[i], spec, mult)
         out[i] = {"hits": hits, "notes": notes, "why_now": (ans or {}).get("why_now", "") if hits else ""}
     return out
@@ -91,8 +100,7 @@ def days_between(a, b):
 def next_meeting(upcoming, slug, body):
     ups = upcoming.get(slug, [])
     same = [u for u in ups if u["body"] == body]
-    pick = (same or ups or [None])[0]
-    return pick
+    return same[0] if same else None
 
 
 def accounts(checks, rows, spec, clients, upcoming, as_of):
@@ -100,16 +108,22 @@ def accounts(checks, rows, spec, clients, upcoming, as_of):
     half = spec["recency_half_life_days"]
     mult = spec["confidence_multiplier"]
     meta = {c["slug"]: c for c in clients if c["status"] == "ok"}
-    # one evidence row per (jurisdiction, matter or item, signal): a matter heard at two meetings counts once (latest)
-    best = {}
+    # one evidence row per (jurisdiction, matter or item): a matter heard at two meetings counts once (latest), and
+    # an item with two signals counts once, at its strongest signal (the others are kept as also_signals)
+    latest = {}
     for i, c in checks.items():
         r = rows[i]
-        for h in c["hits"]:
-            key = (r["slug"], r["matter_id"] or i, h["signal"])
-            if key not in best or r["date"] > rows[best[key][0]]["date"]:
-                best[key] = (i, h)
+        if not c["hits"]:
+            continue
+        key = (r["slug"], r["matter_id"] or i)
+        if key not in latest or r["date"] > rows[latest[key]]["date"]:
+            latest[key] = i
+    best = {}
+    for (slug, m), i in latest.items():
+        hs = sorted(checks[i]["hits"], key=lambda h: (-w[h["signal"]] * mult[h["confidence"]], h["signal"]))
+        best[(slug, m, hs[0]["signal"])] = (i, hs[0], [h["signal"] for h in hs[1:]])
     acc = defaultdict(list)
-    for (slug, _m, sig), (i, h) in best.items():
+    for (slug, _m, sig), (i, h, also) in best.items():
         r = rows[i]
         age = max(days_between(r["date"], as_of), 0)
         pts = w[sig] * mult[h["confidence"]] * 0.5 ** (age / half)
@@ -118,6 +132,7 @@ def accounts(checks, rows, spec, clients, upcoming, as_of):
             {
                 "id": i,
                 "signal": sig,
+                "also_signals": also,
                 "confidence": h["confidence"],
                 "quote": h["quote"],
                 "why_now": checks[i]["why_now"],
@@ -125,7 +140,7 @@ def accounts(checks, rows, spec, clients, upcoming, as_of):
                 "body": r["body"],
                 "url": r["url"],
                 "points": round(pts, 4),
-                "next_meeting": nm["date"] if nm and nm["body"] == r["body"] else "",
+                "next_meeting": nm["date"] if nm else "",
             }
         )
     out = []
@@ -134,9 +149,10 @@ def accounts(checks, rows, spec, clients, upcoming, as_of):
         by_sig = defaultdict(list)
         for e in ev:
             by_sig[e["signal"]].append(e["points"])
-        top = max(sorted(by_sig), key=lambda s: math.fsum(by_sig[s]))
         # more items on the same signal add less: the k-th strongest counts 0.5^k
-        score = math.fsum(p * 0.5**k for pts in by_sig.values() for k, p in enumerate(sorted(pts, reverse=True)))
+        dec = {s: math.fsum(p * 0.5**k for k, p in enumerate(sorted(pts, reverse=True))) for s, pts in by_sig.items()}
+        top = max(sorted(dec), key=lambda s: dec[s])
+        score = math.fsum(dec.values())
         c = meta[slug]
         nm = next_meeting(upcoming, slug, ev[0]["body"])
         out.append(

@@ -157,7 +157,8 @@ def test_prf_item_and_pair_levels():
 # ---------- legistar helpers ----------
 def test_item_url_prefers_legislation_page():
     it = {"EventItemMatterId": 5, "EventItemMatterGuid": "G"}
-    assert L.item_url("sanjose", it, {}) == "https://sanjose.legistar.com/LegislationDetail.aspx?ID=5&GUID=G"
+    # the API's MatterId is not the web page's ID; gateway.aspx maps it
+    assert L.item_url("sanjose", it, {}) == "https://sanjose.legistar.com/gateway.aspx?M=L&ID=5"
     assert L.item_url("sanjose", {}, {"EventInSiteURL": "m"}) == "m"
 
 
@@ -187,6 +188,40 @@ def test_build_items_splits_past_and_upcoming(tmp_path):
     rows, up = I.build_items(tmp_path, clients)
     assert len(rows) == 1 and "Attachments: Staff Report" in rows[0]["text"]
     assert up == {"t": [{"date": "2026-12-09", "body": "City Council"}]}
+
+
+def test_archive_dump_events_are_dropped():
+    def ev(i, n, day="2026-10-01"):
+        return {"EventId": i, "EventDate": day + "T00:00:00", "items": [{}] * n}
+
+    events = [ev(1, 20), ev(2, 25), ev(3, 30), ev(4, 1000), ev(5, 250, "2026-12-20")]
+    assert I.archive_events(events, "2026-12-01") == {4}  # future events are never dropped
+    assert I.archive_events([ev(1, 150), ev(2, 300)], "2026-12-01") == set()  # big but not 5x the median
+
+
+def test_item_with_two_signals_counts_once_at_its_strongest():
+    rows = {"a:1": row("t", "a:1", slug="a", matter_id=1, date="2026-11-01")}
+    hits = [
+        {"signal": "building_capacity", "quote": "q", "confidence": "high"},
+        {"signal": "permit_system_contract", "quote": "q", "confidence": "high"},
+    ]
+    checks = {"a:1": {"hits": hits, "notes": [], "why_now": ""}}
+    clients = [
+        {
+            "slug": "a",
+            "jurisdiction": "A",
+            "kind": "city",
+            "county": "C",
+            "population": 1,
+            "sb379_covered": True,
+            "status": "ok",
+        }
+    ]
+    up = {"a": [{"date": "2026-12-15", "body": "Arts Commission"}]}
+    acc = P.accounts(checks, rows, SPEC, clients, up, "2026-11-01")[0]
+    assert acc["score"] == 4.0 and acc["top_signal"] == "permit_system_contract"
+    assert acc["evidence"][0]["also_signals"] == ["building_capacity"]
+    assert acc["next_meeting"] == ""  # another body's meeting is not a next step
 
 
 # ---------- committed outputs ----------

@@ -107,7 +107,7 @@ def fetch_client(slug, date):
         ev["items"] = []
         if (e.get("EventDate") or "")[:10] <= date:
             try:
-                items = L.get(slug, f"events/{e['EventId']}/eventitems", {"AgendaNote": 1, "Attachments": 1})
+                items = L.get_all(slug, f"events/{e['EventId']}/eventitems", {"AgendaNote": 1, "Attachments": 1})
                 ev["items"] = [L.slim_item(i) for i in items if (i.get("EventItemTitle") or "").strip()]
             except L.Skip:
                 errors += 1

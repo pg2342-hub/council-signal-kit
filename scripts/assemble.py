@@ -49,8 +49,9 @@ def load_run(path):
 
 
 def approvals(accts, labels, root=ROOT):
-    """Approved accounts. Production: config/approvals.yml, written by the reviewer. This build: an account counts as
-    approved when one of its evidence items is a hand-labeled positive for the same signal (data/labels.jsonl)."""
+    """Approved accounts. Production: config/approvals.yml, written by a person reviewing the queue. This build has no
+    human review, so an account is marked label-confirmed when one of its evidence items is a positive for the same
+    signal in the labeled sample (data/labels.jsonl). That is a stand-in, not an approval."""
     p = root / "config" / "approvals.yml"
     manual = (yaml.safe_load(p.read_text()) or {}).get("approved", []) if p.exists() else []
     lab = {x["id"]: set(x["signals"]) for x in labels}
@@ -60,8 +61,8 @@ def approvals(accts, labels, root=ROOT):
             out[a["slug"]] = "approved (config/approvals.yml)"
             continue
         for e in a["evidence"]:
-            if e["signal"] in lab.get(e["id"], set()):
-                out[a["slug"]] = f"would approve: hand label confirms {e['id']}"
+            if ({e["signal"], *e.get("also_signals", [])}) & lab.get(e["id"], set()):
+                out[a["slug"]] = f"label-confirmed: sample label {e['id']}"
                 break
     return out
 
@@ -98,7 +99,10 @@ def main():
         "clients_no_meetings_in_window": sorted(
             s for s, v in log.items() if v.get("status") == "ok" and not v.get("meetings")
         ),
-        "meetings": sum(v.get("meetings", 0) for v in log.values()),
+        "meetings": len({(r["slug"], r["event_id"]) for r in rows.values()}),
+        "meetings_upcoming": sum(len(v) for v in upcoming.values()),
+        "archive_events_dropped": P.load_dropped(),
+        "archive_items_dropped": sum(d["items"] for d in P.load_dropped()),
         "items": len(rows),
         "prefilter_hits": len(pf),
         "prefilter_by_signal": dict(sorted(Counter(s for h in pf.values() for s in h).items())),
@@ -115,8 +119,15 @@ def main():
     data["check_notes"] = dict(sorted(notes.items()))
 
     # ---------- eval on the hand-labeled sample ----------
+    # labeled items that fell out of the data (archive-dump events) leave the eval; the labels file itself is unchanged
+    gone = sorted(x["id"] for x in labels if x["id"] not in rows)
+    labels = [x for x in labels if x["id"] in rows]
     truth = {x["id"]: set(x["signals"]) for x in labels}
-    ev = {"labeled": len(labels), "strata": dict(sorted(Counter(x["stratum"] for x in labels).items()))}
+    ev = {
+        "labeled": len(labels),
+        "labeled_dropped_with_archive_events": gone,
+        "strata": dict(sorted(Counter(x["stratum"] for x in labels).items())),
+    }
     if labels:
         ev["keyword_only"] = P.prf({i: set(pf.get(i, ())) for i in truth}, truth)
         runs = []
@@ -138,8 +149,9 @@ def main():
                 }
                 for lvl in ("item", "pair")
             }
-            same = [i for i in truth if all(r[i] == runs[0][i] for r in runs)]
-            ev["agreement"] = {"same_on_all_runs": len(same), "of": len(truth), "runs": len(runs)}
+            read = [i for i in truth if pf.get(i)]  # Claude only reads prefilter hits; the rest agree trivially
+            same = [i for i in read if all(r[i] == runs[0][i] for r in runs)]
+            ev["agreement"] = {"same_on_all_runs": len(same), "of": len(read), "runs": len(runs)}
             ev["cases"] = [
                 {
                     "id": i,

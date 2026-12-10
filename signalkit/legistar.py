@@ -108,10 +108,11 @@ def looks_californian(events):
 
 
 def item_url(client, item, event):
-    """Best public link for an agenda item: the legislation page if the item has a matter, else the meeting page."""
-    mid, guid = item.get("EventItemMatterId"), item.get("EventItemMatterGuid")
-    if mid and guid:
-        return f"https://{client}.legistar.com/LegislationDetail.aspx?ID={mid}&GUID={guid}"
+    """Best public link for an agenda item: the legislation page if the item has a matter, else the meeting page.
+    The API's MatterId is not the web page's ID, so LegislationDetail.aspx?ID=<MatterId> fails; gateway.aspx maps it."""
+    mid = item.get("EventItemMatterId")
+    if mid:
+        return f"https://{client}.legistar.com/gateway.aspx?M=L&ID={mid}"
     return event.get("EventInSiteURL") or f"https://{client}.legistar.com/Calendar.aspx"
 
 

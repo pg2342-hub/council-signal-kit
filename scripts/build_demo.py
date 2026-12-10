@@ -113,6 +113,8 @@ def main():
     agree = ev.get("agreement", {})
     r1 = runs[0]["item"] if runs else {}
     same_note = ", same on all 3 runs" if agree.get("same_on_all_runs") == agree.get("of") and len(runs) == 3 else ""
+    positives = sum(1 for c in ev.get("cases", []) if c["truth"])
+    dropped = data.get("archive_events_dropped", [])
 
     seg = (
         '<button type="button" role="radio" aria-checked="true" data-s="all">All&nbsp; <span>'
@@ -168,7 +170,7 @@ def main():
 
     page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Council signal kit</title>
-<meta name="description" content="Six months of California council and board agendas read for a permitting software vendor: {len(accts)} accounts with a buying signal, each with evidence links, {pct(kc.get("precision"))} precision on a hand-labeled sample.">
+<meta name="description" content="Six months of California council and board agendas read for a permitting software vendor: {len(accts)} accounts with a buying signal, each with evidence links, {r1.get("tp", 0)} of {r1.get("tp", 0) + r1.get("fp", 0)} flags right on a labeled sample.">
 <style>
 .head{{padding:8px 0 0}}
 .head h1{{margin:40px 0 14px}}
@@ -260,9 +262,9 @@ def main():
   <div class="chead"><h2 id="res-h">Accounts with a buying signal</h2><p>As of <b>{esc(data["as_of"])}</b>, {data["clients_with_meetings"]} California cities and counties on Legistar</p></div>
   <div class="sum">
     <div><b>{len(accts)}</b><span>accounts with at least one signal</span></div>
-    <div><b>{data.get("claude_hits", 0)}</b><span>agenda items with a signal, of {data["items"]:,} read</span></div>
-    <div><b>{pct(kc.get("precision"))}</b><span>precision on {ev.get("labeled", 0)} hand-labeled items: {r1.get("tp", 0)} of {r1.get("tp", 0) + r1.get("fp", 0)} flags right{same_note}</span></div>
-    <div><b>{approved}</b><span>approved into the CRM file; the rest wait for review</span></div>
+    <div><b>{data.get("claude_hits", 0)}</b><span>agenda items with a signal, of {data["items"]:,} scanned</span></div>
+    <div><b>{r1.get("tp", 0)} of {r1.get("tp", 0) + r1.get("fp", 0)}</b><span>flags right on {ev.get("labeled", 0)} labeled items{same_note}; only {positives} positives, so a small test</span></div>
+    <div><b>{approved}</b><span>label-confirmed; every account still waits for a person's review</span></div>
   </div>
   <div class="filt"><div class="seg" role="radiogroup" aria-label="Filter accounts by signal">{seg}</div></div>
   <div class="board" id="board" aria-label="Accounts, highest score first"></div>
@@ -272,31 +274,31 @@ def main():
 <div class="layout">
 <div class="content">
   <h2 id="how">How it works</h2>
-  <p class="point">Code reads every agenda item first and sends only the ones that match a signal's keywords to Claude. Claude reads each one against the signal spec and must quote the item to back every signal; code drops any quote that is not in the text. Accounts are scored by signal weight and how recent the meeting was, and nothing reaches the CRM file until a person approves it.</p>
+  <p class="point">Code reads every agenda item first and sends only the ones that match a signal's keywords to Claude. Claude reads each one against the signal spec and must quote the item to back every signal; code drops any quote that is not in the text. Claude here is claude-opus-5-5 at low effort through the Message Batches API. Accounts are scored by signal weight and how recent the meeting was; an item counts once, at its strongest signal. In use, nothing reaches the CRM file until a person approves it.</p>
   <div class="flow">
-    <div><b>{data["items"]:,}</b><span>agenda items in {data["meetings"]:,} meetings</span></div>
+    <div><b>{data["items"]:,}</b><span>agenda items in {data["meetings"]:,} meetings with posted items</span></div>
     <div><b>{data["prefilter_hits"]:,}</b><span>match a signal's keywords</span></div>
     <div><b>{data.get("claude_hits", 0):,}</b><span>Claude finds a signal, quote checked</span></div>
     <div><b>{len(accts)}</b><span>accounts scored</span></div>
-    <div><b>{approved}</b><span>approved for the CRM</span></div>
+    <div><b>{approved}</b><span>label-confirmed</span></div>
   </div>
   <div class="scroll"><table class="t"><thead><tr><th>Signal</th><th>Weight</th><th>What counts</th></tr></thead><tbody>{sig_rows}</tbody></table></div>
 
   <h2 id="eval">Is it right?</h2>
-  <p class="point">I labeled {ev.get("labeled", 0)} agenda items by hand from the raw text before any model output existed: keyword hits for every signal, near misses and plain misses, across cities. Keywords alone flag too much; Claude reading the item keeps the real ones.</p>
+  <p class="point">{ev.get("labeled", 0)} agenda items labeled from the raw text before any model output existed: keyword hits for every signal, near misses and plain misses, across cities. Claude, the build agent, wrote the labels; no person has reviewed them yet. Keywords alone flag too much; Claude reading the item keeps the real ones. With only {positives} positives, read the results as counts, not rates.</p>
   <div class="erow"><div><b>Keywords only</b></div><div class="strip" aria-label="Keywords only, one square per labeled item">{kstrip}</div><div class="big">{pct(ko.get("precision"))}<span>precision</span></div></div>
   <div class="erow"><div><b>Keywords + Claude</b></div><div class="strip" aria-label="Keywords plus Claude, run 1, one square per labeled item">{strip}</div><div class="big">{pct(kc.get("precision"))}<span>precision, mean</span></div></div>
-  <div class="legend"><span><i class="pass"></i>Agrees with my label</span><span><i class="fail"></i>Disagrees</span><span>One square per labeled item (run 1). Select one to open the agenda item.</span></div>
+  <div class="legend"><span><i class="pass"></i>Agrees with the label</span><span><i class="fail"></i>Disagrees</span><span>One square per labeled item (run 1). Select one to open the agenda item.</span></div>
   <div class="scroll"><table class="t"><thead><tr><th>Setup</th><th>Precision</th><th>Recall</th><th>Right / false hits / missed</th></tr></thead><tbody>
   <tr><td>Keywords only</td><td class=n>{pct(ko.get("precision"))}</td><td class=n>{pct(ko.get("recall"))}</td><td class=n>{ko.get("tp", 0)} / {ko.get("fp", 0)} / {ko.get("fn", 0)}</td></tr>{run_rows}
   </tbody></table></div>
-  <p class="note">Same answer on all {agree.get("runs", 0)} runs for {agree.get("same_on_all_runs", 0)} of {agree.get("of", 0)} items. Item level: an item counts as right when it has a signal and my label has one too.</p>
+  <p class="note">Same answer on all {agree.get("runs", 0)} runs for {agree.get("same_on_all_runs", 0)} of the {agree.get("of", 0)} items Claude read. Item level: an item counts as right when it has a signal and its label has one too. Recall is measured only on these {positives} positives, all of them keyword hits; what the keyword prefilter misses is not measured. {len(ev.get("labeled_dropped_with_archive_events", []))} labeled items left the test with the archive dumps described under Data.</p>
 
   <h2 id="health">Health page</h2>
   <p class="point">What the engagement owner watches each week: are signals still coming in, how many accounts they touch, whether the reader is still right, and what a run costs.</p>
   <div class="tiles">
     <div><b>{health["accounts_with_signal"]}</b><span>accounts with at least one signal</span></div>
-    <div><b>{pct(health["dated_next_step_share"])}</b><span>of signal items have a dated next step (that body meets again on Legistar)</span></div>
+    <div><b>{pct(health["dated_next_step_share"])}</b><span>of signal items have a dated next step (the same body meets again on Legistar)</span></div>
     <div><b>${spend["total_usd"]:.2f}</b><span>total Claude spend for this build</span></div>
   </div>
   {week_chart(health["signals_per_week"], [s["id"] for s in sigs])}
@@ -304,7 +306,7 @@ def main():
   <div class="scroll"><table class="t"><thead><tr><th>Run</th><th>Spend</th></tr></thead><tbody>{spend_rows}</tbody></table></div>
 
   <h2 id="handoff">Hand-off</h2>
-  <p class="point">Approved accounts go to <code>out/crm_import.csv</code> in HubSpot's company import format. For Salesforce, the same columns map to Account fields as below.</p>
+  <p class="point">Approved accounts go to <code>out/crm_import.csv</code> in HubSpot's company import format; in this build that means label-confirmed ones, since no person has reviewed yet. For Salesforce, the same columns map to Account fields as below.</p>
   <div class="scroll"><table class="t"><thead><tr><th>Account</th><th>County</th><th>Score</th><th>Top signal</th><th>Next meeting</th><th>Evidence</th></tr></thead><tbody>{crm_rows}</tbody></table></div>
   <div class="scroll"><table class="t"><thead><tr><th>HubSpot column</th><th>Salesforce field</th><th>Type</th></tr></thead><tbody>{sf_rows}</tbody></table></div>
 
@@ -314,7 +316,7 @@ def main():
 
 <aside class="side" aria-label="About this build">
   <nav aria-label="On this page"><a href="#res-h">Accounts</a><a href="#how">How it works</a><a href="#eval">Is it right?</a><a href="#health">Health page</a><a href="#handoff">Hand-off</a><a href="#whynow">Why now</a></nav>
-  <div><h3>Data</h3><p>Public meeting records from the Legistar Web API for every California city and county I could find on it ({data["clients_fetched"]}; {data["clients_with_meetings"]} had meetings in the window), meetings from the 6 months before {esc(data["as_of"])}; population from the Census Bureau's 2024 estimates; law facts from the California Energy Commission. The customer is described, not named. Labels are mine. Nothing is synthetic.</p></div>
+  <div><h3>Data</h3><p>Public meeting records from the Legistar Web API for every California city and county I could find on it ({data["clients_fetched"]}; {data["clients_with_meetings"]} had meetings in the window), meetings from the 6 months before {esc(data["as_of"])}; population from the Census Bureau's 2024 estimates; law facts from the California Energy Commission. Dropped: {len(dropped)} archive-dump "meetings" ({", ".join(sorted({d["slug"].title() for d in dropped}))}) holding {data.get("archive_items_dropped", 0):,} old items under a recent date. The customer is described, not named. Labels were written by Claude, the build agent. Nothing is synthetic.</p></div>
   <div><h3>Run it yourself</h3><p>Python 3.12. Rebuilds every number from the recorded runs, no API key needed.</p><pre>pip install -r requirements.txt
 python scripts/assemble.py
 python scripts/build_demo.py</pre></div>
@@ -334,12 +336,12 @@ function show(slug){{
  board.querySelectorAll('.tile').forEach(t=>t.setAttribute('aria-pressed',String(t.dataset.slug===slug)));
  if(!a){{detail.innerHTML='';return}}
  const ev=a.ev.filter(x=>filt==='all'||x.signal===filt);
- detail.innerHTML=`<h3>${{e(a.name)}}</h3><p class="meta">${{e(a.county)}}, population ${{a.pop.toLocaleString('en-US')}}${{a.covered?', covered by SB 379':''}} · score ${{a.score.toFixed(2)}} · ${{a.status==='pending review'?'pending review':'approved on a hand-labeled item'}}${{a.next?` · next ${{e(a.nextBody)}} meeting ${{e(a.next)}}`:''}}</p><ul class="evi">`+
- ev.map(x=>`<li><div class="top"><span class="tag">${{e(SIGS[x.signal])}}</span><span>${{e(x.date)}}, ${{e(x.body)}}</span><span>${{e(x.confidence)}} confidence</span><a href="${{e(x.url)}}" target="_blank" rel="noopener">Open on Legistar</a></div><q>${{e(x.quote)}}</q><p>${{e(x.why_now)}}</p></li>`).join('')+'</ul>';
+ detail.innerHTML=`<h3>${{e(a.name)}}</h3><p class="meta">${{e(a.county)}}, population ${{a.pop.toLocaleString('en-US')}}${{a.covered?', covered by SB 379':''}} · score ${{a.score.toFixed(2)}} · ${{a.status==='pending review'?'pending review':'label-confirmed: one item matches a sample label, no person has reviewed it'}}${{a.next?` · next ${{e(a.nextBody)}} meeting ${{e(a.next)}}`:''}}</p><ul class="evi">`+
+ ev.map(x=>`<li><div class="top"><span class="tag">${{e(SIGS[x.signal])}}</span><span>${{e(x.date)}}, ${{e(x.body)}}</span><span>${{e(x.confidence)}} confidence</span><a href="${{e(x.url)}}" target="_blank" rel="noopener">${{x.url.includes('MeetingDetail')?'Open meeting on Legistar':'Open item on Legistar'}}</a></div><q>${{e(x.quote)}}</q><p>${{e(x.why_now)}}</p></li>`).join('')+'</ul>';
 }}
 function draw(){{
  const list=A.filter(a=>filt==='all'||a.signals.includes(filt));
- board.innerHTML=list.map(a=>`<button type="button" class="tile" data-slug="${{a.slug}}" aria-pressed="false"><b>${{e(a.name)}}</b><span class="sc"><strong>${{a.score.toFixed(1)}}</strong>score · ${{a.ev.length}} item${{a.ev.length>1?'s':''}}</span><span class="meter"><i style="width:${{Math.max(3,100*a.score/TOP).toFixed(1)}}%"></i></span><span class="st${{a.status==='pending review'?'':' ok'}}">${{a.status==='pending review'?'Pending review':'Approved'}}</span></button>`).join('');
+ board.innerHTML=list.map(a=>`<button type="button" class="tile" data-slug="${{a.slug}}" aria-pressed="false"><b>${{e(a.name)}}</b><span class="sc"><strong>${{a.score.toFixed(1)}}</strong>score · ${{a.ev.length}} item${{a.ev.length>1?'s':''}}</span><span class="meter"><i style="width:${{Math.max(3,100*a.score/TOP).toFixed(1)}}%"></i></span><span class="st${{a.status==='pending review'?'':' ok'}}">${{a.status==='pending review'?'Pending review':'Label-confirmed'}}</span></button>`).join('');
  board.querySelectorAll('.tile').forEach(t=>t.addEventListener('click',()=>show(t.dataset.slug)));
  show(list.some(a=>a.slug===sel)?sel:(list[0]||{{}}).slug);
 }}
