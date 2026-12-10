@@ -33,8 +33,11 @@ def slug_variants(name, kind):
 
 
 def discover(juris, date):
+    """Try each slug variant. Accept, in order: a slug whose meeting locations name California; else one whose
+    locations name no state, when the slug ends in "ca" or no other US state has a city of that name."""
     seen, clients = set(), []
     for j in juris:
+        found = []
         for slug in slug_variants(j["name"], j["kind"]):
             if slug in seen:
                 continue
@@ -47,17 +50,26 @@ def discover(juris, date):
             try:
                 ev = L.get(slug, "events", {"$top": 40, "$orderby": "EventDate desc"})
             except L.Skip as e:
-                if str(e) not in ("HTTP 400", "HTTP 404", "HTTP 500"):
+                if not str(e).startswith(("HTTP 400", "HTTP 404", "HTTP 500")):
                     clients.append(dict(rec, status=f"skipped: {e}"))
                 continue
-            if not ev:
+            st = L.state_check(ev) if ev else "empty"
+            sure = slug.endswith("ca") or j.get("name_only_in_ca") == "True"
+            if st == "ca":
+                found.insert(0, dict(rec, status="ok", match="meeting location names California"))
+            elif st == "none" and sure:
+                why = "slug ends in ca" if slug.endswith("ca") else "no other US state has a city of this name"
+                found.append(dict(rec, status="ok", match=f"no state in meeting locations; {why}"))
+            elif st == "empty":
                 clients.append(dict(rec, status="skipped: no meetings"))
-            elif not L.looks_californian(ev):
-                clients.append(dict(rec, status="skipped: meeting locations do not name California"))
+            elif st == "other":
+                clients.append(dict(rec, status="skipped: meeting locations name another state"))
             else:
-                clients.append(dict(rec, status="ok"))
-                print(f"found {slug} -> {j['name']} ({j['kind']})", flush=True)
-                break
+                clients.append(dict(rec, status="skipped: no state in meeting locations and the name is not unique"))
+        if found:
+            clients.append(found[0])
+            clients += [dict(f, status="skipped: duplicate slug for a jurisdiction already found") for f in found[1:]]
+            print(f"found {found[0]['slug']} -> {j['name']} ({j['kind']}, {found[0]['match']})", flush=True)
     return clients
 
 
@@ -84,6 +96,7 @@ def main():
     ap.add_argument("--discover-only", action="store_true")
     ap.add_argument("--clients", default="")
     ap.add_argument("--date", default=dt.date.today().isoformat())
+    ap.add_argument("--top", type=int, default=0, help="discover only the N largest jurisdictions (diagnostics)")
     a = ap.parse_args()
 
     cpath = DATA / "clients.json"
@@ -92,6 +105,8 @@ def main():
     else:
         juris = list(csv.DictReader((DATA / "ca_jurisdictions.csv").open()))
         juris.sort(key=lambda j: -int(j["population"]))
+        if a.top:
+            juris = juris[: a.top]
         clients = discover(juris, a.date)
         cpath.write_text(json.dumps(clients, indent=1) + "\n")
         print(f"{sum(c['status'] == 'ok' for c in clients)} California clients found", flush=True)

@@ -16,6 +16,10 @@ UA = "council-signal-kit (public research build)"
 PAGE = 1000
 
 
+def norm_body(b):
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", b)).strip()[:120]
+
+
 class Skip(Exception):
     """A client that cannot be read (error, token required, not California)."""
 
@@ -32,7 +36,16 @@ def get(client, path, params=None, tries=3, pause=0.25):
             time.sleep(pause)
             return json.loads(body)
         except urllib.error.HTTPError as e:
-            last = f"HTTP {e.code}"
+            try:
+                body = e.read(400).decode("utf-8", "replace")
+            except OSError:
+                body = ""
+            kind = "akamai" if "Access Denied" in body else ("token" if "token" in body.lower() else "")
+            last = (
+                f"HTTP {e.code}"
+                + (f" ({kind})" if kind else "")
+                + (f": {norm_body(body)}" if body and not kind else "")
+            )
             if e.code in (400, 401, 403, 404, 500):
                 break
         except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as e:
@@ -59,11 +72,27 @@ def window_filter(start, end):
 
 
 CA_HINT = re.compile(r"\b(CA|Calif\.?|California)\b[ ,]*9[0-6]\d{3}|\bCalifornia\b|,\s*CA\b")
+STATES = (
+    "AL AK AZ AR CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA "
+    "RI SC SD TN TX UT VT VA WA WV WI WY DC"
+)
+OTHER_STATE = re.compile(
+    r",\s*(" + "|".join(STATES.split()) + r")\b\.?\s*\d{5}|,\s*(" + "|".join(STATES.split()) + r")\s*$"
+)
+
+
+def state_check(events):
+    """'ca' if a meeting location names California, 'other' if one names another state, else 'none'."""
+    locs = [e.get("EventLocation") or "" for e in events]
+    if any(CA_HINT.search(x) for x in locs):
+        return "ca"
+    if any(OTHER_STATE.search(x.strip()) for x in locs):
+        return "other"
+    return "none"
 
 
 def looks_californian(events):
-    """True if any meeting location names California or a CA ZIP code."""
-    return any(CA_HINT.search(e.get("EventLocation") or "") for e in events)
+    return state_check(events) == "ca"
 
 
 def item_url(client, item, event):

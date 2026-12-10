@@ -5,6 +5,9 @@ on:
       date:
         description: "Fetch date YYYY-MM-DD (blank = today, UTC)"
         default: ""
+      top:
+        description: "Discover only the N largest jurisdictions, no fetch (diagnostics; 0 = all)"
+        default: "0"
       clients:
         description: "Comma-separated slugs to refetch (blank = discover and fetch all)"
         default: ""
@@ -24,6 +27,7 @@ jobs:
           args=""
           [ -n "${{ inputs.date }}" ] && args="$args --date ${{ inputs.date }}"
           [ -n "${{ inputs.clients }}" ] && args="$args --clients ${{ inputs.clients }}"
+          [ "${{ inputs.top }}" != "0" ] && args="$args --top ${{ inputs.top }} --discover-only"
           python scripts/fetch_legistar.py $args
       - name: commit
         if: always()
