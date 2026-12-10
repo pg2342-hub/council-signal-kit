@@ -27,6 +27,7 @@ DATA = ROOT / "data"
 
 # Slugs that do not follow the name patterns, found on the jurisdiction's own site
 EXTRA = {"San Francisco": ["sfgov"]}
+EXTRA_SLUGS = {s for v in EXTRA.values() for s in v}
 
 
 def slug_variants(name, kind):
@@ -58,7 +59,7 @@ def discover(juris, date):
                 ev = L.get(slug, "events", {"$top": 40, "$orderby": "EventDate desc"})
             except L.Skip as e:
                 # Legistar answers an unknown client with an "Access Denied" 403; log every other error
-                if str(e) != "HTTP 403 (akamai)" or slug in sum(EXTRA.values(), []):
+                if str(e) != "HTTP 403 (akamai)" or slug in EXTRA_SLUGS:
                     clients.append(dict(rec, status=f"skipped: {e}"))
                 continue
             st = L.state_check(ev) if ev else "empty"
