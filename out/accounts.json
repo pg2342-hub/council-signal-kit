@@ -100,6 +100,18 @@
    },
    {
     "body": "City Council",
+    "confidence": "low",
+    "date": "2026-10-19",
+    "id": "murrieta:93331",
+    "next_meeting": "2026-12-25",
+    "points": 0.804,
+    "quote": "Third Amendment to an Agreement with Tyler Technologies, Inc.",
+    "signal": "permit_system_contract",
+    "url": "https://murrieta.legistar.com/LegislationDetail.aspx?ID=1834&GUID=CF5015AC-3481-4DEE-B052-A1879B38713A",
+    "why_now": "On October 19, 2026, Murrieta City Council is considering a third amendment to its Tyler Technologies agreement with a budget amendment; the title does not say which Tyler product is covered, so confirm whether it is the city's permit system."
+   },
+   {
+    "body": "City Council",
     "confidence": "medium",
     "date": "2026-10-19",
     "id": "murrieta:93386",
@@ -112,15 +124,51 @@
    },
    {
     "body": "City Council",
-    "confidence": "medium",
-    "date": "2026-10-13",
-    "id": "murrieta:88810",
+    "confidence": "low",
+    "date": "2026-10-19",
+    "id": "murrieta:93290",
     "next_meeting": "2026-12-25",
-    "points": 0.7677,
-    "quote": "Approval of Purchase Order for On-Call Plan Check",
+    "points": 0.402,
+    "quote": "Landscape Plan Check and Inspection Services",
+    "signal": "building_capacity",
+    "url": "https://murrieta.legistar.com/LegislationDetail.aspx?ID=1756&GUID=88442385-095D-43F6-A8F7-A44BFCB63660",
+    "why_now": "On 2026-10-19 Murrieta's City Council is approving three-year outside plan check and inspection agreements (up to $100,000 per year), which suggests it relies on contractors for plan review capacity, though these contracts cover landscape plans only."
+   },
+   {
+    "body": "City Council",
+    "confidence": "low",
+    "date": "2026-10-19",
+    "id": "murrieta:93306",
+    "next_meeting": "2026-12-25",
+    "points": 0.402,
+    "quote": "On-Call Plan Check, National Pollutant Discharge Eliminations System and Land Development Review Engineering Services",
     "signal": "building_capacity",
     "url": "https://murrieta.legistar.com/LegislationDetail.aspx?ID=1785&GUID=B72B7441-366A-4961-BF6A-F4F3CC2AA807",
-    "why_now": "On October 13, 2026, Murrieta City Council is approving a purchase order with Michael Baker International for on-call plan check and land development review services, which suggests the city is leaning on outside help for plan review."
+    "why_now": "On October 19, 2026, Murrieta's City Council is approving a purchase order with Michael Baker International for on-call plan check and land development review services. That suggests the city is supplementing in-house review capacity, though the plan check may be engineering-focused rather than building."
+   },
+   {
+    "body": "City Council",
+    "confidence": "low",
+    "date": "2026-10-19",
+    "id": "murrieta:93398",
+    "next_meeting": "2026-12-25",
+    "points": 0.402,
+    "quote": "On-Call Engineering Plan Check Services",
+    "signal": "building_capacity",
+    "url": "https://murrieta.legistar.com/LegislationDetail.aspx?ID=1981&GUID=60690E32-36A6-497A-9632-7088478CAEDC",
+    "why_now": "Murrieta City Council is approving an on-call plan check agreement with Michael Baker International on its October 19, 2026 consent calendar, which may point to outside help with plan review."
+   },
+   {
+    "body": "City Council",
+    "confidence": "low",
+    "date": "2026-10-19",
+    "id": "murrieta:93471",
+    "next_meeting": "2026-12-25",
+    "points": 0.402,
+    "quote": "On-Call Engineering Plan Check Services",
+    "signal": "building_capacity",
+    "url": "https://murrieta.legistar.com/LegislationDetail.aspx?ID=2141&GUID=350553A0-9BA7-4FAA-ADD1-F2DA5F0B6B8B",
+    "why_now": "On October 19, 2026, Murrieta City Council considers purchase orders for on-call engineering plan check services with four outside firms, which suggests it relies on outside plan review capacity."
    }
   ],
   "jurisdiction": "Murrieta",
@@ -130,7 +178,7 @@
   "next_meeting_body": "City Council",
   "population": 112539,
   "sb379_covered": true,
-  "score": 15.11,
+  "score": 16.75,
   "signals": [
    "building_capacity",
    "energy_permit_rule",
@@ -739,6 +787,30 @@
     "signal": "building_capacity",
     "url": "https://rialto.legistar.com/MeetingDetail.aspx?LEGID=3365&GID=219&G=2EB674DC-8DEB-46F4-B912-FF4DE16B0204",
     "why_now": "During Rialto's June 23, 2026 budget discussion, the City Manager said contracted plan check and inspection services are not performing at the level of full-time staff, and the Mayor backed hiring permanent employees."
+   },
+   {
+    "body": "City Council",
+    "confidence": "low",
+    "date": "2026-07-28",
+    "id": "rialto:77168",
+    "next_meeting": "2026-12-22",
+    "points": 0.2121,
+    "quote": "On-Call Fire Plan Check, Fire Inspection and Additional Fire Support Services",
+    "signal": "building_capacity",
+    "url": "https://rialto.legistar.com/LegislationDetail.aspx?ID=15912&GUID=D8D21DCA-DAFB-46ED-8A05-70552E084AA2",
+    "why_now": "On July 28, 2026, Rialto's City Council is set to approve on-call contracts with four consultants for fire plan check and fire inspection, a sign the city is outsourcing part of its plan review workload."
+   },
+   {
+    "body": "Economic Development Committee",
+    "confidence": "low",
+    "date": "2026-06-25",
+    "id": "rialto:77069",
+    "next_meeting": "",
+    "points": 0.1645,
+    "quote": "Building & Safety Plan Review Status Report",
+    "signal": "building_capacity",
+    "url": "https://rialto.legistar.com/LegislationDetail.aspx?ID=15890&GUID=0B7E451C-BE67-40E3-BBC0-AF0ADACDF68E",
+    "why_now": "Rialto's Economic Development Committee reviewed a Building & Safety plan review status report on June 25, 2026, which may show plan check workload or processing times."
    }
   ],
   "jurisdiction": "Rialto",
@@ -748,13 +820,57 @@
   "next_meeting_body": "City Council",
   "population": 104918,
   "sb379_covered": true,
-  "score": 1.4,
+  "score": 1.78,
   "signals": [
    "building_capacity"
   ],
   "slug": "rialto",
   "status": "would approve: hand label confirms rialto:77103",
   "top_signal": "building_capacity"
+ },
+ {
+  "county": "Tehama County",
+  "evidence": [
+   {
+    "body": "Board of Supervisors",
+    "confidence": "medium",
+    "date": "2026-08-04",
+    "id": "tehamacounty:113042",
+    "next_meeting": "2026-12-15",
+    "points": 0.8955,
+    "quote": "Attachments: Tehama Full Renewal.pdf; AATF Open Gov",
+    "signal": "permit_system_contract",
+    "url": "https://tehamacounty.legistar.com/LegislationDetail.aspx?ID=31227&GUID=7F3D548C-C9CC-460A-BF4E-7586E0AD241E",
+    "why_now": "On 2026-08-04 the Tehama County Board of Supervisors approved a Building & Safety agreement renewal that appears to be for OpenGov, likely its permit software."
+   },
+   {
+    "body": "Board of Supervisors",
+    "confidence": "low",
+    "date": "2026-09-15",
+    "id": "tehamacounty:113789",
+    "next_meeting": "2026-12-15",
+    "points": 0.4641,
+    "quote": "Ground Mount Solar Resolution 2026.pdf",
+    "signal": "energy_permit_rule",
+    "url": "https://tehamacounty.legistar.com/LegislationDetail.aspx?ID=31439&GUID=93EA452F-275E-47D2-8206-F25334D62BBF",
+    "why_now": "On 2026-09-15 Tehama County's Board of Supervisors tabled a resolution on ground-mount solar brought jointly by the Planning Director, Building Official and Fire Marshal, so the county's solar permit rules are still open."
+   }
+  ],
+  "jurisdiction": "Tehama County",
+  "kind": "county",
+  "name": "Tehama County",
+  "next_meeting": "2026-12-15",
+  "next_meeting_body": "Board of Supervisors",
+  "population": 64451,
+  "sb379_covered": false,
+  "score": 1.36,
+  "signals": [
+   "energy_permit_rule",
+   "permit_system_contract"
+  ],
+  "slug": "tehamacounty",
+  "status": "pending review",
+  "top_signal": "permit_system_contract"
  },
  {
   "county": "Tulare County",
@@ -893,35 +1009,60 @@
   "top_signal": "building_capacity"
  },
  {
-  "county": "Tehama County",
+  "county": "Santa Clara County",
   "evidence": [
    {
-    "body": "Board of Supervisors",
+    "body": "Planning Commission",
     "confidence": "medium",
-    "date": "2026-08-04",
-    "id": "tehamacounty:113042",
-    "next_meeting": "2026-12-15",
-    "points": 0.8955,
-    "quote": "Attachments: Tehama Full Renewal.pdf; AATF Open Gov",
-    "signal": "permit_system_contract",
-    "url": "https://tehamacounty.legistar.com/LegislationDetail.aspx?ID=31227&GUID=7F3D548C-C9CC-460A-BF4E-7586E0AD241E",
-    "why_now": "On 2026-08-04 the Tehama County Board of Supervisors approved a Building & Safety agreement renewal that appears to be for OpenGov, likely its permit software."
+    "date": "2026-07-14",
+    "id": "cupertino:100924",
+    "next_meeting": "",
+    "points": 0.3809,
+    "quote": "Study session on Permit Streamlining and Simplification for Small Home Upgrades",
+    "signal": "building_capacity",
+    "url": "https://cupertino.legistar.com/LegislationDetail.aspx?ID=16273&GUID=2AC2F90E-0BBD-4111-80E0-79215941C9F8",
+    "why_now": "Cupertino's Planning Commission is holding a study session on July 14, 2026 on streamlining and simplifying permits for small home upgrades, including findings from a local permitting outreach survey, so priorities and next steps are being set now."
+   },
+   {
+    "body": "Planning Commission",
+    "confidence": "low",
+    "date": "2026-07-14",
+    "id": "cupertino:100924",
+    "next_meeting": "",
+    "points": 0.2857,
+    "quote": "discuss ongoing permit streamlining efforts, and provide input on priorities and potential next steps",
+    "signal": "energy_permit_rule",
+    "url": "https://cupertino.legistar.com/LegislationDetail.aspx?ID=16273&GUID=2AC2F90E-0BBD-4111-80E0-79215941C9F8",
+    "why_now": "Cupertino's Planning Commission is holding a study session on July 14, 2026 on streamlining and simplifying permits for small home upgrades, including findings from a local permitting outreach survey, so priorities and next steps are being set now."
+   },
+   {
+    "body": "Economic Development Committee",
+    "confidence": "low",
+    "date": "2026-07-30",
+    "id": "cupertino:101164",
+    "next_meeting": "",
+    "points": 0.2154,
+    "quote": "streamline the permitting process for small businesses",
+    "signal": "building_capacity",
+    "url": "https://cupertino.legistar.com/LegislationDetail.aspx?ID=16383&GUID=808FE8BB-DCFD-48C2-951B-43EF6F1AE602",
+    "why_now": "Cupertino's Economic Development Committee on 2026-07-30 is reviewing an approach to evaluate streamlining the permitting process for small businesses."
    }
   ],
-  "jurisdiction": "Tehama County",
-  "kind": "county",
-  "name": "Tehama County",
-  "next_meeting": "2026-12-15",
-  "next_meeting_body": "Board of Supervisors",
-  "population": 64451,
-  "sb379_covered": false,
-  "score": 0.9,
+  "jurisdiction": "Cupertino",
+  "kind": "city",
+  "name": "City of Cupertino",
+  "next_meeting": "2026-12-11",
+  "next_meeting_body": "Audit and Finance Committee",
+  "population": 58710,
+  "sb379_covered": true,
+  "score": 0.88,
   "signals": [
-   "permit_system_contract"
+   "building_capacity",
+   "energy_permit_rule"
   ],
-  "slug": "tehamacounty",
-  "status": "pending review",
-  "top_signal": "permit_system_contract"
+  "slug": "cupertino",
+  "status": "would approve: hand label confirms cupertino:100924",
+  "top_signal": "building_capacity"
  },
  {
   "county": "Los Angeles County",
@@ -1017,6 +1158,80 @@
   "top_signal": "building_capacity"
  },
  {
+  "county": "Riverside County",
+  "evidence": [
+   {
+    "body": "City Council",
+    "confidence": "medium",
+    "date": "2026-08-11",
+    "id": "temeculaca:45184",
+    "next_meeting": "2026-12-22",
+    "points": 0.4726,
+    "quote": "Fire Department Plan Review Services for Fiscal Year 2026-27",
+    "signal": "building_capacity",
+    "url": "https://temeculaca.legistar.com/LegislationDetail.aspx?ID=6692&GUID=7FD285BE-F252-4C37-9DEE-F7D36E72A55A",
+    "why_now": "On August 11, 2026, Temecula's City Council is approving a new agreement for outside fire department plan review services for FY 2026-27, which suggests the city relies on contract help for plan check."
+   },
+   {
+    "body": "City Council",
+    "confidence": "low",
+    "date": "2026-08-11",
+    "id": "temeculaca:45183",
+    "next_meeting": "2026-12-22",
+    "points": 0.2363,
+    "quote": "Proactive Fire Design & Consulting, Inc. for Fire Department Plan Review Services",
+    "signal": "building_capacity",
+    "url": "https://temeculaca.legistar.com/LegislationDetail.aspx?ID=6691&GUID=3A15C0B5-1F28-4617-A2F6-30765D2880DE",
+    "why_now": "On August 11, 2026, Temecula's City Council is approving a fifth amendment to its outside fire plan review services contract with Proactive Fire Design & Consulting, which suggests ongoing reliance on contract plan review capacity."
+   }
+  ],
+  "jurisdiction": "Temecula",
+  "kind": "city",
+  "name": "City of Temecula",
+  "next_meeting": "2026-12-22",
+  "next_meeting_body": "City Council",
+  "population": 112431,
+  "sb379_covered": true,
+  "score": 0.71,
+  "signals": [
+   "building_capacity"
+  ],
+  "slug": "temeculaca",
+  "status": "pending review",
+  "top_signal": "building_capacity"
+ },
+ {
+  "county": "Santa Barbara County",
+  "evidence": [
+   {
+    "body": "City Council",
+    "confidence": "low",
+    "date": "2026-11-03",
+    "id": "goleta:76572",
+    "next_meeting": "",
+    "points": 0.6768,
+    "quote": "Electric Vehicle Charging Fees Update",
+    "signal": "energy_permit_rule",
+    "url": "https://goleta.legistar.com/LegislationDetail.aspx?ID=7950&GUID=23F2A44F-2F10-44EB-8649-0E03DB25F90E",
+    "why_now": "Goleta City Council holds a public hearing on November 3, 2026 to update electric vehicle charging fees; it is unclear whether these are EV charger permit fees or user fees at city-owned chargers."
+   }
+  ],
+  "jurisdiction": "Goleta",
+  "kind": "city",
+  "name": "City of Goleta",
+  "next_meeting": "",
+  "next_meeting_body": "",
+  "population": 32611,
+  "sb379_covered": true,
+  "score": 0.68,
+  "signals": [
+   "energy_permit_rule"
+  ],
+  "slug": "goleta",
+  "status": "pending review",
+  "top_signal": "energy_permit_rule"
+ },
+ {
   "county": "San Bernardino County",
   "evidence": [
    {
@@ -1079,65 +1294,127 @@
   "top_signal": "building_capacity"
  },
  {
-  "county": "Riverside County",
+  "county": "San Bernardino County",
   "evidence": [
    {
-    "body": "City Council",
-    "confidence": "medium",
-    "date": "2026-08-11",
-    "id": "temeculaca:45184",
-    "next_meeting": "2026-12-22",
-    "points": 0.4726,
-    "quote": "Fire Department Plan Review Services for Fiscal Year 2026-27",
-    "signal": "building_capacity",
-    "url": "https://temeculaca.legistar.com/LegislationDetail.aspx?ID=6692&GUID=7FD285BE-F252-4C37-9DEE-F7D36E72A55A",
-    "why_now": "On August 11, 2026, Temecula's City Council is approving a new agreement for outside fire department plan review services for FY 2026-27, which suggests the city relies on contract help for plan check."
+    "body": "Board of Supervisors Regular Meeting",
+    "confidence": "low",
+    "date": "2026-06-23",
+    "id": "sanbernardino:123180",
+    "next_meeting": "",
+    "points": 0.324,
+    "quote": "Mutual Non-Disclosure Agreement with Bluebeam, Inc.",
+    "signal": "permit_system_contract",
+    "url": "https://sanbernardino.legistar.com/LegislationDetail.aspx?ID=80914&GUID=D8B03C2D-503A-4AE3-8B85-21E81D90D5F5",
+    "why_now": "On 2026-06-23 the San Bernardino Board approved a mutual non-disclosure agreement with Bluebeam, Inc., which may come before a plan review software purchase, though the attachments suggest it is with the public health department and the item never mentions permits."
    }
   ],
-  "jurisdiction": "Temecula",
+  "jurisdiction": "San Bernardino",
   "kind": "city",
-  "name": "City of Temecula",
-  "next_meeting": "2026-12-22",
-  "next_meeting_body": "City Council",
-  "population": 112431,
+  "name": "City of San Bernardino",
+  "next_meeting": "",
+  "next_meeting_body": "",
+  "population": 224775,
   "sb379_covered": true,
-  "score": 0.47,
+  "score": 0.32,
+  "signals": [
+   "permit_system_contract"
+  ],
+  "slug": "sanbernardino",
+  "status": "pending review",
+  "top_signal": "permit_system_contract"
+ },
+ {
+  "county": "Alameda County",
+  "evidence": [
+   {
+    "body": "Civil Service Board",
+    "confidence": "low",
+    "date": "2026-07-15",
+    "id": "alameda:76686",
+    "next_meeting": "",
+    "points": 0.1919,
+    "quote": "Permit Technician I-Clean; Permit Technician II-Clean; Permit Technician III-Clean",
+    "signal": "building_capacity",
+    "url": "https://alameda.legistar.com/LegislationDetail.aspx?ID=15976&GUID=006BF482-16D5-4C30-A27B-42042E64840F",
+    "why_now": "On July 15, 2026, Alameda's Civil Service Board is reviewing revised job specifications for Permit Technician I-III, Permit Center Supervisor and Plan Check Engineer, which points to changes in permit center staffing."
+   }
+  ],
+  "jurisdiction": "Alameda",
+  "kind": "city",
+  "name": "City of Alameda",
+  "next_meeting": "2026-12-14",
+  "next_meeting_body": "Planning Board",
+  "population": 78795,
+  "sb379_covered": true,
+  "score": 0.19,
   "signals": [
    "building_capacity"
   ],
-  "slug": "temeculaca",
+  "slug": "alameda",
   "status": "pending review",
   "top_signal": "building_capacity"
  },
  {
-  "county": "Santa Clara County",
+  "county": "Orange County",
   "evidence": [
    {
-    "body": "Planning Commission",
-    "confidence": "medium",
-    "date": "2026-07-14",
-    "id": "cupertino:100924",
+    "body": "City Council",
+    "confidence": "low",
+    "date": "2026-06-24",
+    "id": "westminsterca:53650",
     "next_meeting": "",
-    "points": 0.3809,
-    "quote": "Study session on Permit Streamlining and Simplification for Small Home Upgrades",
+    "points": 0.1633,
+    "quote": "Senior Code Enforcement Officer, and Permit Technician II",
     "signal": "building_capacity",
-    "url": "https://cupertino.legistar.com/LegislationDetail.aspx?ID=16273&GUID=2AC2F90E-0BBD-4111-80E0-79215941C9F8",
-    "why_now": "Cupertino's Planning Commission is holding a study session on July 14, 2026 on streamlining and simplifying permits for small home upgrades, including findings from a local permitting outreach survey, so priorities and next steps are being set now."
+    "url": "https://westminsterca.legistar.com/LegislationDetail.aspx?ID=5226&GUID=7D94AF96-7F9F-4B70-8D34-14E670CCF3EF",
+    "why_now": "On June 24, 2026, Westminster City Council considers its FY 2026-27 budget, which includes approving a job description for a Permit Technician II position."
    }
   ],
-  "jurisdiction": "Cupertino",
+  "jurisdiction": "Westminster",
   "kind": "city",
-  "name": "City of Cupertino",
-  "next_meeting": "2026-12-11",
-  "next_meeting_body": "Audit and Finance Committee",
-  "population": 58710,
+  "name": "City of Westminster",
+  "next_meeting": "",
+  "next_meeting_body": "",
+  "population": 89537,
   "sb379_covered": true,
-  "score": 0.38,
+  "score": 0.16,
   "signals": [
    "building_capacity"
   ],
-  "slug": "cupertino",
-  "status": "would approve: hand label confirms cupertino:100924",
+  "slug": "westminsterca",
+  "status": "would approve: hand label confirms westminsterca:53650",
+  "top_signal": "building_capacity"
+ },
+ {
+  "county": "Lake County",
+  "evidence": [
+   {
+    "body": "BOARD OF SUPERVISORS",
+    "confidence": "low",
+    "date": "2026-06-15",
+    "id": "countyoflake:46820",
+    "next_meeting": "2026-12-11",
+    "points": 0.1523,
+    "quote": "approved Budget Units 2602 Building & Safety, 2603 Code Enforcement, 2702 Planning with reports",
+    "signal": "building_capacity",
+    "url": "https://countyoflake.legistar.com/LegislationDetail.aspx?ID=18376&GUID=6C4FE412-CEE4-4334-B2C6-3FE19EB5A59F",
+    "why_now": "At its June 15, 2026 budget hearing, Lake County's Board initially voted down the FY 2026-27 Building & Safety and Planning budgets, then approved them on the condition that staff bring back reports, which suggests board scrutiny of the building department's operations."
+   }
+  ],
+  "jurisdiction": "Lake County",
+  "kind": "county",
+  "name": "Lake County",
+  "next_meeting": "2026-12-11",
+  "next_meeting_body": "BOARD OF SUPERVISORS",
+  "population": 67764,
+  "sb379_covered": false,
+  "score": 0.15,
+  "signals": [
+   "building_capacity"
+  ],
+  "slug": "countyoflake",
+  "status": "pending review",
   "top_signal": "building_capacity"
  }
 ]

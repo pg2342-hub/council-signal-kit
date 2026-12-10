@@ -1,9 +1,7 @@
 {
  "as_of": "2026-12-10",
- "check_notes": {
-  "low confidence, not counted": 23
- },
- "claude_hits": 70,
+ "check_notes": {},
+ "claude_hits": 92,
  "claude_read": 816,
  "clients_fetched": 56,
  "clients_found": 56,

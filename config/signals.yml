@@ -7,7 +7,7 @@
 # rerun `python scripts/run.py` (see README, "Runbook for the customer's admin").
 
 recency_half_life_days: 90
-confidence_multiplier: {high: 1.0, medium: 0.6, low: 0.0}
+confidence_multiplier: {high: 1.0, medium: 0.6, low: 0.3}
 
 signals:
   - id: online_permit_mandate
